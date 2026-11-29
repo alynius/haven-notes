@@ -1,6 +1,6 @@
-# Keep-or-kill rule (proposed)
+# Keep-or-kill rule
 
-Shipyard step `checkpoint`. **Proposed on 29 Nov 2026; the owner confirms or changes it.** Until then it's a draft.
+Shipyard step `checkpoint`. **Confirmed by the owner on 29 Nov 2026**, as proposed the same day.
 
 ## Where the targets come from
 
@@ -29,6 +29,8 @@ The first window closed on 10 Oct 2026 with no number written down. App Store Co
 **Diagnose before judging.** With 0 ratings in the US, UK and Germany, discovery may be the problem rather than the product. Fix the App Store page once before calling Sunset.
 
 ## Before any call: the Pro story
+
+The owner chose option 1 on 29 Nov 2026: publish the sync server. It is being prepared as an open-source repository with setup docs and a security review, and goes public only with the owner's approval.
 
 Pro is sold as "Pro unlocks sync". Sync is self-hosted: the user enters their own server address and token. But the sync server isn't published anywhere, so nobody can run one. Until that's fixed, the subscriber count measures something customers can't fully use. The owner picks one:
 
