@@ -1,77 +1,91 @@
+'use strict';
+
 const express = require('express');
-const bcrypt = require('bcrypt');
-const jwt = require('jsonwebtoken');
-const { v4: uuidv4 } = require('uuid');
-const { stmts } = require('../db');
-const { JWT_SECRET } = require('../middleware/auth');
+const { checkPassword } = require('../lib/passwords');
+const { normalizeEmail } = require('../lib/validate');
+const { authLimiter } = require('../middleware/security');
 
-const router = express.Router();
-const BCRYPT_ROUNDS = 10;
-const TOKEN_EXPIRY = '90d';
+function deviceName(value, fallback) {
+  if (typeof value !== 'string') return fallback;
+  const name = value.trim().slice(0, 100);
+  return name || fallback;
+}
 
-// POST /auth/register
-router.post('/register', async (req, res) => {
-  try {
-    const { email, password } = req.body;
+/**
+ * /auth/register and /auth/login hand out device tokens over HTTP.
+ * They are optional: the CLI (`node cli.js user:add`) is the main way to
+ * create accounts, and registration is off unless ALLOW_REGISTRATION=true.
+ */
+function authRouter({ store, config, passwords }) {
+  const router = express.Router();
 
-    // Validate
-    if (!email || !password) {
+  router.use(authLimiter(config));
+  router.use(express.json({ limit: '16kb' }));
+
+  // POST /auth/register  { email, password, deviceName? } -> { token, userID }
+  router.post('/register', async (req, res) => {
+    if (!config.allowRegistration) {
+      return res.status(403).json({ error: 'Registration is disabled on this server' });
+    }
+
+    const { email: rawEmail, password, deviceName: rawName } = req.body || {};
+    if (!rawEmail || !password) {
       return res.status(400).json({ error: 'Email and password are required' });
     }
-    if (typeof email !== 'string' || !email.includes('@')) {
+    const email = normalizeEmail(rawEmail);
+    if (!email) {
       return res.status(400).json({ error: 'Invalid email format' });
     }
-    if (typeof password !== 'string' || password.length < 8) {
-      return res.status(400).json({ error: 'Password must be at least 8 characters' });
+    const passwordProblem = checkPassword(password);
+    if (passwordProblem) {
+      return res.status(400).json({ error: passwordProblem });
     }
 
-    // Check if email taken
-    const existing = stmts.getUserByEmail.get(email.toLowerCase().trim());
-    if (existing) {
+    if (store.getUserByEmail(email)) {
       return res.status(409).json({ error: 'Email already registered' });
     }
 
-    // Create user
-    const userID = uuidv4();
-    const passwordHash = await bcrypt.hash(password, BCRYPT_ROUNDS);
-    stmts.insertUser.run(userID, email.toLowerCase().trim(), passwordHash);
+    const passwordHash = await passwords.hash(password);
+    let user;
+    try {
+      user = store.createUser(email, passwordHash);
+    } catch (err) {
+      if (err && err.code === 'SQLITE_CONSTRAINT_UNIQUE') {
+        return res.status(409).json({ error: 'Email already registered' });
+      }
+      throw err;
+    }
 
-    // Generate token
-    const token = jwt.sign({ userID, email: email.toLowerCase().trim() }, JWT_SECRET, { expiresIn: TOKEN_EXPIRY });
+    const { token } = store.createToken(user.id, { name: deviceName(rawName, 'registered over HTTP') });
+    res.status(201).json({ token, userID: user.id });
+  });
 
-    res.status(201).json({ token, userID });
-  } catch (err) {
-    console.error('Register error:', err);
-    res.status(500).json({ error: 'Internal server error' });
-  }
-});
-
-// POST /auth/login
-router.post('/login', async (req, res) => {
-  try {
-    const { email, password } = req.body;
-
-    if (!email || !password) {
+  // POST /auth/login  { email, password, deviceName? } -> { token, userID }
+  // Each login creates a new device token; revoke old ones with the CLI.
+  router.post('/login', async (req, res) => {
+    const { email: rawEmail, password, deviceName: rawName } = req.body || {};
+    if (!rawEmail || !password) {
       return res.status(400).json({ error: 'Email and password are required' });
     }
 
-    const user = stmts.getUserByEmail.get(email.toLowerCase().trim());
-    if (!user) {
+    const email = normalizeEmail(rawEmail);
+    const user = email ? store.getUserByEmail(email) : null;
+    const usableHash = user && user.password_hash.startsWith('$2') ? user.password_hash : null;
+    const valid = typeof password === 'string' && (await passwords.verify(password, usableHash));
+
+    if (!user || !valid) {
       return res.status(401).json({ error: 'Invalid credentials' });
     }
 
-    const valid = await bcrypt.compare(password, user.password_hash);
-    if (!valid) {
-      return res.status(401).json({ error: 'Invalid credentials' });
+    if (passwords.needsRehash(user.password_hash)) {
+      store.setPassword(user.id, await passwords.hash(password));
     }
 
-    const token = jwt.sign({ userID: user.id, email: user.email }, JWT_SECRET, { expiresIn: TOKEN_EXPIRY });
-
+    const { token } = store.createToken(user.id, { name: deviceName(rawName, 'login over HTTP') });
     res.json({ token, userID: user.id });
-  } catch (err) {
-    console.error('Login error:', err);
-    res.status(500).json({ error: 'Internal server error' });
-  }
-});
+  });
 
-module.exports = router;
+  return router;
+}
+
+module.exports = { authRouter };

@@ -1,32 +1,33 @@
-const jwt = require('jsonwebtoken');
+'use strict';
 
-const JWT_SECRET = process.env.JWT_SECRET;
+const { looksLikeToken } = require('../lib/tokens');
 
-if (!JWT_SECRET) {
-  console.error('FATAL: JWT_SECRET environment variable is required');
-  process.exit(1);
-}
+/**
+ * Require "Authorization: Bearer <device token>" on a route.
+ * The Haven app sends exactly this header with the token the user pasted
+ * into Settings › Sync. Every failure gets the same 401 so the response does
+ * not say whether a token exists, was revoked or has expired.
+ */
+function authenticate(store) {
+  return function authenticateRequest(req, res, next) {
+    const header = req.get('authorization');
+    const match = typeof header === 'string' ? /^Bearer (\S+)$/.exec(header) : null;
 
-function authenticate(req, res, next) {
-  const header = req.headers.authorization;
-
-  if (!header || !header.startsWith('Bearer ')) {
-    return res.status(401).json({ error: 'Missing or invalid Authorization header' });
-  }
-
-  const token = header.slice(7);
-
-  try {
-    const payload = jwt.verify(token, JWT_SECRET);
-    req.userID = payload.userID;
-    req.userEmail = payload.email;
-    next();
-  } catch (err) {
-    if (err.name === 'TokenExpiredError') {
-      return res.status(401).json({ error: 'Token expired' });
+    if (!match) {
+      return res.status(401).json({ error: 'Missing or invalid Authorization header' });
     }
-    return res.status(401).json({ error: 'Invalid token' });
-  }
+
+    const token = match[1];
+    const session = looksLikeToken(token) ? store.authenticateToken(token) : null;
+    if (!session) {
+      return res.status(401).json({ error: 'Invalid or revoked token' });
+    }
+
+    req.userID = session.userID;
+    req.userEmail = session.email;
+    req.tokenID = session.tokenID;
+    next();
+  };
 }
 
-module.exports = { authenticate, JWT_SECRET };
+module.exports = { authenticate };

@@ -1,50 +1,63 @@
-const express = require('express');
+'use strict';
 
-// Load env vars (in production, use actual env vars; in dev, set manually or use dotenv)
-if (!process.env.JWT_SECRET) {
-  // For local dev, set a default (NEVER do this in production)
-  console.warn('WARNING: JWT_SECRET not set, using insecure default for development');
-  process.env.JWT_SECRET = 'dev-secret-change-me-in-production';
+const { loadConfig } = require('./config');
+const { openStore } = require('./db');
+const { createApp } = require('./app');
+
+function fail(message) {
+  console.error(message);
+  process.exit(1);
 }
 
-const app = express();
-const PORT = process.env.PORT || 3000;
+let config;
+let store;
+try {
+  config = loadConfig();
+  store = openStore(config.dbPath);
+} catch (err) {
+  fail(err.code === 'HAVEN_BAD_CONFIG' ? err.message : `Could not open the database: ${err.message}`);
+}
 
-// Middleware
-app.use(express.json({ limit: '10mb' }));
+const app = createApp({ config, store });
+app.locals.store = store;
+app.locals.config = config;
 
-// Request logging
-app.use((req, res, next) => {
-  const start = Date.now();
-  res.on('finish', () => {
-    const duration = Date.now() - start;
-    console.log(`${req.method} ${req.path} ${res.statusCode} ${duration}ms`);
+function start() {
+  const server = app.listen(config.port, config.host, () => {
+    const { address, port } = server.address();
+    console.log(`Haven sync server listening on http://${address}:${port}`);
+    console.log(`Database: ${config.dbPath}`);
+    if (config.allowRegistration) {
+      console.warn('Open registration is ON (ALLOW_REGISTRATION=true): anyone who can reach this server can create an account.');
+    }
   });
-  next();
-});
 
-// Routes
-app.use('/health', require('./routes/health'));
-app.use('/auth', require('./routes/auth'));
-app.use('/sync', require('./routes/sync'));
+  server.on('error', (err) => fail(`Server error: ${err.message}`));
 
-// 404 handler
-app.use((req, res) => {
-  res.status(404).json({ error: 'Not found' });
-});
+  // Docker sends SIGTERM on stop. Finish in-flight requests, then close the
+  // database cleanly so the WAL file is checkpointed.
+  let stopping = false;
+  function shutdown(signal) {
+    if (stopping) return;
+    stopping = true;
+    console.log(`${signal} received, shutting down`);
+    server.close(() => {
+      store.close();
+      process.exit(0);
+    });
+    setTimeout(() => {
+      store.close();
+      process.exit(0);
+    }, 10000).unref();
+  }
+  process.on('SIGTERM', () => shutdown('SIGTERM'));
+  process.on('SIGINT', () => shutdown('SIGINT'));
 
-// Error handler
-app.use((err, req, res, next) => {
-  console.error('Unhandled error:', err);
-  res.status(500).json({ error: 'Internal server error' });
-});
+  return server;
+}
 
-// Start (only when run directly, not when imported by tests)
 if (require.main === module) {
-  app.listen(PORT, () => {
-    console.log(`Haven sync server running on port ${PORT}`);
-    console.log(`Health check: http://localhost:${PORT}/health`);
-  });
+  start();
 }
 
 module.exports = app;

@@ -1,12 +1,28 @@
+'use strict';
+
 const express = require('express');
-const router = express.Router();
 
-router.get('/', (req, res) => {
-  res.json({
-    status: 'ok',
-    timestamp: new Date().toISOString(),
-    service: 'haven-sync-server'
+/** GET /health — for uptime checks, Docker HEALTHCHECK and load balancers. */
+function healthRouter({ store }) {
+  const router = express.Router();
+
+  router.get('/', (req, res) => {
+    let databaseOK = false;
+    try {
+      databaseOK = store.ping();
+    } catch {
+      databaseOK = false;
+    }
+
+    res.status(databaseOK ? 200 : 503).json({
+      status: databaseOK ? 'ok' : 'error',
+      database: databaseOK ? 'ok' : 'unavailable',
+      timestamp: new Date().toISOString(),
+      service: 'haven-sync-server',
+    });
   });
-});
 
-module.exports = router;
+  return router;
+}
+
+module.exports = { healthRouter };

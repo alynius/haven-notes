@@ -6,14 +6,18 @@ const os = require('node:os');
 const crypto = require('node:crypto');
 
 // ---------------------------------------------------------------------------
-// Setup: configure env vars BEFORE requiring the app so that db.js and
-// middleware/auth.js pick up the test values.
+// Setup: configure env vars BEFORE requiring the app so that server.js picks
+// up the test values. Registration is off by default, so turn it on here, and
+// raise the login rate limit because these tests register many accounts.
 // ---------------------------------------------------------------------------
 const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'haven-test-'));
 const DB_FILE = path.join(tmpDir, 'test.db');
 
 process.env.DB_PATH = DB_FILE;
-process.env.JWT_SECRET = 'test-jwt-secret-for-haven-tests';
+process.env.ALLOW_REGISTRATION = 'true';
+process.env.AUTH_RATE_LIMIT_MAX = '1000';
+process.env.BCRYPT_ROUNDS = '10';
+process.env.LOG_REQUESTS = 'false';
 
 const app = require('../server');
 
@@ -120,6 +124,7 @@ before(() => {
 after(() => {
   return new Promise((resolve) => {
     server.close(() => {
+      app.locals.store.close();
       // Clean up temp DB
       try {
         fs.rmSync(tmpDir, { recursive: true, force: true });
