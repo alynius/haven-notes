@@ -199,6 +199,7 @@ async function run(argv) {
         if (!arg) throw new CLIError('Give a file to write the backup to, e.g. backup ./haven-backup.db');
         const destination = path.resolve(arg);
         if (fs.existsSync(destination)) throw new CLIError(`${destination} already exists; choose a new file name`);
+        fs.mkdirSync(path.dirname(destination), { recursive: true, mode: 0o700 });
         await store.backup(destination);
         try {
           fs.chmodSync(destination, 0o600);

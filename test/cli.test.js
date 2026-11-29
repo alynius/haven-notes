@@ -105,7 +105,7 @@ describe('CLI', () => {
   });
 
   it('backup writes a database copy that opens and holds the accounts', () => {
-    const dest = path.join(path.dirname(dbPath), 'backup.db');
+    const dest = path.join(path.dirname(dbPath), 'backups', 'nightly', 'backup.db');
     const { code } = cli(['backup', dest]);
     assert.equal(code, 0);
     const copy = openStore(dest);
