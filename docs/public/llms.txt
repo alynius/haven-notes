@@ -1,0 +1,17 @@
+# Haven Notes
+
+> Private markdown notes for iPhone, iPad and Mac, with wiki links and a visual knowledge graph. Notes live on the device and can be encrypted end to end. Free, with an optional Pro subscription.
+
+## Pages
+
+- [Home](https://havennotes.app/): what Haven is and how it works
+- [Pricing](https://havennotes.app/pricing/): what's free and what Pro adds
+- [Compare](https://havennotes.app/compare/): Haven next to Notion, Bear and Obsidian
+- [Story](https://havennotes.app/story/): why Haven exists
+- [Changelog](https://havennotes.app/changelog/): what changed in each version
+- [Support](https://havennotes.app/support/): help and contact
+- [Privacy](https://havennotes.app/privacy/): what Haven collects (nothing about your notes)
+
+## App
+
+- [Haven Notes on the App Store](https://apps.apple.com/app/id6761369750)
