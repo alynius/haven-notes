@@ -19,9 +19,26 @@ const path = Astro.url.pathname.endsWith('/')
 const canonicalUrl = new URL(path, Astro.site ?? 'https://havennotes.app').toString();
 const imageUrl = new URL(image, Astro.site ?? 'https://havennotes.app').toString();
 
-const structuredData = {
-  '@context': 'https://schema.org',
+const organization = {
+  '@type': 'Organization',
+  '@id': 'https://havennotes.app/#organization',
+  name: 'Haven Notes',
+  url: 'https://havennotes.app/',
+  logo: 'https://havennotes.app/apple-touch-icon.png',
+  sameAs: ['https://apps.apple.com/app/id6761369750'],
+};
+
+const website = {
+  '@type': 'WebSite',
+  '@id': 'https://havennotes.app/#website',
+  name: 'Haven Notes',
+  url: 'https://havennotes.app/',
+  publisher: { '@id': 'https://havennotes.app/#organization' },
+};
+
+const app = {
   '@type': 'SoftwareApplication',
+  publisher: { '@id': 'https://havennotes.app/#organization' },
   name: 'Haven Notes',
   operatingSystem: 'iOS, iPadOS',
   applicationCategory: 'ProductivityApplication',
@@ -35,6 +52,11 @@ const structuredData = {
     { '@type': 'Offer', price: '19.99', priceCurrency: 'USD', name: 'Pro Yearly' },
   ],
 };
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [organization, website, app],
+};
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -46,6 +68,7 @@ const structuredData = {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <link rel="canonical" href={canonicalUrl} />
 
     <meta property="og:title" content={title} />
