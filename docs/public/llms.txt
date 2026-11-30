@@ -7,7 +7,7 @@
 - [Home](https://havennotes.app/): what Haven is and how it works
 - [Pricing](https://havennotes.app/pricing/): what's free and what Pro adds
 - [Compare](https://havennotes.app/compare/): Haven next to Notion, Bear and Obsidian
-- [Story](https://havennotes.app/story/): why Haven exists
+- [About](https://havennotes.app/about/): who makes Haven (David Petersson, in Sweden) and why it exists
 - [Changelog](https://havennotes.app/changelog/): what changed in each version
 - [Support](https://havennotes.app/support/): help and contact
 - [Privacy](https://havennotes.app/privacy/): what Haven collects (nothing about your notes)
