@@ -18,7 +18,19 @@ struct SyncPullResponse: Codable {
     let serverTimestamp: String
 }
 
-final class SyncHTTPClient {
+/// The calls SyncManager makes to the sync server. Tests use a stub.
+protocol SyncTransport: AnyObject {
+    /// True when a server address and token are set.
+    var isConfigured: Bool { get }
+    func configure(serverURL: URL, authToken: String)
+    /// Puts back the saved server address at launch; the token comes back from the Keychain.
+    func restore(serverURL: URL)
+    func clearCredentials()
+    func push(_ payload: SyncPushPayload) async throws
+    func pull(since timestamp: String?) async throws -> SyncPullResponse
+}
+
+final class SyncHTTPClient: SyncTransport {
     private var serverURL: URL?
     private var authToken: String?
     private let session: URLSession
@@ -26,9 +38,11 @@ final class SyncHTTPClient {
     private let decoder: JSONDecoder
 
     private let keychainService = "com.haven.sync"
-    private let keychainAccount = "authToken"
+    private let keychainAccount: String
 
-    init() {
+    /// `keychainAccount` lets tests keep their token apart from the app's.
+    init(keychainAccount: String = "authToken") {
+        self.keychainAccount = keychainAccount
         let config = URLSessionConfiguration.default
         config.timeoutIntervalForRequest = 30
         config.timeoutIntervalForResource = 60
@@ -44,10 +58,16 @@ final class SyncHTTPClient {
         self.authToken = loadStoredToken()
     }
 
+    var isConfigured: Bool { serverURL != nil && authToken != nil }
+
     func configure(serverURL: URL, authToken: String) {
         self.serverURL = serverURL
         self.authToken = authToken
         saveTokenToKeychain(authToken)
+    }
+
+    func restore(serverURL: URL) {
+        self.serverURL = serverURL
     }
 
     /// Clear credentials and remove token from Keychain (call on disconnect).

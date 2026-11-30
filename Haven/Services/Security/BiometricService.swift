@@ -20,11 +20,20 @@ final class BiometricService {
         }
     }
 
+    /// True when the device can check its owner at all: Face ID, Touch ID or, failing those, the
+    /// passcode (on a Mac, the login password). False only when no passcode is set.
+    var canAuthenticate: Bool {
+        LAContext().canEvaluatePolicy(.deviceOwnerAuthentication, error: nil)
+    }
+
+    /// The lock follows the person's setting. It must not switch itself off when biometrics are
+    /// temporarily unavailable (locked out after failed tries, permission denied, a closed MacBook lid):
+    /// `authenticate()` falls back to the passcode then. Only a device with no passcode at all can't
+    /// lock, since nothing could unlock it.
     var isEnabled: Bool {
         get {
-            // Hardware unavailable -> never report enabled, even if a stale UserDefault says so.
-            guard availableBiometric != .none else { return false }
-            return UserDefaults.standard.bool(forKey: "biometricLockEnabled")
+            guard UserDefaults.standard.bool(forKey: "biometricLockEnabled") else { return false }
+            return canAuthenticate
         }
         set { UserDefaults.standard.set(newValue, forKey: "biometricLockEnabled") }
     }

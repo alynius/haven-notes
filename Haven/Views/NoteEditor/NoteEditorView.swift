@@ -1,9 +1,11 @@
 import SwiftUI
+import StoreKit
 import UniformTypeIdentifiers
 
 struct NoteEditorView: View {
     @StateObject var viewModel: NoteEditorViewModel
     @Environment(AppState.self) var appState
+    @Environment(\.requestReview) private var requestReview
     @FocusState private var titleFocused: Bool
 
     /// Shared reference to the editor coordinator for toolbar actions.
@@ -260,6 +262,12 @@ struct NoteEditorView: View {
             await viewModel.load()
             if viewModel.note.title.isEmpty && viewModel.note.bodyHTML.isEmpty {
                 titleFocused = true
+            }
+        }
+        .onDisappear {
+            // A finished note is the moment to maybe ask for a rating (ReviewPromptPolicy).
+            if viewModel.didEditThisSession {
+                ReviewPrompter.noteEditingFinished { requestReview() }
             }
         }
         .alert("Error", isPresented: Binding(

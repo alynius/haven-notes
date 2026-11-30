@@ -50,12 +50,14 @@ final class NoteEditorViewModel: ObservableObject {
     }
 
     func updateTitle(_ title: String) {
+        if title != note.title { didEditThisSession = true }
         note.title = title
         note.updatedAt = Date()
         scheduleAutosave()
     }
 
     func updateBody(_ markdown: String) {
+        if markdown != note.bodyHTML { didEditThisSession = true }
         note.bodyHTML = markdown  // Raw markdown stored in bodyHTML field for DB compat
         note.bodyPlaintext = MarkdownStripper.stripMarkdown(markdown)
         note.updatedAt = Date()
@@ -144,6 +146,8 @@ final class NoteEditorViewModel: ObservableObject {
 
     /// Ensure the note exists in the database (for new notes that haven't been saved yet).
     private var hasBeenSavedToDB = false
+    /// True once the person has typed in this note since opening it. The rating prompt counts these.
+    private(set) var didEditThisSession = false
     private func ensureNoteSaved() async {
         guard !hasBeenSavedToDB else { return }
         do {

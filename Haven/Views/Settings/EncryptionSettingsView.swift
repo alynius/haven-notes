@@ -10,10 +10,12 @@ struct EncryptionSettingsView: View {
     @State private var isSettingUp = false
     @State private var showDisableConfirm = false
     @State private var setupErrorMessage: String?
+    /// The sync server's encryption key differs from this device's: ask for the password again.
+    @State private var needsPassword = false
 
     private var passwordIsLongEnough: Bool { password.count >= 8 }
     private var passwordsMatch: Bool { !confirmPassword.isEmpty && password == confirmPassword }
-    private var canEnable: Bool { passwordIsLongEnough && passwordsMatch && hasAcknowledged }
+    private var canEnable: Bool { passwordIsLongEnough && passwordsMatch && (hasAcknowledged || needsPassword) }
 
     var body: some View {
         ZStack {
@@ -49,7 +51,26 @@ struct EncryptionSettingsView: View {
                 }
                 .listRowBackground(Color.havenSurface)
 
-                if !isEnabled {
+                if needsPassword {
+                    Section {
+                        VStack(alignment: .leading, spacing: Spacing.sm) {
+                            HStack(spacing: Spacing.sm) {
+                                Image(systemName: "key.fill")
+                                    .font(.title3)
+                                    .foregroundColor(.orange)
+                                Text("Re-enter your encryption password")
+                                    .font(.havenBody.weight(.semibold))
+                                    .foregroundColor(Color.havenTextPrimary)
+                            }
+                            Text("Your other devices use a different encryption key, so sync is paused. Enter the encryption password you use on them.")
+                                .font(.havenCaption)
+                                .foregroundColor(Color.havenTextPrimary)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        .padding(.vertical, 4)
+                    }
+                    .listRowBackground(Color.havenSurface)
+                } else if !isEnabled {
                     // Prominent data-loss callout — placed before the form so it can't be missed.
                     Section {
                         VStack(alignment: .leading, spacing: Spacing.sm) {
@@ -72,7 +93,9 @@ struct EncryptionSettingsView: View {
                         .padding(.vertical, 4)
                     }
                     .listRowBackground(Color.havenSurface)
+                }
 
+                if !isEnabled || needsPassword {
                     // Setup section
                     Section {
                         VStack(alignment: .leading, spacing: 4) {
@@ -93,20 +116,22 @@ struct EncryptionSettingsView: View {
                             passwordMatchIndicator
                         }
 
-                        Toggle(isOn: $hasAcknowledged) {
-                            Text("I understand my password cannot be recovered.")
-                                .font(.havenCaption)
-                                .foregroundColor(Color.havenTextPrimary)
-                                .fixedSize(horizontal: false, vertical: true)
+                        if !needsPassword {
+                            Toggle(isOn: $hasAcknowledged) {
+                                Text("I understand my password cannot be recovered.")
+                                    .font(.havenCaption)
+                                    .foregroundColor(Color.havenTextPrimary)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                            .tint(Color.havenAccent)
+                            .accessibilityIdentifier("encryption_toggle_acknowledge")
                         }
-                        .tint(Color.havenAccent)
-                        .accessibilityIdentifier("encryption_toggle_acknowledge")
 
                         Button {
                             setupEncryption()
                         } label: {
                             HStack {
-                                Text("Enable Encryption")
+                                Text(needsPassword ? "Use This Password" : "Enable Encryption")
                                     .font(.havenBody.weight(.semibold))
                                 Spacer()
                                 if isSettingUp {
@@ -118,10 +143,12 @@ struct EncryptionSettingsView: View {
                         .accessibilityHint("Sets up end-to-end encryption for your notes")
                         .accessibilityIdentifier("encryption_button_enable")
                     } header: {
-                        Text("Set Up")
+                        Text(needsPassword ? "Password" : "Set Up")
                     }
                     .listRowBackground(Color.havenSurface)
-                } else {
+                }
+
+                if isEnabled {
                     // Disable section
                     Section {
                         Button(role: .destructive) {
@@ -135,7 +162,7 @@ struct EncryptionSettingsView: View {
                     } header: {
                         Text("Manage")
                     } footer: {
-                        Text("Disabling encryption removes the encryption key from this device. Notes you've already synced encrypted will stay unreadable on the server until you re-enable encryption with the same password.")
+                        Text("Disabling encryption removes the encryption key from this device, and future syncs from it are unencrypted. Turn it back on with the same password to read your encrypted notes here again.")
                             .font(.caption2)
                     }
                     .listRowBackground(Color.havenSurface)
@@ -153,16 +180,18 @@ struct EncryptionSettingsView: View {
         #endif
         .task {
             isEnabled = container.encryptionService.hasKey
+            needsPassword = container.syncManager.needsEncryptionPassword
         }
         .confirmationDialog("Disable Encryption?", isPresented: $showDisableConfirm, titleVisibility: .visible) {
             Button("Disable", role: .destructive) {
-                container.encryptionService.deleteKeyFromKeychain()
+                container.syncManager.disableEncryption()
                 isEnabled = false
+                needsPassword = false
                 toastManager.showSuccess("Encryption disabled")
             }
             Button("Cancel", role: .cancel) {}
         } message: {
-            Text("Your encryption key will be deleted from this device. Encrypted notes already on the server will remain unreadable until you re-enable encryption with the same password.")
+            Text("Future syncs will be unencrypted: notes you change on this device will be uploaded to your sync server as plain text. Your encryption key will be deleted from this device. Notes already on the server stay encrypted; turn encryption back on with the same password to read them here.")
         }
         .alert("Couldn't enable encryption", isPresented: Binding(
             get: { setupErrorMessage != nil },
@@ -254,31 +283,26 @@ struct EncryptionSettingsView: View {
 
         isSettingUp = true
 
-        // Capture password on MainActor before hopping off — PBKDF2 is intentionally slow,
-        // so derive off-main, then come back to MainActor for the keychain write.
+        // With sync set up, this checks the password against the salt and key check
+        // stored on the server before anything changes. PBKDF2 runs off the main actor.
         let pw = password
-        let service = container.encryptionService
+        let syncManager = container.syncManager
 
-        Task.detached(priority: .userInitiated) {
-            let result = service.deriveKey(from: pw)
-
-            await MainActor.run {
-                do {
-                    try service.saveKeyToKeychain(
-                        keyData: result.key.withUnsafeBytes { Data($0) },
-                        salt: result.salt
-                    )
-                    service.setMasterKey(result.key)
-                    self.isSettingUp = false
-                    self.isEnabled = true
-                    self.password = ""
-                    self.confirmPassword = ""
-                    self.hasAcknowledged = false
-                    self.toastManager.showSuccess("Encryption enabled")
-                } catch {
-                    self.isSettingUp = false
-                    self.setupErrorMessage = error.localizedDescription
-                }
+        Task {
+            do {
+                try await syncManager.enableEncryption(password: pw)
+                isSettingUp = false
+                isEnabled = true
+                needsPassword = false
+                password = ""
+                confirmPassword = ""
+                hasAcknowledged = false
+                toastManager.showSuccess("Encryption enabled")
+                // Upload everything now so the server's copies become ciphertext.
+                try? await syncManager.sync()
+            } catch {
+                isSettingUp = false
+                setupErrorMessage = error.localizedDescription
             }
         }
     }

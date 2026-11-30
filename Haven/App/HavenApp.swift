@@ -41,8 +41,19 @@ struct HavenApp: App {
         }
 
         Settings {
-            MacSettingsView()
-                .environmentObject(container)
+            // The Settings window is behind the lock too: from it someone could turn the lock or
+            // encryption off, or point sync at their own server.
+            Group {
+                if container.biometricService.isEnabled && isLocked {
+                    LockScreenView(
+                        onUnlock: { attemptUnlock() },
+                        biometricType: container.biometricService.availableBiometric
+                    )
+                } else {
+                    MacSettingsView()
+                        .environmentObject(container)
+                }
+            }
         }
         #else
         WindowGroup {
@@ -85,6 +96,8 @@ struct HavenApp: App {
                     try container.initialize()
                     // Load saved theme preference
                     loadSavedTheme()
+                    // Sync keeps running after a restart
+                    container.syncManager.restoreSavedSettings()
                 } catch {
                     initializationFailed = true
                 }
@@ -95,6 +108,7 @@ struct HavenApp: App {
                 if hasCompletedOnboarding {
                     createStarterNoteIfNeeded()
                 }
+                ReviewPrompter.recordFirstLaunchIfNeeded()
                 #if os(macOS)
                 setupQuickNotePanel()
                 GlobalHotkeyManager.shared.register {
@@ -111,6 +125,23 @@ struct HavenApp: App {
             .onOpenURL { url in
                 DeepLink.handle(url: url, appState: appState)
             }
+            #if os(iOS)
+            // Hide the notes as soon as Haven leaves the foreground, so the app switcher and its
+            // snapshot never show a note while the lock is on.
+            .overlay {
+                if scenePhase != .active && container.biometricService.isEnabled && !isLocked {
+                    PrivacyCoverView()
+                }
+            }
+            #endif
+            #if os(macOS)
+            // A Mac rarely sends Haven to the background, so also lock when the screen sleeps or
+            // locks, the Mac sleeps, or the user switches accounts.
+            .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.screensDidSleepNotification)) { _ in lockIfEnabled() }
+            .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.willSleepNotification)) { _ in lockIfEnabled() }
+            .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.sessionDidResignActiveNotification)) { _ in lockIfEnabled() }
+            .onReceive(DistributedNotificationCenter.default().publisher(for: Notification.Name("com.apple.screenIsLocked"))) { _ in lockIfEnabled() }
+            #endif
             .onChange(of: scenePhase) { _, newPhase in
                 if newPhase == .background && container.biometricService.isEnabled {
                     isLocked = true
@@ -140,6 +171,12 @@ struct HavenApp: App {
             } message: {
                 Text("The database could not be opened. Please restart the app or reinstall.")
             }
+    }
+
+    private func lockIfEnabled() {
+        if container.biometricService.isEnabled {
+            isLocked = true
+        }
     }
 
     private func attemptUnlock() {
@@ -228,6 +265,22 @@ struct HavenApp: App {
                 folderID: nil
             )
             UserDefaults.standard.set(true, forKey: key)
+        }
+    }
+}
+
+// MARK: - Privacy cover
+
+/// Shown over the notes while Haven isn't the active app and the lock is on.
+struct PrivacyCoverView: View {
+    var body: some View {
+        ZStack {
+            Color.havenBackground
+                .ignoresSafeArea()
+            Text("H")
+                .font(.system(size: 72, design: .serif).weight(.bold))
+                .foregroundColor(Color.havenPrimary)
+                .accessibilityHidden(true)
         }
     }
 }

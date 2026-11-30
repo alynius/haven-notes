@@ -79,7 +79,10 @@ final class MacTextViewCoordinator: NSObject, NSTextViewDelegate, ObservableObje
                     }
                 }
             }
-            NSWorkspace.shared.open(url)
+            // Web and mail links only; anything else does nothing (SafeLink).
+            if SafeLink.isAllowed(url) {
+                NSWorkspace.shared.open(url)
+            }
         }
         return true
     }

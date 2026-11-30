@@ -7,12 +7,22 @@ final class DatabaseManager {
 
     static let shared = DatabaseManager()
 
-    private init() {}
+    /// Database file; nil means haven.sqlite in Documents.
+    private let fileURL: URL?
+
+    private init() {
+        fileURL = nil
+    }
+
+    /// A separate database at `fileURL` (used by tests).
+    init(fileURL: URL) {
+        self.fileURL = fileURL
+    }
 
     // MARK: - Connection
 
     func open() throws {
-        let fileURL = try FileManager.default
+        let fileURL = try self.fileURL ?? FileManager.default
             .url(for: .documentDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
             .appendingPathComponent(HavenConstants.Database.fileName)
 

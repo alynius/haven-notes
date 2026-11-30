@@ -17,6 +17,20 @@ final class ChangeQueue {
         try db.executeStatement(sql, params: [entityType, entityID, operation, Date().iso8601String])
     }
 
+    /// Queue every note and task for upload again, e.g. after encryption is
+    /// turned on, so the server's copies are replaced with ciphertext.
+    func queueAllForUpload() throws {
+        let now = Date().iso8601String
+        try db.executeStatement("""
+            INSERT INTO sync_log (entity_type, entity_id, operation, timestamp)
+            SELECT 'note', id, 'update', ? FROM notes WHERE is_deleted = 0
+            """, params: [now])
+        try db.executeStatement("""
+            INSERT INTO sync_log (entity_type, entity_id, operation, timestamp)
+            SELECT 'task', id, 'update', ? FROM tasks
+            """, params: [now])
+    }
+
     /// Fetch all unsynced changes (where synced_at IS NULL).
     func fetchUnsynced() throws -> [SyncLogEntry] {
         var entries: [SyncLogEntry] = []

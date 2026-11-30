@@ -44,7 +44,7 @@ struct SubscriptionView: View {
 
                     // Features
                     VStack(alignment: .leading, spacing: 12) {
-                        featureRow(icon: "arrow.triangle.2.circlepath", text: "Cloud sync across devices")
+                        featureRow(icon: "arrow.triangle.2.circlepath", text: "Sync through your own server")
                         featureRow(icon: "lock.shield", text: "End-to-end encrypted sync")
                         featureRow(icon: "heart", text: "Support indie development")
                         featureRow(icon: "sparkles", text: "Early access to new features")
