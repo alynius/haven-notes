@@ -1,0 +1,370 @@
+phrase,cluster,intent,us_volume,global_volume,keyword_difficulty,source,notes
+apple notes alternative,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+apple notes alternative cross platform,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+apple notes alternative for iphone,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+apple notes alternative for mac,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+apple notes alternative free,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)","seed: apple notes alternative; price-sensitive; Haven core is free, sync is Pro"
+apple notes alternative ipad,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+apple notes alternative open source,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)","seed: apple notes alternative; price-sensitive; Haven core is free, sync is Pro"
+apple notes alternative self hosted,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; matches Haven Pro sync server
+apple notes alternatives,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+apple notes best alternative,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+apple notes google alternative,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+good alternative to apple notes,alt-apple-notes,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+bear app alternative,alt-bear,commercial,,,,"autocomplete (google suggest, US)",seed: bear app alternative; 
+bear app alternatives,alt-bear,commercial,,,,"autocomplete (google suggest, US)",seed: bear notes alternative; 
+bear app free alternative,alt-bear,commercial,,,,"autocomplete (google suggest, US)","seed: bear app alternative; price-sensitive; Haven core is free, sync is Pro"
+bear markdown notes android,alt-bear,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; Haven is iOS/macOS only
+bear notes alternative,alt-bear,commercial,,,,"autocomplete (google suggest, US)",seed: bear notes alternative; 
+bear notes android,alt-bear,navigational,,,,"autocomplete (google suggest, US)",seed: bear notes; Haven is iOS/macOS only
+bear notes app,alt-bear,navigational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes apple,alt-bear,navigational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+good notion alternative,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+local notion alternative,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+logseq notion alternative,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+notion alternative adhd,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+notion alternative ai,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; AI-seeking intent; poor fit for Haven
+notion alternative offline,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+notion alternative open source offline,alt-notion,commercial,,,,"autocomplete (google suggest, US)","seed: notion alternative offline; price-sensitive; Haven core is free, sync is Pro"
+notion alternative that works offline,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+notion alternatives,alt-notion,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+alternative to obsidian,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+craft obsidian alternative,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: craft alternative; 
+notion alternative obsidian,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: notion alternative; 
+notion obsidian alternatives,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; 
+obsidian alternative ai,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; AI-seeking intent; poor fit for Haven
+obsidian alternative anytype,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian alternative apple,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian alternative claude,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian alternative for ios,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative iphone; 
+obsidian alternative free,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)","seed: obsidian alternative; price-sensitive; Haven core is free, sync is Pro"
+obsidian alternative ios,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian alternative ipad,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian alternative iphone,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian alternative local,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian alternatives,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian alternative; 
+obsidian ios,alt-obsidian,navigational,,,,"autocomplete (google suggest, US)",seed: obsidian ios; 
+obsidian mobile,alt-obsidian,navigational,,,,"autocomplete (google suggest, US)",seed: obsidian mobile; 
+obsidian sync alternative,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian sync alternative; 
+obsidian sync free alternative,alt-obsidian,commercial,,,,"autocomplete (google suggest, US)","seed: obsidian sync free alternative; price-sensitive; Haven core is free, sync is Pro"
+alternative for evernote,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: evernote alternative; 
+alternative for google keep,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: google keep alternative; 
+alternative of evernote free,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)","seed: evernote alternative; price-sensitive; Haven core is free, sync is Pro"
+alternative to day one,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: day one alternative; 
+alternative to day one journal,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: day one alternative; 
+alternative to drafts app,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: drafts app alternative; 
+alternative to evernote mac,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: evernote alternative; 
+alternative to evernote web clipper,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: evernote alternative; 
+alternative to google keep notes,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: google keep alternative; 
+alternative to logseq,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: logseq alternative; 
+alternative to microsoft onenote,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: onenote alternative; 
+alternative to notesnook,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: notesnook alternative; 
+alternative to onenote for mac,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: onenote alternative; 
+alternative to onenote free,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)","seed: onenote alternative; price-sensitive; Haven core is free, sync is Pro"
+alternative to simplenote,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: simplenote alternative; 
+alternative to standard notes,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: standard notes alternative; 
+alternative to ulysses,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: ulysses alternative; 
+alternatives to evernote,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: evernote alternative; 
+alternatives to joplin,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: joplin alternative; 
+alternatives to onenote,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: onenote alternative; 
+apps like google keep,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: google keep alternative; 
+evernote alternative joplin,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: evernote alternative; 
+onenote alternative joplin,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: onenote alternative; 
+replacement for onenote,alt-other-notes-apps,commercial,,,,"autocomplete (google suggest, US)",seed: onenote alternative; 
+apple notes app limit,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes limitations; 
+apple notes attachment limit,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes limitations; 
+apple notes but markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes character limit,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes limitations; 
+apple notes checklist markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes convert markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes copy markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes enable markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes export markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes export markdown; 
+apple notes graph view,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: note graph view; 
+apple notes insert markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes knowledge graph,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: knowledge graph notes app; 
+apple notes limitations,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes limitations; 
+apple notes markdown,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes markdown code,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+apple notes markdown editor,apple-notes-markdown-howto,transactional,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes markdown files,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: apple notes markdown; 
+apple notes zettelkasten,apple-notes-markdown-howto,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten app; 
+alternative to notes app,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: notes app without ai; 
+are notes app private,best-notes-app-general,informational,,,,"autocomplete (google suggest, US)",seed: private notes app; 
+best note taking app,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: best note taking app; 
+best note taking app iphone,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: best note taking app; 
+best notes app for iphone,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: best notes app iphone; 
+best notes app ios,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: best notes app iphone; 
+best notes app iphone,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: best notes app iphone; 
+best simple notes app,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: simple notes app; 
+easy note taking app,best-notes-app-general,transactional,,,,"autocomplete (google suggest, US)",seed: simple notes app; 
+ios notes app alternative,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+iphone notes app alternative,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+iphone notes app limit,best-notes-app-general,informational,,,,"autocomplete (google suggest, US)",seed: apple notes limitations; 
+is notes app private,best-notes-app-general,informational,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+mac notes app alternative,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes alternative; 
+make notes app private,best-notes-app-general,transactional,,,,"autocomplete (google suggest, US)",seed: private notes app; 
+most popular notes app,best-notes-app-general,transactional,,,,"autocomplete (google suggest, US)",seed: daily notes app; 
+simple notes app,best-notes-app-general,commercial,,,,"autocomplete (google suggest, US)",seed: simple notes app; 
+apple journal markdown,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: journal markdown app; 
+bear daily notes,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+daily journal app,daily-notes-journal,transactional,,,,"autocomplete (google suggest, US)",seed: daily journal app; 
+daily journal obsidian,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily notes obsidian; 
+daily journaling apps,daily-notes-journal,transactional,,,,"autocomplete (google suggest, US)",seed: daily journal app; 
+daily note app,daily-notes-journal,transactional,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note capacities,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note craft,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note editor,daily-notes-journal,transactional,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note evernote,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note examples,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note format,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note google,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily note journal,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily notes,daily-notes-journal,informational,,,,"autocomplete (google suggest, US)",seed: daily note; 
+daily notes app,daily-notes-journal,transactional,,,,"autocomplete (google suggest, US)",seed: daily notes app; 
+bear locked notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; Haven has Face ID lock
+bear notes e2ee,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes encryption,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes privacy,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+best encrypted notes,encrypted-private-notes,commercial,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+best notes app for privacy,encrypted-private-notes,commercial,,,,"autocomplete (google suggest, US)",seed: notes app for privacy; 
+e2e encrypted notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypt keep notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted cloud notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted local notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted markdown notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes app,encrypted-private-notes,transactional,,,,"autocomplete (google suggest, US)",seed: encrypted notes app; 
+encrypted notes apple,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes app; 
+encrypted notes free,encrypted-private-notes,transactional,,,,"autocomplete (google suggest, US)","seed: encrypted notes; price-sensitive; Haven core is free, sync is Pro"
+encrypted notes google,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes ios,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes iphone,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes mac,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes obsidian,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes software,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted notes website,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted offline notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+encrypted shared notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+end to end encrypted notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: end to end encrypted notes; 
+face id notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: face id notes; Haven has Face ID lock
+is evernote encrypted,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted note taking app; 
+joplin encrypted notes,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: encrypted notes; 
+lock notes ios,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: lock notes iphone; Haven has Face ID lock
+lock notes iphone,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: lock notes iphone; Haven has Face ID lock
+notes app for privacy,encrypted-private-notes,transactional,,,,"autocomplete (google suggest, US)",seed: notes app for privacy; 
+password protected notes iphone,encrypted-private-notes,informational,,,,"autocomplete (google suggest, US)",seed: password protected notes iphone; 
+private notes app,encrypted-private-notes,transactional,,,,"autocomplete (google suggest, US)",seed: private notes app; 
+secure notes app iphone,encrypted-private-notes,transactional,,,,"autocomplete (google suggest, US)",seed: private notes app; 
+ace knowledge graph app,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: knowledge graph app; 
+advanced graph view obsidian,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: graph view obsidian; 
+best graph view obsidian,knowledge-graph-notes,commercial,,,,"autocomplete (google suggest, US)",seed: graph view obsidian; 
+better graph view obsidian,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: graph view obsidian; 
+graph view obsidian,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: graph view obsidian; 
+knowledge graph app,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: knowledge graph app; 
+knowledge graph apple,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: knowledge graph app; 
+knowledge graph notes app,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: knowledge graph notes app; 
+knowledge graph notion,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: knowledge graph; 
+knowledge graph obsidian,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: knowledge graph; 
+note graph view,knowledge-graph-notes,informational,,,,"autocomplete (google suggest, US)",seed: note graph view; 
+bear markdown notes,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+best markdown app ios,markdown-notes-app,commercial,,,,"autocomplete (google suggest, US)",seed: best markdown app ios; 
+best markdown editor iphone,markdown-notes-app,commercial,,,,"autocomplete (google suggest, US)",seed: best markdown editor iphone; 
+best markdown notes,markdown-notes-app,commercial,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+joplin markdown notes,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+local markdown notes,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+macos markdown editor,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown editor ios; 
+markdown app mac,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown app mac; 
+markdown app macos,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown app mac; 
+markdown based notes,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+markdown editor ios,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown editor ios; 
+markdown editor ipad,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown editor ios; 
+markdown editor iphone,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown editor ios; 
+markdown editor mac,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown editor mac; 
+markdown examples,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: wikilinks markdown; 
+markdown notes,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+markdown notes app,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown notes app; 
+markdown notes apple,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes app; 
+markdown notes editor,markdown-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+markdown notes example,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; 
+markdown notes iphone,markdown-notes-app,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes iphone; 
+ai free notes app,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)","seed: ai free notes app; price-sensitive; Haven core is free, sync is Pro"
+best note taking app no ai,no-ai-notes,commercial,,,,"autocomplete (google suggest, US)",seed: note taking app without ai; 
+best notes app no ai,no-ai-notes,commercial,,,,"autocomplete (google suggest, US)",seed: no ai notes app; 
+best notes app without ai,no-ai-notes,commercial,,,,"autocomplete (google suggest, US)",seed: notes app without ai; 
+ipad notes app no ai,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: notes app without ai; 
+ipad notes app without ai,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: notes app without ai; 
+journal app no ai,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: journal app no subscription; 
+no ai notes app,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: no ai notes app; 
+non ai notes app,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: no ai notes app; 
+note taking app ai free,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)","seed: note taking app without ai; price-sensitive; Haven core is free, sync is Pro"
+note taking app no ai,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: note taking app no subscription; 
+note taking app without ai,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: note taking app no subscription; 
+notes app without ai,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: notes app without ai; 
+notes taking app no ai,no-ai-notes,transactional,,,,"autocomplete (google suggest, US)",seed: notes app without ai; 
+ai note taking app no subscription,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: note taking app no subscription; AI-seeking intent; poor fit for Haven
+ai note taking app without subscription,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: note taking app without ai; AI-seeking intent; poor fit for Haven
+bear notes lifetime,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes one time purchase,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+best free notes app on iphone,no-subscription-pricing,commercial,,,,"autocomplete (google suggest, US)","seed: best notes app iphone; price-sensitive; Haven core is free, sync is Pro"
+best note taking app no subscription,no-subscription-pricing,commercial,,,,"autocomplete (google suggest, US)",seed: note taking app no subscription; 
+best notes app no subscription,no-subscription-pricing,commercial,,,,"autocomplete (google suggest, US)",seed: notes app no subscription; 
+evernote alternative cheaper,no-subscription-pricing,commercial,,,,"autocomplete (google suggest, US)",seed: evernote alternative; 
+free notes app no subscription,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)","seed: notes app no subscription; price-sensitive; Haven core is free, sync is Pro"
+free notes app with ai,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)","seed: ai free notes app; AI-seeking intent; poor fit for Haven; price-sensitive; Haven core is free, sync is Pro"
+ipad notes app without subscription,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: notes app no subscription; 
+note taking app no subscription,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: note taking app no subscription; 
+notes app with no subscription,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: notes app no subscription; 
+notes app without subscription,no-subscription-pricing,transactional,,,,"autocomplete (google suggest, US)",seed: notes app no subscription; 
+convert from notion to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: migrate from notion; Haven has Notion import
+convert notion notes to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+export data from notion to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+export notion as markdown,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: export notion to markdown; Haven has Notion import
+export notion database to markdown,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: export notion to markdown; Haven has Notion import
+export notion database to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+export notion files to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+export notion notes to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+export notion page as markdown,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: export notion to markdown; Haven has Notion import
+export notion page to markdown,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: export notion to markdown; Haven has Notion import
+export notion page to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+export notion table to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+export notion to markdown,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: export notion to markdown; Haven has Notion import
+import notes from notion to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+leave notion,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: leave notion; Haven has Notion import
+migrate data from notion to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+migrate from notion,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: migrate from notion; Haven has Notion import
+migrate from notion to apple notes,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: migrate from notion; Haven has Notion import
+migrate from notion to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: migrate from notion; Haven has Notion import
+migrate notes from notion to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: migrate from notion; Haven has Notion import
+migrate notion database to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: migrate from notion; Haven has Notion import
+notion export markdown,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion export markdown; Haven has Notion import
+notion to markdown,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to markdown; Haven has Notion import
+notion to markdown export,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to markdown; Haven has Notion import
+notion to obsidian,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+notion to obsidian import,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+notion to obsidian migration,notion-import-export,informational,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; Haven has Notion import
+best offline notes app,offline-notes-app,commercial,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+good offline notes app,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+google keep offline alternative,offline-notes-app,commercial,,,,"autocomplete (google suggest, US)",seed: google keep alternative; 
+notes app no internet,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: notes app no account; 
+notes app that works offline,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+offline first notes app,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline first notes; 
+offline notes app,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+offline notes app free,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)","seed: offline notes app; price-sensitive; Haven core is free, sync is Pro"
+offline notes app ios,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+offline notes app ipad,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+offline notes app iphone,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+offline notes app mac,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+offline notes taking app,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+onenote alternative offline,offline-notes-app,commercial,,,,"autocomplete (google suggest, US)",seed: onenote alternative; 
+private offline notes app,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+secure offline notes app,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+simple offline notes app,offline-notes-app,transactional,,,,"autocomplete (google suggest, US)",seed: offline notes app; 
+affine self hosted sync,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: self hosted sync; matches Haven Pro sync server
+anytype self hosted sync,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: self hosted sync; matches Haven Pro sync server
+bear notes self hosted,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; matches Haven Pro sync server
+best selfhosted notes,self-hosted-sync,commercial,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; matches Haven Pro sync server
+evernote alternative self hosted,self-hosted-sync,commercial,,,,"autocomplete (google suggest, US)",seed: evernote alternative; matches Haven Pro sync server
+joplin alternatives self hosted,self-hosted-sync,commercial,,,,"autocomplete (google suggest, US)",seed: joplin alternative; matches Haven Pro sync server
+joplin self hosted alternative,self-hosted-sync,commercial,,,,"autocomplete (google suggest, US)",seed: joplin alternative; matches Haven Pro sync server
+joplin self hosted sync,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: self hosted sync; matches Haven Pro sync server
+local first note app,self-hosted-sync,transactional,,,,"autocomplete (google suggest, US)",seed: local first apps; 
+local first notes app,self-hosted-sync,transactional,,,,"autocomplete (google suggest, US)",seed: local first notes app; 
+logseq alternative self hosted,self-hosted-sync,commercial,,,,"autocomplete (google suggest, US)",seed: logseq alternative; matches Haven Pro sync server
+markdown notes self hosted,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: markdown notes; matches Haven Pro sync server
+notes app without icloud,self-hosted-sync,transactional,,,,"autocomplete (google suggest, US)",seed: notes app without icloud; 
+onenote alternative self hosted,self-hosted-sync,commercial,,,,"autocomplete (google suggest, US)",seed: onenote alternative; matches Haven Pro sync server
+open source notes app,self-hosted-sync,transactional,,,,"autocomplete (google suggest, US)","seed: open source notes app; price-sensitive; Haven core is free, sync is Pro"
+self hosted note taking,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: self hosted note taking; matches Haven Pro sync server
+self hosted notes app,self-hosted-sync,transactional,,,,"autocomplete (google suggest, US)",seed: self hosted notes app; matches Haven Pro sync server
+self hosted notes sync,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: self hosted notes sync; matches Haven Pro sync server
+self-hosted keep notes,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; matches Haven Pro sync server
+selfhosted notes,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; matches Haven Pro sync server
+selfhosted notes server,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; matches Haven Pro sync server
+selfhosted notesnook,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; matches Haven Pro sync server
+selfhosted obsidian notes,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; matches Haven Pro sync server
+selfhosted standard notes,self-hosted-sync,informational,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; matches Haven Pro sync server
+daily voice journal app,voice-dictation (not offered),informational,,,,"autocomplete (google suggest, US)",seed: daily journal app; Haven removed voice dictation in v1.1.1; do not target
+dictation notes app iphone,voice-dictation (not offered),informational,,,,"autocomplete (google suggest, US)",seed: dictation notes app iphone; Haven removed voice dictation in v1.1.1; do not target
+second brain voicepad,voice-dictation (not offered),informational,,,,"autocomplete (google suggest, US)",seed: second brain; Haven removed voice dictation in v1.1.1; do not target
+self hosted voice notes,voice-dictation (not offered),informational,,,,"autocomplete (google suggest, US)",seed: selfhosted notes; Haven removed voice dictation in v1.1.1; do not target; matches Haven Pro sync server
+voice dictation notes,voice-dictation (not offered),informational,,,,"autocomplete (google suggest, US)",seed: voice dictation notes; Haven removed voice dictation in v1.1.1; do not target
+voice dictation notes iphone,voice-dictation (not offered),informational,,,,"autocomplete (google suggest, US)",seed: voice dictation notes; Haven removed voice dictation in v1.1.1; do not target
+apple notes or obsidian,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes vs obsidian; 
+apple notes vs obsidian,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: apple notes vs obsidian; 
+bear markdown vs obsidian,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs bear; 
+bear notes vs craft,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes vs evernote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes vs notion,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes vs obsidian,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes vs upnote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear versus apple notes,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear vs apple notes; 
+bear vs apple notes,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear vs; 
+bear vs evernote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear vs; 
+bear vs notion,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear vs; 
+bear vs obsidian,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear vs; 
+bear vs ulysses,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear vs; 
+bear vs upnote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: bear vs; 
+craft vs apple notes,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs apple notes; 
+notion or obsidian better,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion versus obsidian,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion to obsidian; 
+notion vs craft,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion vs obsidian,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion vs obsidian 2026,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion vs obsidian adhd,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion vs obsidian ai,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; AI-seeking intent; poor fit for Haven
+notion vs obsidian claude,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion vs obsidian comparison,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion vs obsidian cost,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+notion vs obsidian ipad,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: notion vs obsidian; 
+obsidian vs anytype,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs apple notes,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs bear,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs capacities,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs craft,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs evernote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs joplin,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs logseq,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs notion,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs onenote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs remnote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs roam,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs tana,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs ulysses,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+obsidian vs upnote,vs-comparisons,commercial,,,,"autocomplete (google suggest, US)",seed: obsidian vs; 
+add notes widget iphone,widget-lock-screen,transactional,,,,"autocomplete (google suggest, US)",seed: notes widget iphone; Haven has a widget
+apple notes widget iphone,widget-lock-screen,transactional,,,,"autocomplete (google suggest, US)",seed: notes widget iphone; Haven has a widget
+best notes widget iphone,widget-lock-screen,commercial,,,,"autocomplete (google suggest, US)",seed: notes widget iphone; Haven has a widget
+create notes widget iphone,widget-lock-screen,transactional,,,,"autocomplete (google suggest, US)",seed: notes widget iphone; Haven has a widget
+notes widget ios,widget-lock-screen,transactional,,,,"autocomplete (google suggest, US)",seed: notes widget iphone; Haven has a widget
+notes widget iphone,widget-lock-screen,transactional,,,,"autocomplete (google suggest, US)",seed: notes widget iphone; Haven has a widget
+backlinks apple notes,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: backlinks notes app; 
+backlinks joplin,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: backlinks; 
+backlinks notes,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: backlinks; 
+backlinks notion,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: backlinks; 
+backlinks obsidian,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: backlinks; 
+backlinks onenote,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: backlinks; 
+bear link notes,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+bear notes backlinks,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: bear notes; 
+note linking app,wiki-links-backlinks,transactional,,,,"autocomplete (google suggest, US)",seed: note linking app; 
+obsidian style wikilinks,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: wikilinks obsidian; 
+obsidian use wikilinks,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: wikilinks obsidian; 
+obsidian wikilink alias,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: wikilinks obsidian; 
+wiki link,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: wiki link; 
+wikilinks markdown,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: wikilinks markdown; 
+wikilinks obsidian,wiki-links-backlinks,informational,,,,"autocomplete (google suggest, US)",seed: wikilinks obsidian; 
+pkm app,zettelkasten-second-brain,transactional,,,,"autocomplete (google suggest, US)",seed: pkm app; 
+second brain,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: second brain; 
+second brain app,zettelkasten-second-brain,transactional,,,,"autocomplete (google suggest, US)",seed: second brain; 
+zettelkasten adhd,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 
+zettelkasten ai,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; AI-seeking intent; poor fit for Haven
+zettelkasten alternatives,zettelkasten-second-brain,commercial,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 
+zettelkasten app,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 
+zettelkasten app ios,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten app; 
+zettelkasten application,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten app; 
+zettelkasten approach,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 
+zettelkasten backlinks,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: backlinks; 
+zettelkasten basics,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 
+zettelkasten bear,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 
+zettelkasten categories,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 
+zettelkasten digital,zettelkasten-second-brain,informational,,,,"autocomplete (google suggest, US)",seed: zettelkasten; 

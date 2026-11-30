@@ -1,0 +1,3040 @@
+{
+ "haven": {
+  "slug": "haven",
+  "id": "6761369750",
+  "group": "haven",
+  "subtitle": "Fast, Private Markdown Notes",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Younes Haddaj",
+    "items": []
+   },
+   "Size": {
+    "summary": "2.3 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 17.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 17.0 or later.",
+     "**iPad**\nRequires iPadOS 17.0 or later.",
+     "**Mac**\nRequires macOS 14.0 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Yearly = $19.99",
+     "Monthly = $1.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2026 Haven Notes",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 1,
+  "mac_count": 5,
+  "phone_dims": [
+   "1284x2778"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Haven Notes",
+  "sellerName": "Younes Haddaj",
+  "averageUserRating": 0,
+  "userRatingCount": 0,
+  "releaseDate": "2026-04-10T07:00:00Z",
+  "currentVersionReleaseDate": "2026-05-18T21:38:10Z",
+  "version": "1.1.1",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/haven-notes/id6761369750?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/da/7f/75da7f7a-c32c-eb51-b40d-1b3bf8bc9327/04-find.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/2c/f0/d52cf023-cb2a-7c1c-1c7a-a10f2f44e9d5/05-stay.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/f1/25/b3f125a6-caa8-6870-9a20-49fa5936f0c7/03-organize.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/37/03/57370320-fa65-5239-7d7c-6440c1bac273/01-write.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/fc/9a/ecfc9ab6-7830-7ddf-77b6-793a45720af2/02-see.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/85/d0/9c85d054-b6ab-4318-a0f5-a78518b948ad/ipad-screenshot.png/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/6a/32/506a32f3-ec5d-7526-43b3-88855a7e00d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+  "description": "Haven Notes is a fast, private note-taking app built for people who think clearly. Write in Markdown with live formatting — bold, italic, headers, code blocks, and [[wiki links]] all render as you type. No buttons to click. Just write.\n\nWRITE BEAUTIFULLY\nHaven's editor renders Markdown inline. Type **bold** and see it bold. Type # Header and see it large. Type [[Note Title]] to link your ideas together.\n\nSEE YOUR IDEAS CONNECT\nEvery [[wiki link]] creates a connection. Open the Knowledge Graph to see your notes as a visual network. Discover relationships between ideas you didn't know existed.\n\nPRIVATE BY DESIGN\nNotes live on your device. Optional sync is end-to-end encrypted with AES-256. No analytics. No tracking. No AI reading your notes.\n\nFEATURES\n• Live Markdown formatting with syntax highlighting\n• [[Wiki links]] and backlinks for connected thinking\n• Interactive knowledge graph\n• Folders with colors, drag to reorder, and bulk move\n• Tags for cross-cutting themes\n• Full-text search with highlighted results\n• Face ID / Touch ID lock\n• End-to-end encrypted sync across devices (Pro)\n• Import from Notion\n• Home screen widget\n• Dark mode\n\nSUBSCRIPTION INFO\nHaven Pro unlocks cloud sync and end-to-end encryption.\n• Monthly: $2.99/month\n• Yearly: $19.99/year (best value)\n\nSubscriptions automatically renew unless cancelled at least 24 hours before the end of the current period. Manage in Settings > Apple ID > Subscriptions.\n\nTerms of Use: https://havennotes.app/terms\nPrivacy Policy: https://havennotes.app/privacy",
+  "releaseNotes": "Small maintenance update:\n• Removed voice dictation — the underlying speech recognition was unreliable and we'd rather ship nothing than something half-working.\n• Simplified the note list toolbar\n• Polish and small bug fixes",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "apple-notes": {
+  "slug": "apple-notes",
+  "id": "1110145109",
+  "group": "competitor",
+  "subtitle": "Take note of almost anything",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "User Content",
+     "Identifiers"
+    ]
+   },
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Usage Data"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Apple Inc.",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.0 or later.",
+     "**iPad**\nRequires iPadOS 15.0 or later.",
+     "**iPod touch**\nRequires iOS 15.0 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later.",
+     "**Apple Watch**\nRequires watchOS 26.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 32 more",
+    "items": [
+     "English, Arabic, Catalan, Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian Bokmål, Polish, Portuguese, Romanian, Russian, Simplified Chinese, Slovak, Spanish, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+",
+     "**Contains**\nMessaging and Chat\nUser-Generated Content"
+    ]
+   },
+   "Copyright": {
+    "summary": "Copyright © 2026 Apple Inc. All rights reserved.",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [
+   "Get the Most From iCloud+"
+  ],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 5,
+  "mac_count": 0,
+  "phone_dims": [
+   "1290x2796"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Notes",
+  "sellerName": "Apple Inc.",
+  "averageUserRating": 4.83847,
+  "userRatingCount": 676120,
+  "releaseDate": "2016-05-23T21:11:44Z",
+  "currentVersionReleaseDate": "2026-10-26T23:35:51Z",
+  "version": "2.12",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/notes/id1110145109?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/33/45/f833452a-b99e-b378-e885-e0e7d55a4913/01_shared-note.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/ca/dd/7acadddb-f939-11d1-a1b5-eb43e12d0721/02_pdf.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/61/3f/2a613f44-69e9-7505-9bf3-bb9931cea284/03_drawing.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/dc/20/fcdc20f8-e753-dc1e-13cc-014acaaa8a81/04_note-list.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/56/0d/da560dc8-8ea1-c434-a393-234db7170532/05_call-recording.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/74/d2/0f74d203-5dee-a7a2-6379-06e65f6f56da/01_sidebar.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/94/0a/cc940a11-8f60-4c3f-8366-7ef0a948fd8f/02_handwriting.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/ce/f4/25cef42f-247b-f72c-09e4-ba504a54ea99/03_tags.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/8b/f9/658bf9be-1e0d-54d6-b76f-dcba61fb6139/04_pdf.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/fe/13/46fe1394-b2e3-89eb-22e1-c5f5b0f0a1a5/05_quick-note.png/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/53/65/e853659a-0888-7264-743e-0e3875d1505f/notesCalistoga-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+  "description": "Notes is the best place to jot down quick thoughts or to save longer notes filled with checklists, images, web links, scanned documents, handwritten notes, or sketches. And with iCloud, it's easy to keep all your devices in sync, so you’ll always have your notes with you.\n\nFeatures\n\nPowerful note-taking\n• Add attachments - PDFs, photos, maps, web links, and more. \n• Record and transcribe audio directly into a note.\n• Scan paper documents with the built-in document scanner.\n• Secure sensitive or personal data in a locked note.\n• Create checklists. Make a grocery list, a wish list, or a to-do list, then tap to check off items as you go.\n• Apply different text styles, such as heading or body, bulleted lists, highlighting, and more.\n• Tap next to section headers to reveal a chevron to collapse text.\n• Add tables to quickly organize information.\n• Use your finger, or Apple Pencil on a compatible iPad, to sketch right in your note or an inline PDF. Choose from a variety of brush styles and colors, and add lines and grids to a note for easier writing and drawing.\n• Take a Quick Note without opening the app - add Quick Note to your Control Center, swipe up from the bottom right corner with an Apple Pencil on iPad, or use Fn-Q on a keyboard.\n\nOrganize and search\n• Search for text in notes, your handwriting, and even inside scanned documents and photos like receipts or bills.\n• Link from one note to another to connect ideas, content, or any information. Try typing >> for a shortcut to add links while writing in your note. \n• Keep your notes in folders and subfolders, or add tags to categorize them. Type or handwrite tags directly in your note - like #cooking or #expenses. \n• Automatically organize notes in a Smart Folder based on filters. Create rules to filter for Date Created, Checklists, Attachments, and more. \n \nCollaborate \n• Collaborate on entire shared folders or on specific shared notes.\n• Mention friends to notify them of important updates and link them directly to a shared note. \n• See what others added into a shared note while you were away with Activity view, a day-to-day list summary of activity from each collaborator. \n\nNotes for Apple Watch\n• View all of your iCloud notes right from your wrist; you can also pin notes, complete checklist items, or create new notes with dictation or Siri.\n\nCertain features are available only in select languages and regions.",
+  "releaseNotes": "Bug Fixes and Feature Enhancements",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "obsidian": {
+  "slug": "obsidian",
+  "id": "1557175442",
+  "group": "competitor",
+  "subtitle": "Your second brain on the go",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Dynalist Inc.",
+    "items": []
+   },
+   "Size": {
+    "summary": "40.7 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.6 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.6 or later.",
+     "**iPad**\nRequires iPadOS 15.6 or later.",
+     "**iPod touch**\nRequires iOS 15.6 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 41 more",
+    "items": [
+     "English, Albanian, Amharic, Arabic, Belarusian, Bengali, Cambodian, Catalan, Czech, Danish, Dutch, Finnish, French, Georgian, German, Hebrew, Hungarian, Indonesian, Irish, Italian, Japanese, Korean, Latvian, Malay, Nepali, Norwegian Bokmål, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Simplified Chinese, Slovak, Spanish, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Uzbek, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© Dynalist Inc.",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 7,
+   "videos": 0
+  },
+  "pad_count": 7,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Obsidian - Connected Notes",
+  "sellerName": "Dynalist Inc.",
+  "averageUserRating": 4.48102,
+  "userRatingCount": 2846,
+  "releaseDate": "2021-07-10T07:00:00Z",
+  "currentVersionReleaseDate": "2026-11-12T15:43:50Z",
+  "version": "1.15.1",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d2/2f/09/d22f093d-b50c-3bb2-6277-f119c1e71986/d3dde89e-453a-4ae6-bbd1-cacd5424afb5_1.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/00/aa/7a/00aa7a68-e75b-e84c-9359-8215e131c432/9ee95548-8b05-406b-a4f9-f9d2b42e8cb0_2.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/aa/1e/50/aa1e503e-a96a-70af-d352-3d613c293cef/769f649e-06d2-4d9b-8184-053fc5c53da8_3.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/4c/04/d9/4c04d969-bf6f-168b-25f8-94af958e14bc/86090b2d-b1b9-4e32-b612-01cf91d56e66_4.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/33/53/38/3353388d-d3f7-61d7-70f6-a1955cacc079/b3602843-b9b0-4f39-8098-639c867bab11_5.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/68/98/f4/6898f455-0d41-9534-dfa4-d1ce44604cdc/44ef04dd-c1bb-4737-88dc-106876ef5e41_6.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/25/b1/76/25b1760e-dbec-4bdb-e1b2-4f8ab2b7460c/1c3ca44c-2412-4fc2-b48e-023404bd0a36_7.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/c7/68/52/c7685221-5248-cbc6-c64e-f6f8fa22c34a/cdced8d4-cd57-4da8-95db-7f301ac13f2f_1.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/96/20/f9/9620f9c1-e2a9-7349-5650-92e90482d688/f62aa5f1-42c9-4d51-9349-c04fc933a4f9_2.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/68/ce/92/68ce9239-b223-c8b9-02c9-f1a853feafe4/f563b84c-73ba-4196-bb68-d0a25476aecc_3.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/e1/47/74/e14774e6-43fe-25e2-69e0-60aca33da61d/31e171a7-446e-4ae9-b8fc-43c6157e46c7_4.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/06/fd/fd/06fdfd3a-ef3e-a835-539f-922228368c5d/3a4e8a9b-b596-4439-b8f9-2b3cd00be7bc_5.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/38/f4/32/38f432ff-55dd-a5ad-8def-8c5215306c93/35e26b1d-b1f0-4476-b8d0-d9c55683e7cf_6.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d1/ad/2d/d1ad2ded-1e7e-6401-cfee-dcce1a09ffa5/f9ac4af0-f8ab-4fe9-ae01-9dcc623bf8e6_7.png/552x414bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/6e/41/9f6e419e-d85c-d3b6-550b-40c51bf9ff26/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+  "description": "Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files.\n\nIt is a second brain, for you, forever. Now available on the go for iOS!\n\nFeatures include:\n- Customizable toolbar\n- Pull down quick actions\n- Graph view\n- Community plugins\n- Themes\n- Sidebar pinning for tablet\n- iCloud vaults",
+  "releaseNotes": "New\n\n- iOS: Added an Obsidian tile to the Quick Capture home screen widgets.\n- Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app browser that slides up over your note.\n\nImprovements\n\n- Settings, menus and other sheets now open and close more smoothly.\n- Sidebars on phone stay in place and fade in as the note slides to the side. The Sliding sidebars setting has been removed.\n- Community plugins now load faster when Obsidian starts.\n- iOS: The small Quick Capture home screen widget now shows up to 4 tiles in a 2×2 grid.\n- iOS: Save Audio File in voice capture settings is now off by default. Turn it on to also keep the audio file.\n- iOS: Voice capture now starts a new line when you pause speaking for 2 seconds.\n- iOS: Signing up for an account now opens in a sheet that slides up from the bottom.\n- Manage vaults: Swiping from the edge of the screen now goes back.\n- Manage vaults: Renaming, moving, and deleting a vault are now in the ... menu at the top of the vault's screen.\n- Manage vaults: Each vault now shows where it's stored, file count, Sync vault, and community plugins before you open it. If community plugins were slow to load last time, it suggests opening in restricted mode.\n- Manage vaults: If a vault didn't finish opening last time, Obsidian now shows the vault screen instead of reopening it, including when opened from a link. The vault is marked in the vault list, and suggests opening in restricted mode.\n- Manage vaults: A new vault with the same name as a deleted, forgotten or renamed vault confirms again whether to trust community plugins.\n- Settings and Community plugins: Swiping back from the edge of the screen now takes a lighter flick, and the previous page slides in underneath.\n- Formatting buttons in the editor toolbar now highlight when their style is active.\n\nNo longer broken\n\n- iOS: Fixed the Add button in Quick Capture Locations staying greyed out after deleting every location, until you closed and reopened the sheet.\n- Tablet: Fixed an open sidebar staying in its old layout after resizing the app between tablet and phone sizes, such as in Split View.\n- Fixed settings and open tabs changed right before leaving the app sometimes going back to how they were the next time Obsidian opened.\n\nDevelopers\n\n- Sheets on phones no longer use --anim-motion-swing when opening.\n- On phones, the note and navbar get the is-sliding-sidebar class while a sidebar is open, and are dimmed by .workspace-drawer-backdrop and .workspace-drawer-navbar-backdrop. The sidebar itself no longer moves. The slidingSidebar config option has been removed.",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "bear": {
+  "slug": "bear",
+  "id": "1016366447",
+  "group": "competitor",
+  "subtitle": "Writing app, notepad & editor",
+  "privacy": [
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Shiny Frog Ltd.",
+    "items": []
+   },
+   "Size": {
+    "summary": "272.5 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 16 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 16 or later.",
+     "**iPad**\nRequires iPadOS 16 or later.",
+     "**iPod touch**\nRequires iOS 16 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later.",
+     "**Apple Watch**\nRequires watchOS 9.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 10 more",
+    "items": [
+     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Monthly Pro subscription = $2.99",
+     "Yearly Pro subscription = $29.99",
+     "Yearly Pro subscription = $39.99",
+     "Monthly Pro subscription = $3.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2026 Shiny Frog Ltd.",
+    "items": []
+   }
+  },
+  "editors_choice": true,
+  "featured_in": [
+   "Find the Perfect Note-Taking App for You"
+  ],
+  "phone_media_count": {
+   "screenshots": 10,
+   "videos": 0
+  },
+  "pad_count": 9,
+  "mac_count": 0,
+  "phone_dims": [
+   "1284x2778"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Bear Markdown Notes & Journal",
+  "sellerName": "Shiny Frog Ltd.",
+  "averageUserRating": 4.67587,
+  "userRatingCount": 6880,
+  "releaseDate": "2016-11-02T21:47:14Z",
+  "currentVersionReleaseDate": "2026-11-25T10:25:50Z",
+  "version": "3.0.6",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/bear-markdown-notes-journal/id1016366447?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/f4/84/06f484d8-a4ba-7b82-93a8-7c84c903df3c/Cover.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/4f/c4/c44fc439-8f00-b1c0-7ec2-ee368abce2ea/Markdown.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/ac/1c/3dac1c59-c8cf-f922-5483-911d6243620d/Keyboard.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/2d/28/702d28f2-42c1-114d-025a-8a72dce83d89/Marmaid__U0026_Mathjax.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/81/dc/3381dc18-2595-ddf5-9aa8-ccf98c5d72a7/Sketcher.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/e3/97/b6e397fc-85d9-5f92-a8a3-da1ab3b20679/Workspaces.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/fb/ac/48fbaca6-b2e3-5b6f-d8a2-aa2fdc2ced31/OCR_Search.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/eb/1e/6eeb1e05-91b9-c016-037e-ee53676c310f/Encryption.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/59/d9/b559d9fe-a06c-ebfa-1159-efc46434f66d/ToC__U0026_Stats.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/d9/80/1fd98063-418a-1a08-087d-2ca507b36839/Everything_else.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/82/22/208222cf-6172-929e-c70c-5f9ee642b92a/Markdown@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/5d/a4/255da43b-f090-cae8-9e4a-3542151859ba/Keyboard@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/93/19/349319cf-36e4-e732-656f-e811499de229/Marmaid__U0026_Mathjax@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/4e/9d/c24e9d45-f202-5f32-58c7-db81186725ed/Sketcher@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/ab/9d/36ab9dc7-f198-ae0d-5cb2-2e5b5ca0fbdb/Workspaces@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/14/21/aa142158-a2e6-c60e-1f8a-51e40bec1a55/OCR_Search@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/2b/4c/7c2b4c96-a685-69fc-9414-39f6106d00e8/Encryption@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/66/b3/9d66b33e-6be5-487d-9790-401179b70950/Toc__U0026_Stats@2x.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/ff/65/5eff65f7-3f7d-1516-d8ec-4e9c84b39609/Everything_else@2x.png/552x414bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/12/02/3612022e-1679-d4bf-303c-10db0795bd87/AppIcon-26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+  "description": "Bear is a beautiful, powerfully simple Markdown app to capture, write, and organize your life.\n​\nTake notes, plan your day, journal thoughts, organize tables, create lists and tasks, sketch ideas, link notes together, write a book, and much more. Bear is used by writers, lawyers, chefs, CEOs, teachers, doctors, engineers, students, parents.. you get the picture. Getting started couldn’t be faster—no signup and no account. Just open a note and write naturally.\n​\n\"My journaling app of choice is Bear\" - Kit Eaton, New York Times\n​\n* 2017 Apple Design Award \n* 2016 App Store App of the Year\n* Editors' choice for 7 consecutive years\n* Most of our parents love it\n​\n## BEAUTIFUL. SIMPLE. POWERFUL. PRIVATE\n\n- Tools stay out of your way so you can just write\n- Sketch ideas on iPad with an extendable canvas and Apple Pencil (and other styli)\n- Clip web pages and other content with Bear’s app extension\n- The redesigned Info Panel now with Table of Contents and Backlinks\n- Use Apple Watch to dictate and append to recent notes\n- Support for all the scripts including RTL languages like Arabic, Hebrew, and Persian\n- Easily create notes with Siri and Shortcuts\n- Your notes, not ours - Bear is private at its core: We cannot see your notes, tags, or anything else\n​\n## FLEXIBLE MARKDOWN\n​\n- Work in plain text - easy to move between apps\n- Still use formatting like bold, italics, strikethrough, links, tables, and more with Markdown\n- Combine text styles like bold and underline, even in headings\n- Markdown hides for a clean reading experience\n- Use WikiLinks to connect notes and build a personal wiki or knowledge management tool\n​\n## GET ORGANIZED with #tags, tasks, and more\n​\n- Add #tags, #multi-word tags# and even #multiple/nested/tags anywhere in a note for quick organization\n- Pin important tags to the top of the Sidebar\n- Make important tags stand out in the Sidebar with TagCons\n- Add tasks to notes and easily view all notes that include tasks\n- Fold sections to get them out of the way\n​\n## SHARING MADE EASY\n​\n- Export notes to plain text, Markdown, TextBundle, Bear note, and rich text\n- Export notes to HTML, DocX, PDF, JPG, and ePub (Bear Pro required)\n- Easily share your notes to any third-party app with the Share Sheet\n​\n## SEARCH FAR AND WIDE\n​\n- Use Spotlight to search your notes from anywhere\n- Search for text inside photos and PDFs (Bear Pro required)\n- Focus on specific types of notes with powerful Special Searches like @todo, @images, and @yesterday \n​\n## CREATE YOUR COZY SPACE\n​\n* Pick from nearly 30 themes for the perfect writing space in both Light and Dark Mode (Bear Pro required)\n* Choose an app icon that speaks to your personality (Bear Pro required)\n* Set your own fonts for plain text, headings, and code\n* Set line height and width, paragraph spacing, and more\n​\n## GET MORE WITH BEAR PRO\n​\nOne subscription enables a variety of features on all your devices and keeps the Bear hugs coming.\n​\n- Sync notes between your iPhone, iPad, and Mac via iCloud\n- Encrypt individual notes with a password that is entirely private to you\n- Lock Bear with Face/Touch ID\n- Export to more formats including HTML, DocX, PDF, JPG, and ePub\n- Search for text inside images and PDFs in Bear notes\n- Over 30 beautiful app themes & app icons\n​\n$2.99 monthly\n$29.99 yearly\n14-day free trial\n​\n-----\nPrice may vary by location. Subscriptions will be charged to your credit card through your App Store account. Your subscription will automatically renew unless canceled at least 24 hours before the end of the current period. You will not be able to cancel the subscription once activated. After purchase, manage your subscriptions in App Store Account Settings. Any unused portion of a free trial period will be forfeited when the user purchases a subscription.\n-----\n​\nbear@shinyfrog.net\nTwitter: BearNotesApp\nReddit: reddit.com/r/BearApp\nFacebook: BearNotes\nInstagram: BearNotesApp\nPrivacy Policy: http://www.bear.app/privacy/\nTerms of Service: http://www.bear.app/terms/",
+  "releaseNotes": "You can now access your notes via Bear Web!",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "standard-notes": {
+  "slug": "standard-notes",
+  "id": "1285392450",
+  "group": "competitor",
+  "subtitle": "End-to-end encrypted notes",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Standard Notes Ltd.",
+    "items": []
+   },
+   "Size": {
+    "summary": "94 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.1 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.1 or later.",
+     "**iPad**\nRequires iPadOS 15.1 or later.",
+     "**iPod touch**\nRequires iOS 15.1 or later.",
+     "**Mac**\nRequires macOS 12.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Professional Plan = $119.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2025 Standard Notes Ltd.",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 5,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Standard Notes",
+  "sellerName": "Standard Notes Ltd.",
+  "averageUserRating": 4.67415,
+  "userRatingCount": 3824,
+  "releaseDate": "2017-10-13T15:00:44Z",
+  "currentVersionReleaseDate": "2026-11-03T00:45:23Z",
+  "version": "3.203.0",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/standard-notes/id1285392450?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/67/ba/f1/67baf14d-f5ee-90c3-33b1-981a5c68daae/pr_source.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/08/b5/39/08b539d6-a5cf-a084-8b60-fff05e3dfdb1/pr_source.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/75/f3/cd/75f3cd2a-66df-4efd-a54e-172f618ba1a0/pr_source.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/88/29/4b/88294b97-f0d3-1262-9721-14facceb7249/pr_source.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/b0/91/7b/b0917b17-444f-1a56-2ea7-52a7faeba4e2/pr_source.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/6b/9f/00/6b9f0028-a368-5cbd-778f-65eba79e8748/pr_source.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/0f/4f/e6/0f4fe653-7dbd-92a3-8eda-29cd7a88f848/pr_source.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/cb/52/b3/cb52b34f-7379-4f3b-af02-a818b2d7bf3f/pr_source.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/a2/46/8c/a2468cfb-2940-b313-e5ab-95f52a9ff855/pr_source.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/e9/06/66/e90666c0-3de6-9ffa-5c2c-047da3d09fcb/pr_source.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a2/1c/9da21cf3-d126-8b3d-bb63-6cd880c381f9/Blue-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+  "description": "Standard Notes is a private and secure end-to-end encrypted notes app. It allows you to write and sync your notes across all your devices, including your iPhone, iPad, Mac, and web browser.\n\nPrivate means your notes are end-to-end encrypted, so only you can read your notes. Even we can't read the contents of your notes.\n\nSimple means it does one job and does it well. Standard Notes is a safe and lasting place for your life's work. Our focus is making it easy to write notes wherever you are and syncing them with encryption to all your devices.\n\nOur users love us for:\n• Personal Notes\n• Tasks & Todos\n• Passwords & Keys\n• Code & Technical Procedures\n• Private Journal\n• Meeting Notes\n• Cross-platform Scratchpad\n• Books, Recipes, & Movies\n• Health & Fitness Log\n\nStandard Notes comes free with:\n• Seamless sync across all your devices, with easy to use applications on iPhone, iPad, Mac, web browsers, and other platforms.\n• Offline access, so you can access your downloaded notes even without a connection.\n• No limit on number of devices.\n• No limit on number of notes.\n• Passcode lock protection, along with Touch ID and Face ID protection.\n• A tagging system to organize your notes (like #work, #ideas, #passwords, #crypto).\n• The ability to pin, lock, protect, and move notes to trash, which allows you to recover deleted notes until the trash is emptied.\n\nStandard Notes is completely open-source, which means when we say your notes are encrypted with industry-leading XChaCha-20 encryption, and that only you can read your notes, you don't have to take our word for it. Our code is open to the world to audit.\n\nWe made Standard Notes simple because longevity is important to us. We want to make sure we're here, protecting your notes, for the next hundred years. You shouldn't have to find a new notes app every year.\n\nTo sustain our development, we offer optional paid subscriptions which give you access to powerful tools like:\n• Productivity editors (like Markdown, Code, Spreadsheets)\n• Beautiful themes (like Midnight, Focus, Solarized Dark)\n• Powerful cloud tools including daily backups of your encrypted data delivered to your email inbox every day, or backed up to your cloud provider (like Dropbox and Google Drive).\n\nWe're always happy to talk, whether it be a question, thought, or issue. Please feel free to email us any time at help@standardnotes.com. When you take the time to send us a message, we'll be sure to do the same.\n\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "releaseNotes": "Introduces localization with support for multiple languages.",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "notesnook": {
+  "slug": "notesnook",
+  "id": "1544027013",
+  "group": "competitor",
+  "subtitle": "Encrypted notes & secure vault",
+  "privacy": [
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Usage Data",
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Streetwriters Private Limited",
+    "items": []
+   },
+   "Size": {
+    "summary": "85.7 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.6 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.6 or later.",
+     "**iPad**\nRequires iPadOS 15.6 or later.",
+     "**iPod touch**\nRequires iOS 15.6 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+",
+     "**Contains**\nUser-Generated Content"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Notesnook Pro = $4.49",
+     "Notesnook Essential Plan = $1.99",
+     "Notesnook Pro Plan = $6.99",
+     "Notesnook Essential Plan = $19.99",
+     "Notesnook Pro Plan = $69.99",
+     "Notesnook Pro = $4.49",
+     "Notesnook Believer Plan = $8.99",
+     "Notesnook Pro = $49.99",
+     "Notesnook Pro = $49.99",
+     "Notesnook Believer Plan = $89.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2024 Streetwriters (Private) Limited",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 8,
+   "videos": 0
+  },
+  "pad_count": 8,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Notesnook: Private notepad",
+  "sellerName": "Streetwriters Private Limited",
+  "averageUserRating": 4.6899,
+  "userRatingCount": 703,
+  "releaseDate": "2021-01-14T08:00:00Z",
+  "currentVersionReleaseDate": "2026-11-24T18:34:21Z",
+  "version": "3.4.17",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/notesnook-private-notepad/id1544027013?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/86/02/df86028c-718c-ace3-4dc3-cd7b3007cee0/53a0e43f-ce4f-4569-815c-4a1bf03a776b_AppStore_5_5_01.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/af/dd/4dafdd5e-1e85-b778-de20-b8470bae8601/b3a2b680-365f-44cd-97c2-e7d00e712404_AppStore_5_5_02.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/21/66/8e216605-aac8-1ea0-18c4-3c0756a6eabb/03fecdb6-636f-48a7-89dd-e150d96ab655_AppStore_5_5_05.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/90/8f/59908fe1-8bb8-3cc1-e0f5-1ddfa321658c/7348bcfb-cfd7-4391-979b-12608bd89cdf_AppStore_5_5_05-3.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/78/d5/3a78d59d-3634-9e78-aea5-4ff5b60adedc/f137db85-637c-48c5-8c65-fbf2a97d8d57_AppStore_5_5_05-2.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/93/04/4a93041a-4652-3571-8a9c-cffd2e0788e1/f3510729-2df5-4f78-ac3a-d37eaee21bb2_AppStore_5_5_05-1.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/82/73/cb827323-08e6-4e7c-69a6-e9f0a5c89af6/00f396c6-f6c4-45f7-a46f-d8661e5266b2_AppStore_5_5_03.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/e4/22/4ae422cd-6747-55af-a89f-b701a26da141/164bb0cf-9efc-49da-b29f-31c46c371648_AppStore_5_5_04.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/e2/57/52e25719-b0af-8387-b43a-cdfd65b2319b/a1b1a473-d16d-4cbd-a7fb-aab6203b2411_Apple_iPad_Pro_13_Inch_Screenshot_0.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/b5/92/cbb592ec-62ee-7a56-721f-a08d1075c072/ea08dea3-d8b5-44ca-968a-81b41eb71471_Apple_iPad_Pro_13_Inch_Screenshot_1.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/15/06/1d1506dc-6f72-5d70-67b5-164e94888ec7/81eb830d-a07c-4ae1-b004-c5ab8bd7c612_Apple_iPad_Pro_13_Inch_Screenshot_2.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/72/2a/6f722a79-acbc-01f8-7277-ccab2a276670/0d985841-08b3-46e2-841c-e1f067f68e7e_Apple_iPad_Pro_13_Inch_Screenshot_4.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/a1/61/fca16101-3342-2fab-8f67-ec0e3eef8c72/8b74dd21-73cc-4098-a17f-aebca19c48ae_Apple_iPad_Pro_13_Inch_Screenshot_5.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/05/e5/8105e58a-c103-5b46-9402-e63cae6269fe/9f96d296-4484-4567-a4e1-c329d110f5fb_Apple_iPad_Pro_13_Inch_Screenshot_6.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/27/8a/94278a44-df12-0caa-f6cf-64c8f3e296f8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+  "description": "Your notes are yours. Notesnook encrypts every one of them on your device before it ever reaches the cloud — so no one can read them. Not advertisers, not us.\n\nUNLIMITED NOTES. EVERY DEVICE. FREE.\nMost note apps cap the free plan until it hurts. Others stop after a few dozen notes. Notesnook never limits how much you write or how many devices you sync.\n\nA REAL EDITOR\nHeadings, tables, code blocks, maths, outlines, Markdown and full-quality images. Notes that hold up whether you are writing a shopping list or a thesis chapter.\n\nORGANISED AT ANY SIZE\nNested notebooks, tags, colours, pinned and favourite notes, and search that stays instant at 10,000 notes. Link notes to each other and build your own private wiki.\n\nPRIVACY YOU CAN CHECK YOURSELF\n• End-to-end encryption is always on — you cannot switch it off, so you cannot forget\n• Encrypted on your device, in transit and at rest, using XChaCha20-Poly1305 and Argon2\n• Even your notebook and tag names are encrypted\n• 100% open source under AGPLv3 — read every line, or run your own sync server\n• Recommended by Privacy Guides\n\nIMPORT YOUR OLD NOTES\nBring your notes, notebooks and tags with you. Import from your previous notes app, plus plain Markdown and HTML files.\n\nEVERYWHERE YOU WRITE\niPhone, iPad, Mac and the web. Sync is instant, and encrypted the whole way.\n\nALSO INSIDE\n• Web clipper — save any article, ad-free and offline\n• Reminders across all your devices\n• Note version history, so nothing is ever really lost\n• Publish a note to a shareable link\n• Dark mode and custom themes\n\nFREE FOREVER\nUnlimited notes, unlimited devices, 50 notebooks, 50 tags and full end-to-end encryption. No ads. No trial countdown.\n\nPAID PLANS\nAdd task lists, callouts, recurring reminders, more storage, and — on Pro — app lock, an encrypted vault and full-quality images. From $19.99 a year.\n\nQuestions or feedback: support@streetwriters.co\nPrivacy policy: https://notesnook.com/privacy\nTerms: https://notesnook.com/terms",
+  "releaseNotes": "- Minor bug fixes and improvements\n\nThank you for using Notesnook!",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "simplenote": {
+  "slug": "simplenote",
+  "id": "289429962",
+  "group": "competitor",
+  "subtitle": "Simple notes, todos and memos",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Contact Info",
+     "User Content",
+     "Identifiers",
+     "Usage Data",
+     "Diagnostics"
+    ]
+   },
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Identifiers"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Automattic, Inc.",
+    "items": []
+   },
+   "Size": {
+    "summary": "11.5 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.0 or later.",
+     "**iPad**\nRequires iPadOS 15.0 or later.",
+     "**iPod touch**\nRequires iOS 15.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 19 more",
+    "items": [
+     "English, Arabic, Dutch, French, German, Greek, Hebrew, Indonesian, Italian, Japanese, Korean, Persian, Portuguese, Russian, Simplified Chinese, Spanish, Swedish, Traditional Chinese, Turkish, Welsh"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2024 Automattic",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 6,
+  "mac_count": 0,
+  "phone_dims": [
+   "1284x2778"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Simplenote",
+  "sellerName": "Automattic, Inc.",
+  "averageUserRating": 4.74444,
+  "userRatingCount": 4324,
+  "releaseDate": "2019-02-12T08:00:00Z",
+  "currentVersionReleaseDate": "2024-11-04T03:41:39Z",
+  "version": "4.55",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/simplenote/id289429962?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/7d/ea/a2/7deaa288-6455-bc98-da97-4e820ca5951b/89bba97b-983c-4484-8341-aaefe6d5b750_iPhone_8_Plus-01.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/04/f4/ea/04f4eab2-2abd-8376-4bb0-ba8d9b48c946/c6f2009f-8c92-4d3d-9a65-089ec915de40_iPhone_8_Plus-02.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/9d/c2/ca/9dc2caab-563b-ae61-8bf3-250790ffae05/d8b31795-7ddc-4b52-be12-4520b2793887_iPhone_8_Plus-03.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/b0/83/6f/b0836f92-7edd-7a94-60ae-832524a3e2ec/7e4cf216-13eb-46c2-a21b-48f7ab9e236d_iPhone_8_Plus-04.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/79/51/35/7951353f-49eb-b664-ba98-58b17f5f2877/4a8e4e8d-5767-4568-8fb6-b8707f08e5c1_iPhone_8_Plus-05.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/fd/bb/10/fdbb1057-8f69-7405-61f5-ab4d61d31c59/68a7d29d-c155-46d8-85aa-f993c7a952c3_iPhone_8_Plus-06.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/09/3f/bb/093fbb0c-cd90-7244-9f8b-d78c54b640b0/tns.dbtwwwkg.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/e3/68/28/e3682856-f159-cf4c-b78e-52e6240262dd/tns.mftsaxpi.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/c6/d5/f0/c6d5f0b3-4b10-2bee-1c3d-b1c2ef3b3457/tns.qnoyjrdb.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/bd/a8/15/bda8156e-fee0-d3fd-c7c1-9bd2e74c7476/tns.artklncx.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/dc/5f/32/dc5f3231-56a1-bdc1-7db7-33054353ef20/tns.mqfhhkxd.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/36/ad/46/36ad46bb-d63f-e204-7548-31d5a3f95b67/tns.oxtwmeir.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/45/67/7045673b-5e74-76ae-a026-af4b96071bed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+  "description": "Simplenote is an easy way to take notes, create to-do lists, capture ideas, and more. Open it, jot down some thoughts, and you're done. As your collection grows, stay organized with tags and pins, and find what you need with instant search. Since Simplenote will sync across your devices for free, your notes are with you at all times.\n\n- A simple, note taking experience\n- Sync everything across all your devices\n- Collaborate and share\n- Stay organized with tags\n- Log in with your email or WordPress.com account\n\nSYNC WITH CONFIDENCE\n- Automatically sync seamlessly across any computer, phone or tablet.\n- Back up and sync everything as you take notes, so you never lose your content.\n\nCOLLABORATE AND SHARE\n- Collaborate and work together -- share ideas with a colleague, or write a grocery list with your roommate.\n- Choose whether to publish your content to the web, and share a link with whoever you want.\n- Publish directly to a WordPress site by connecting your WordPress.com account.\n- Quickly and easily share with third-party apps.\n\nORGANIZE AND SEARCH\n- Stay organized with tags, and use them for quick searching and sorting.\n- Instantly find what you’re looking for with keyword highlighting.\n- Use markdown to add formatting.\n- Create to-do lists.\n- Choose the sorting order of your notes and tags.\n- Pin the notes that you use the most.\n- Edit tags directly by renaming and reordering.\n- Protect your content with a passcode lock.\n\n--\n\nPrivacy Policy: https://automattic.com/privacy/\nTerms of Service: https://simplenote.com/terms/\nCalifornia Users Privacy Notice: https://wp.me/Pe4R-d/#california-consumer-privacy-act-ccpa\n\n--\n\nVisit simplenote.com to download Simplenote for your other devices.",
+  "releaseNotes": "- Updated icons to work with new iOS 18 styles\n- Add fall back login with username and password option to login\n- Updated link to privacy notice for California users",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "upnote": {
+  "slug": "upnote",
+  "id": "1389634515",
+  "group": "competitor",
+  "subtitle": "Beautiful. Simple. Easy to use",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "UpNote Pte. Ltd.",
+    "items": []
+   },
+   "Size": {
+    "summary": "84.7 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.6 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.6 or later.",
+     "**iPad**\nRequires iPadOS 15.6 or later.",
+     "**iPod touch**\nRequires iOS 15.6 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 18 more",
+    "items": [
+     "English, Czech, Danish, Dutch, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Simplified Chinese, Spanish, Swedish, Traditional Chinese, Turkish, Ukrainian, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Premium monthly subscription = $1.99",
+     "Life-time upgrade to Premium = $34.99",
+     "Life-time upgrade to Premium = $39.99",
+     "Life-time Upgrade = $29.99",
+     "Life-time Upgrade to Premium = $24.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© UpNote Pte. Ltd. 2026",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 7,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "UpNote - notes, diary, journal",
+  "sellerName": "UpNote Pte. Ltd.",
+  "averageUserRating": 4.69395,
+  "userRatingCount": 1075,
+  "releaseDate": "2018-06-24T21:46:18Z",
+  "currentVersionReleaseDate": "2026-10-23T19:44:23Z",
+  "version": "9.22.11",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/upnote-notes-diary-journal/id1389634515?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/37/2e/74372eae-d2b0-8550-25e2-4a93457565ff/d0ddf798-add0-4bfe-879c-357f97af258f_iphone-1-min.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/b9/be/17b9be84-3054-02a0-96b7-7f4f847a3638/89419369-3352-49c0-a176-33e52d6305c0_iphone-2-min.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/d3/14/9dd314ad-c864-1ff7-33c3-459f95795dec/35485d05-942f-48a9-b42a-ba13381f1dd9_iphone-3-min.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/f3/c4/5ff3c476-6ff2-ea86-e977-8c0e6e3f1b84/ddce7622-3ae7-472d-bb9f-5867eea772fb_iphone-4-min.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/5d/a2/845da22b-506a-dca1-969e-ba0cc8c7f4fe/231f6304-84ec-4bcd-8960-58dcad8171d4_iphone-5-min.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/b3/39/cab33925-0ab8-dc24-515b-f7c8f81f2753/7887d7d2-7dfb-49b1-8a2a-89a9039a2f43_ipad-1-min.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/f6/e4/3cf6e45a-bd78-894d-7a09-7867a57a9f97/4ed765a4-7d9b-4ee3-b0d7-0126e8e26278_ipad-2-min.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/65/c7/c965c7be-c98b-811b-f0dd-2573f70c9aad/019bb384-7714-49a9-a5c8-722d211ea61e_ipad-3-min.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/90/a4/4090a446-8822-2ff8-c67f-cce4f3d9c91a/067b90e3-7cdd-477a-b763-a30d252a7861_ipad-4-min.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/db/63/47db6386-d896-785c-f1e3-c3aef3da830b/d7e1733e-a3cb-4fc1-822d-6ecbe9ef5477_ipad-5-min.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/4e/26/4d4e2633-bfd5-0bde-a5c8-d1179c218a6c/fd4b7953-4498-42da-a7fe-513dfff9cc65_ipad-6-min.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/6b/fe/ab6bfef4-ee6f-3171-0a67-eec9749933d7/551ed63b-210c-4a5a-9d68-c8ef7c2990d4_ipad-7-min.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/0c/70/f10c70e2-1b0e-6be8-acca-7187fcb8e4ae/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+  "description": "UpNote is a clean and beautiful app for writing and organizing. It's easy to use with rich features and delightful experience.\n\nUpNote is designed to help you take notes easily and stay focused on what matters most.\n\nUpNote has beautiful fonts and elegant themes that you can adjust to make your writing experience most comfortable and pleasant.\n\nUpNote is an ideal place to keep your diary and journal. It has a powerful lock feature so that you can rest assured that your notes stay private and secure. You can also use Touch ID or Face ID to securely unlock your notes.\n\nUpNote’s intuitive organizing system will keep your note space neat and light. There are many ways to organize your notes: putting them into notebooks, pinning your notes to the top of the note list, bookmarking them for quick reference or linking to other notes. You can also close any notebooks to focus on only most important one.\n\nUpNote’s rich editor makes it perfect for planning and managing your tasks. Simply write down your to-do list and have them synced to all your devices.\n\nUpNote offers highlight, text colors, table, nested list, code and many other important formatting tools so that you could easily format your notes.\n\nUpNote syncs notes instantly on all devices. It also works reliably offline, so you could take note anytime, anywhere.\n\nIf you are a markdown user, UpNote is great for you too. It has intuitive shortcuts based on markdown, which makes it more fun to write notes. You can also export your notes to Markdown or PDF.\n\nTry UpNote now and you will fall in love with it!\n\n----\n\nUpgrade to Premium to get full power of UpNote:\n- Lock your notes and notebooks\n- Insert table and attachments\n- Write unlimited number of notes\n- Elegant themes and notebook covers\n- Export to text PDF, HTML and Markdown\n\n----\n\nPrice may vary by location. Subscriptions will be charged to your credit card through your iTunes account. Your subscription will automatically renew unless canceled at least 24 hours before the end of the current period. You will not be able to cancel the subscription once activated. Manage your subscriptions in Account Settings after purchase. Any unused portion of a free trial peri​od will be forfeited when the user purchases a subscription.\n\n----\n\nIf you have any question or feedback, we would love to hear it. Send an email to support@getupnote.com, and we would love to get in touch with you!\n\n----\n\nPrivacy policy: https://getupnote.com/privacy.html\nTerms of use: https://getupnote.com/terms.html",
+  "releaseNotes": "Optimized for iPhone Duo.",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "joplin": {
+  "slug": "joplin",
+  "id": "1315599797",
+  "group": "competitor",
+  "subtitle": "Note taking and to-do app",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Laurent Cozic",
+    "items": []
+   },
+   "Size": {
+    "summary": "76.3 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.6 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.6 or later.",
+     "**iPad**\nRequires iPadOS 15.6 or later.",
+     "**iPod touch**\nRequires iOS 15.6 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2016-2026 Laurent Cozic",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 6,
+   "videos": 0
+  },
+  "pad_count": 4,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Joplin",
+  "sellerName": "Laurent Cozic",
+  "averageUserRating": 4.13016,
+  "userRatingCount": 484,
+  "releaseDate": "2017-11-21T15:57:21Z",
+  "currentVersionReleaseDate": "2026-11-20T21:25:24Z",
+  "version": "13.7.8",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/joplin/id1315599797?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/0d/85/930d85d3-d2ae-3c7d-66db-fcaebc6913f8/pr_source.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/43/d9/cc43d908-1411-d2eb-55d2-af1c04ba04b4/pr_source.png/552x414bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/ec/fa/a2ecfa23-a183-84e1-04a1-87fd44226a32/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+  "description": "Privacy-first app\n\nCapture your thoughts freely and without distractions, tracking, or ads. With Joplin’s end-to-end encryption and open-source code, you can concentrate on your ideas and tasks without worrying about your privacy.\n\n\nCapture multimedia notes\n\nCapture multimedia notes effortlessly. In Joplin you can :\n\n• create manuscript notes,\n• transcribe speech to note,\n• add multimedia: photos, videos, PDFs, and images,\n• insert documents as attachments,\n• create math expressions, add tables, write code and insert diagrams,\n• create to-dos and add reminders.\n \nOrganise your ideas\n\nOrganise your notes into notebooks. Connect your notes with tags by subject or priority. Use colours and rich text editor to format your notes with ease. Make task lists, create to-dos and add reminders. Effortlessly find your notes, even within PDFs and images, thanks to the powerful search feature enhanced by Optical Character Recognition (OCR) technology. Use Joplin to store your bills, lecture notes, photos or receipts.\n\nReliable synchronisation\n\nAccess your notes from computer, phone or tablet by synchronising with various services including Joplin Cloud, Dropbox and OneDrive. Seamlessly move from one device to another.\n\nOffline-first\n\nYou can access your notes anytime and anywhere, even without Internet. If you’re using Joplin on multiple devices, they will synchronise and update once you regained the connection.\n\nEnhance your productivity across devices\n\nExtend your note-taking experience by using Joplin on additional devices such as a desktop computer or tablet. Make the most of each device by using its specific features. On the desktop app, use a web clipper extension, wide-range of community plugins and a Markdown editor. Experience flawless handwriting and drawing on your tablet.\n\nJoin active community\n\nConnect with Joplin’s vibrant community on Joplin Forum. It’s a place where users can share ideas, ask questions, exchange information and give feedback. Joplin’s dynamic community also develops powerful plugins, so you can customise your app to suit your needs.",
+  "releaseNotes": "https://joplinapp.org/help/about/changelog/ios/",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1
+  ]
+ },
+ "noteplan": {
+  "slug": "noteplan",
+  "id": "1505432629",
+  "group": "competitor",
+  "subtitle": "Markdown, Planner, Calendar",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Purchases",
+     "Contact Info",
+     "Identifiers",
+     "Usage Data"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "NotePlan LLC",
+    "items": []
+   },
+   "Size": {
+    "summary": "214.2 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 16.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 16.0 or later.",
+     "**iPad**\nRequires iPadOS 16.0 or later.",
+     "**Mac**\nRequires macOS 13.0 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 9 more",
+    "items": [
+     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Personal Monthly = $11.99",
+     "Personal Monthly = $12.00",
+     "Personal Annual = $99.99",
+     "Personal Annual = $119.99",
+     "Personal Monthly = $6.99",
+     "Personal Monthly = $12.00",
+     "Personal Annual = $59.99",
+     "Personal Weekly = $4.99",
+     "Personal Annual = $99.99",
+     "Business Class = $199.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2016 - 2026 NotePlan LLC",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 10,
+   "videos": 0
+  },
+  "pad_count": 10,
+  "mac_count": 10,
+  "phone_dims": [
+   "1242x2688",
+   "1284x2778"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "NotePlan - To-Do List & Notes",
+  "sellerName": "NotePlan LLC",
+  "averageUserRating": 4.79373,
+  "userRatingCount": 1532,
+  "releaseDate": "2020-11-23T08:00:00Z",
+  "currentVersionReleaseDate": "2026-10-23T22:04:42Z",
+  "version": "3.22",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/noteplan-to-do-list-notes/id1505432629?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/ba/56/b9ba563b-e6f5-ec5c-54bb-eb9d68cba7a8/1bd4cfb8-457b-4e8f-a91a-db9049865970_1.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/3c/be/7a3cbe33-6b4d-eda8-16d6-ccc25ca667c2/99a5b693-ccb4-481f-a74d-00c1c3ba5868_2.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/0d/1c/a90d1cac-3eec-0e13-5d3f-395ff4c5982b/4ad3a884-b879-4f6f-8adc-60be23eb5445_3.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/fa/63/26fa63f3-5af1-f649-9b1f-0ce05c4e8dc5/2155c707-c7e4-41f9-ad7e-f89d820fb003_3.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/d5/da/4dd5dad6-cb81-9dee-a04f-0f586460db4d/79c98fa4-cf03-455e-9dd5-644075161f3d_4.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/7e/37/7b7e37d3-fe0a-8eb8-d56e-f395a5192888/ef32a1c2-2a92-47e3-b334-3594ea99fa5b_5.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/ea/52/8cea52ac-f80f-ec70-f10e-7900f1f6e263/b498c1a5-8eec-46bd-bd73-53a1af8d4e87_6.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/7a/83/d27a83ee-3927-0e76-b7a6-0b8c56c0ccac/32f6bbeb-95c3-4bd5-93fe-9e7abb5984c4_7.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/c5/b0/efc5b078-5315-ec4f-e001-cf338b3ebd5f/182a737a-2623-4cfa-bf96-26875f4f69c4_8.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/9a/34/d69a34ac-613d-d4b3-b3b6-7fac9beb635e/1d86d75b-e2e9-4582-976b-2c13cac2a171_9.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/a4/fc/74a4fcf4-7387-c7e7-15bd-f02acea219c3/97b84944-a5f5-4c56-8dee-650598e21bd6_1.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/1d/a7/c81da7a4-34c3-aaef-e32f-79d9179ce851/ba7adc65-7ffd-47e5-8565-7a8f0c006cca_2.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/49/30/ba493028-51e7-1969-c6e4-82484f145b8f/d4214c18-8d26-4083-b634-7a5afa12281d_3.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/bb/d4/a1bbd403-fd6a-f277-ddfe-bfd33d4c7ec0/f00bcd9b-dc6d-4bcf-924d-aa3eb4f5172d_3.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/25/80/3625802a-e210-41b4-e36c-abe291addc32/f0524807-614b-477f-8b69-e2875ac36fde_4.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/cc/f7/e7ccf748-c288-5443-bd4d-5720134f7eb5/047ab417-6497-4279-bca1-9fba4eec1eda_5.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/b7/cc/49b7cc19-5478-8b45-0003-686be19ab43e/e833c272-04c1-4353-beaf-d914ed0f006e_6.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/a9/51/41a951dc-b0fd-f5f2-9a07-67c1a1ad1147/30e6c9dc-375d-41e6-bd5f-4e6bbb8d1686_7.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/63/e5/4063e59c-d2f7-b42f-efd9-e340d60977e7/67b366a8-eb8f-47aa-8377-32f5a1545681_8.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/04/71/f00471ed-22c4-b70c-97b2-e58bd0e57d72/819c5b0d-97d0-44b2-8df4-ff26d0ceea7d_9.png/552x414bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/66/6f/b4666fb8-314a-2c1c-f3a7-39c7b2e4f0c3/LGAppIcon4-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+  "description": "Having trouble planning your day, managing your to-do list, and organizing your notes? Always jumping between apps and losing track of what to do and where you put things?\n\nSay hello to NotePlan!\n\nNotePlan lets you manage everything in one place: your tasks, notes, and calendar.\nPerfect for project managers, designers, researchers, writers, students, or anyone who wants to be organized and efficient.\n\nQUICKLY PLAN YOUR DAY WITH MARKDOWN\n• Plan your day by seeing your calendar, notes, and tasks in a single view\n• Create tasks and notes quickly with Markdown\n• Add #tags to organize tasks and notes\n• Use @mentions to find people\n• Reschedule to-do items easily\n• Create flexible recurring tasks\n• Work faster with autocomplete\n\nBUILD YOUR NETWORK OF NOTES\n• Create your own network of notes\n• Organize any way you want to: from simple folders over P.A.R.A. to a Zettelkasten system\n• Bi-directional notes: link your calendar and your notes in any direction, automatically\n• Cross-reference and link notes easily\n\nSTAY ON TOP OF THINGS WITH REVIEW\n• Search all tasks and notes, instantly\n• See all open tasks with the click of a button\n• Get a list of overdue to-do items\n• See upcoming tasks at a glance\n• Create custom filters with your own queries using status, #tags, @mentions, or even text\n\nSEAMLESS INTEGRATION WITH YOUR CALENDAR\n• Create events and reminders right in NotePlan\n• Support for iCloud, Google, and Exchange calendars\n• Time-block tasks on your calendar simply by typing\n\nAVAILABLE ON MAC, IPHONE & IPAD\n• Sync everything between your Apple devices\n• Use any sync method you like: CloudKit or iCloud Drive\n• A single subscription for all your devices\n\nOPEN, PRIVATE & FAST\n• All your notes are stored in plaintext so you're never locked in\n• Your information is private and cannot be accessed\n• Enjoy lightning speed thanks to local files and native apps\n\nANY THEME YOU WANT\n• Choose from a variety of built-in themes\n• Work with light or dark versions\n• Create your own custom theme\n\nSHORTCUTS FOR MAXIMUM SPEED\n• Extended Markdown syntax support with customization options\n• Move around without ever leaving the keyboard\n• Find everything with the Global Command Bar\n\nNotePlan is developed independently and prioritizes user features and requests. We have long-term roadmaps and listen to customers to improve the apps.\n\n- - - - -\n\nPrice may vary by location. Subscriptions will be charged to your credit card through your iTunes account. Your subscription will automatically renew unless canceled at least 24 hours before the end of the current period. After purchase, manage your subscriptions in App Store Account Settings.\n\n- - - - -\n\nEmail: hello@noteplan.co\nWeb: noteplan.co\n\nDiscord: https://discord.gg/D4268MT\nTwitter: NotePlanApp\nReddit: reddit.com/r/NotePlanApp\nLearn NotePlan course: https://noteplan.eo.page/newsletter\n\nTerms of use: http://noteplan.co/tos/\nPrivacy policy: https://noteplan.co/privacy/",
+  "releaseNotes": "NotePlan 3.22 is ready for iPhone Duo, and Siri can now add to your existing notes. Search gets more powerful, and reminders and sync are more reliable.\n\n■ IPHONE DUO\n- Unfolded, the editor and calendar sit side by side. Folded, you get the familiar iPhone layout.\n- The sidebar, calendar and sheets fit both screens, and NotePlan switches smoothly when you fold or unfold.\n\n■ SIRI\n- Ask Siri to add text to an existing note. Bullet points stay bullet points.\n- Siri and Spotlight find your notes more reliably.\n\n■ SEARCH & REFERENCES\n- Search in several folders at once, for example path:\"Work\",\"Home\".\n- The new done: operator finds completed tasks by their completion date, for example done:30days.\n- Date filters accept open and relative ranges, for example date:2026-09-01..\n- Searching for text that starts with @, such as @done(2026-10-11, now finds results.\n- New option to hide empty headings in the references of calendar notes.\n\n■ APPLE REMINDERS\n- Fixed a false \"Reminders Unavailable\" alert.\n- A typed @remind creates only one reminder, even when the note is open on other devices.\n- Open tasks with older @done dates no longer create completed reminders.\n- Fixed high CPU use with task lines that contain many @done dates.\n\n■ SYNC & RELIABILITY\n- More reliable start: fixed notes missing after launch, wrong weekly note counts, and note names with semicolons.\n- Fixed a crash when uploading attachments with CloudKit.\n- Sharing to NotePlan from other apps is more reliable, and shared files no longer replace each other.\n- Images and sketches sent to AI now work with custom AI hosts such as Claude.\n\nEnjoying NotePlan? A quick review helps support independent development!",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "craft": {
+  "slug": "craft",
+  "id": "1487937127",
+  "group": "competitor",
+  "subtitle": "To-do list, planner & notebook",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Purchases",
+     "Contact Info",
+     "User Content",
+     "Identifiers",
+     "Usage Data",
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Craft Docs Limited",
+    "items": []
+   },
+   "Size": {
+    "summary": "380.4 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 17.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 17.0 or later.",
+     "**iPad**\nRequires iPadOS 17.0 or later.",
+     "**Mac**\nRequires macOS 12.0 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 12 more",
+    "items": [
+     "English, French, German, Hungarian, Italian, Japanese, Korean, Polish, Portuguese, Simplified Chinese, Spanish, Traditional Chinese, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Legacy - Monthly Subscription = $10.99",
+     "Legacy - Annual Subscription = $99.99",
+     "Plus Monthly Subscription = $9.99",
+     "Plus Annual Subscription = $95.99",
+     "Team Monthly Subscription = $59.99",
+     "Family Monthly Subscription = $17.99",
+     "Family Annual Subscription = $179.99",
+     "Team Annual Subscription = $599.00",
+     "Business Monthly Subscription = $299.00",
+     "Team Annual Subscription = $599.00"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2025 Craft Docs Limited",
+    "items": []
+   }
+  },
+  "editors_choice": true,
+  "featured_in": [
+   "Find the Perfect Note-Taking App for You",
+   "Hone Your Note-Taking Craft",
+   "Get More Done With Shortcuts!",
+   "Create Faster in Craft",
+   "Craft the Perfect Document",
+   "David Sparks’ 7 Essential Shortcuts"
+  ],
+  "phone_media_count": {
+   "screenshots": 10,
+   "videos": 0
+  },
+  "pad_count": 10,
+  "mac_count": 10,
+  "phone_dims": [
+   "1290x2796"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "heroMedia",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Craft: Notes, Docs & Tasks",
+  "sellerName": "Craft Docs Limited",
+  "averageUserRating": 4.83298,
+  "userRatingCount": 6664,
+  "releaseDate": "2020-11-10T08:00:00Z",
+  "currentVersionReleaseDate": "2026-11-26T07:11:25Z",
+  "version": "3.7.3",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/craft-notes-docs-tasks/id1487937127?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/b6/1a/8bb61a9e-b562-8f5a-2776-4d5838a04fd3/iPhone_01__U00b7_Docs_so_good_you_U2019ll_want_to_write_in_them.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/e3/a6/54e3a649-74a4-9e42-d294-144e31d2aa88/iPhone_02__U00b7_Write_offline._Sync_instantly..jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/23/ef/a123efcb-89da-157d-073e-ff27849c99f9/iPhone_03__U00b7_Notes_and_to-dos_U002c_finally_together.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/c6/53/bcc65315-d5ab-a042-0b57-fa44eb4ec134/iPhone_04__U00b7_From_note_to_webpage_in_a_second.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/22/b8/5422b8ca-4516-5c79-a143-994160868412/iPhone_05__U00b7_Craft_beautiful_documents.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/10/a6/5610a6f5-1c4a-d2d5-d2cf-25cf36cb0069/iPhone_06__U00b7_Plan_the_day_without_leaving_your_notes.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/cc/b7/66ccb742-1b5c-9f9e-784f-3555ce1bda55/iPhone_07__U00b7_All_the_views._None_of_the_setup.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/a9/3a/c2a93ac1-b7d9-486e-4cad-bd3e565fcb11/iPhone_08__U00b7_Your_AI._Your_key._Your_iPhone..jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/2c/b2/dc2cb2e8-5679-b8bc-da92-23b0f42d716d/iPhone_09__U00b7_Diagrams_and_formulas_U002c_built_right_in.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/d3/96/9dd3969d-0623-fd94-71f7-510a5c77cf99/iPhone_10__U00b7_Widget_Support.jpg/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/c8/fd/ecc8fd3f-41ce-d1a4-030f-9b0898517ee9/iPad_01__U00b7_Docs_so_good_you_U2019ll_want_to_write_in_them.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/fb/f3/ddfbf3ef-6f31-45c3-59cb-cb3107d5f0e1/iPad_02__U00b7_Write_offline._Sync_instantly..jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/06/97/4d0697f4-603b-f394-4199-37bb09239f40/iPad_03__U00b7_Notes_and_to-dos_U002c_finally_together.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/50/2d/73502d8b-041b-a17f-d4ba-92bd16ac775a/iPad_04__U00b7_From_note_to_webpage_in_a_second.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/b7/60/66b76056-5918-5a8d-d7bb-b243af2203f4/iPad_05__U00b7_Craft_beautiful_documents.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/e4/3e/bde43ec4-da17-f6b6-3dc5-ee12a166ee89/iPad_06__U00b7_Plan_the_day_without_leaving_your_notes.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b1/23/b2b1235d-c3af-adf0-28ea-96d11d353e2b/iPad_07__U00b7_All_the_views._None_of_the_setup.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/8d/ad/908dadbc-2b16-8cda-772d-0e479f966bc2/iPad_08__U00b7_Your_AI._Your_key._Your_Mac..jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/e5/60/d0e56007-ce2d-566c-300c-412ea2f07035/iPad_09__U00b7_Diagrams_and_formulas_U002c_built_right_in.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/f9/61/a0f9618b-4994-e12c-0f1f-c71ebe3bad4d/iPad_10__U00b7_Whiteboard.jpg/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/90/4c/c3904c4f-8fe7-481c-018d-24658ba66fe4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+  "description": "Unleash your creativity and take control of your plans with Craft, a productivity app that transforms how you write, organize, and get things done. Create structured documents, manage tasks, organize your knowledge with Collections, and chat about it all with the AI Assistant. With seamless sync across iPhone, iPad, Mac, and the web, your workspace is always ready, online or offline.\n\nWRITE ANYWHERE, ANYTIME\n\nYour best ideas don’t wait for an internet connection. Work seamlessly offline with full access to all features, then let your changes sync automatically when you reconnect. Whether you’re on iPhone, iPad, or Mac, Craft keeps your writing experience consistent and powerful.\n\nAI ASSISTANT IS THERE TO HELP\n\nFor seamless research, text editing, or searching across your entire knowledge base, Craft’s AI Assistant keeps you in flow on every device you use Craft on. Powered by advanced large language models, it finds any note, answers questions based on your content, and helps you stay on top of your knowledge without making you maintain a strict organizational system.\n\nBUILT-IN TASK MANAGEMENT\n\nTurn your ideas into action with our native Tasks system. Capture tasks as they emerge in your notes, manage them in a dedicated Inbox, and access them from any page with the Assistant’s help. Set target dates, due dates, and reminders to stay on track. With a unified tasks view, it’s the perfect balance between AI-powered fluidity and a dedicated, always-available space.\n\nSTAY ON TOP OF YOUR DAY\n\nMake daily planning effortless with Daily Notes. Capture quick thoughts, plan your schedule, track tasks, or maintain your personal journal, all in one dedicated space. Switch to the calendar view to visualize your progress, reflect on your week, and understand how your days are shaping up.\n\nCONNECT YOUR DOCS TO OTHER TOOLS\n\nTurn Craft into the home for your whole workflow. Connect your documents to popular AI chat tools and productivity apps using deep integrations and APIs. Save conversations into Craft, pull in tasks, events, or other content from your existing tools, or even use your Craft documents as a CMS for powering a blog or website.\n\nEVERYTHING YOU NEED\n\n- Available on iPhone, iPad, Mac, and the web\n- Markdown and keyboard shortcuts\n- Link sharing and web publishing\n- Version history\n- Fast, reliable sync\n- Advanced integrations and API support\n- AI-powered Assistant\n- Incredible customer support\n\nWHAT’S NEW\n\nCraft Assistant: your smart partner to brainstorm, research, and write. It can help you find your notes across your space, rewrite and summarize documents, all while keeping you in the flow.\n\nMCP & API: connect Craft to AI models and other tools in your productivity stack, turning it into an organizational layer and live memory.\n\nWhiteboards: turn thoughts into visuals with a spacious canvas for sketching ideas, mapping projects, and collaborating creatively.\n\nQUESTIONS?\n\nContact us on X at @craftdocs or email feedback@craft.do\n\nSUBSCRIPTION DETAILS\n\nIf you purchase a Craft subscription, you’ll be charged via the payment method associated with your Apple ID. Your account will be charged for renewal within 24 hours of the end of the current period.\n\nYou can turn off auto-renewal at any time in your account settings on the App Store. Craft subscriptions are available as one-month and 12-month packages.\n\nPrices may vary depending on country and are subject to change without notice. Current subscriptions cannot be canceled during the active subscription period. If you don’t choose to purchase a Craft subscription, you can continue using Craft for free.\n\nTerms of service: https://www.craft.do/terms\nPrivacy policy: https://www.craft.do/privacy",
+  "releaseNotes": "Happy Thanksgiving! We’re grateful for everyone who uses Craft and shares feedback, so this update keeps polishing the features for everyday use: starred pages and collections, all-new multi-block text selection, and 30+ improvements and fixes.\n\nSTARRED PAGES & COLLECTIONS\n\nStar folders, individual pages, and collection views to keep the things you use most always within reach, and organize them the way you work.\n\nMULTI-BLOCK TEXT SELECTION\n\nWe’ve completely reworked text selection, so you can now easily select text across multiple blocks. Enable it in Settings → Advanced to try it out. We’d love to hear what you think!\n\nIMPROVEMENTS\n\n- Editor Zoom: Now follows your system text size by default, while still respecting zoom levels you've set manually\n- Code Blocks: Improved syntax highlighting for Ada, Haskell, Julia, Objective-C, Perl, Prolog, and Scala, plus new support for Dockerfile and Markdown\n- Browse: You can now paste into Unsorted, All Docs, and Templates\n- Wide Page: New “Wide Page” toggle in the slash menu\n\nBUG FIXES\n\n- Scrolling: Fixed long documents, especially those with large tables, sometimes not scrolling all the way to the bottom\n- Tables: Fixed wide tables shrinking while you edit them\n- Text Editing: Fixed text sometimes disappearing when switching to Wide Page right after typing\n- Text Replacements: Fixed text replacements not working in blocks containing emoji\n- YouTube Links: Fixed videos starting to play when you select their block\n- Gallery Views: Fixed card images sometimes disappearing in documents and Browse previews\n- Image Viewer: Fixed the close button sometimes not appearing\n- Daily Notes: Fixed dragging tasks out of the Daily Note header and back into the task list\n- Daily Notes: Fixed dates with existing Daily Notes sometimes not being highlighted in the date picker\n- Daily Notes: Fixed an incorrect error message when moving or duplicating a Daily Note to a space that already has a note for that date\n- Daily Note Widget: Fixed dates losing their spaces and punctuation in some languages\n- Tasks: Fixed slash menu commands for scheduling and deadlines only applying to the first of multiple selected tasks\n- Calendar Tasks: Fixed dragging multiple selected tasks sometimes failing or causing a crash\n- Collection Fields: Fixed the “Delete” button sometimes being unavailable when editing number fields\n- Folder Descriptions: Fixed long descriptions being cut off in the folder editing panel\n- Word Export: Fixed exports to Microsoft Word sometimes failing without showing an error\n- Space Selector: Fixed blurry space icons on non-Retina displays\n- iPhone Duo: Fixed the sidebar button moving out of place after rotating the device\n\nThank you for being part of Craft, and keep the feedback coming!",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "drafts": {
+  "slug": "drafts",
+  "id": "1236254471",
+  "group": "competitor",
+  "subtitle": "Where text starts",
+  "privacy": [
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Purchases"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Agile Tortoise",
+    "items": []
+   },
+   "Size": {
+    "summary": "90.3 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.8 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.8 or later.",
+     "**iPad**\nRequires iPadOS 15.8 or later.",
+     "**iPod touch**\nRequires iOS 15.8 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later.",
+     "**Apple Watch**\nRequires watchOS 9.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Drafts Pro - Monthly [i] = $1.99",
+     "Drafts Pro - Annual [i] = $19.99",
+     "Drafts Pro - Patron [i] = $39.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2012-2026 by Agile Tortoise, Inc. ",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [
+   "Drafts"
+  ],
+  "phone_media_count": {
+   "screenshots": 8,
+   "videos": 0
+  },
+  "pad_count": 8,
+  "mac_count": 0,
+  "phone_dims": [
+   "1206x2622"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Drafts",
+  "sellerName": "Agile Tortoise",
+  "averageUserRating": 4.78259,
+  "userRatingCount": 10901,
+  "releaseDate": "2018-04-22T03:40:35Z",
+  "currentVersionReleaseDate": "2026-11-28T21:05:10Z",
+  "version": "55.0.1",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/drafts/id1236254471?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/33/04/603304a1-2c9b-8a05-8093-adf9f3b39675/iPhone-01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/47/8a/ef478a5b-0fd8-98ad-7a90-f643a869aec9/iPhone-02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/c0/f8/cac0f8b9-9eaa-f33d-1853-10a02617ec6e/iPhone-03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/17/c5/2e17c537-f099-3a54-cdd7-477ca5cad10f/iPhone-04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/0f/63/2f0f632b-a651-54f2-0989-466ac2b5d26b/iPhone-08.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/04/b8/8104b8df-d60a-6c9f-8065-a6c3d5cd2769/iPhone-09.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/8e/c5/cc8ec5c2-8225-c726-cc88-7a55b4fc864c/iPhone-05.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/6a/aa/446aaa4e-077b-f9eb-efa0-cfb51feeb5bd/iPhone-07.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/b1/2b/9db12bd8-b641-2c85-7639-a27544f51b89/iPad-01.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/ce/18/5fce188f-d062-2449-943c-6e760d6fc37f/iPad-02.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/11/58/9711583e-4ef8-8fe6-c85e-637c898f2f59/iPad-03.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/d1/da/00d1da1d-b87e-d2df-e94d-0eec13c20f2d/iPad-04.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/ec/9b/7fec9b05-7976-2bf2-a6f8-883bfb2a5998/iPad-07.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/b0/f5/19b0f5fd-b13f-7558-5a4f-c71a27bc331f/iPad-05.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/c3/59/9dc359b5-e338-c60d-2190-a251d90d168e/iPad-06.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/c2/37/91c23716-77db-e4e6-0f65-463edede740c/iPad-08.png/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/60/7d/ba607d54-ef14-90d4-c34c-139a81529fab/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+  "description": "Drafts is where text starts. Quickly capture text and send it almost anywhere!\n\nDrafts turns text into action with almost limitless possibilities – it’s a quick notebook, handy editor, and writing automation tool, all in one. Capture all of your text in Drafts and send it to other apps without the extra taps. Just open it and start typing!\n\n**Drafts is a multi-award winner!**\n\n- App of the Day, TIME Magazine’s Best Apps\n- MacStories “Lifetime Acheivement” and “Reader’s Choice” Awards\n\n## WHY YOU’LL LOVE DRAFTS ##\n\nCAPTURE EVERYWHERE:\nDrafts opens to a new page with the keyboard ready — just waiting for your words. Alternatively, go hands-free with dictation.\n\nDrafts helps you write ideas down before you can forget them so and they’ll always be there, ready and waiting. Capture on iPhone, iPad, Mac, and Apple Watch, and Drafts’ fast sync will make your text available everywhere.\n\nUSE YOUR WORDS:\nDrafts is a jumping-off point for text — use actions to copy it, share it, or deep-link into other apps and services. Compose a tweet, draft a message, create a file in Dropbox, send a task off to Reminders – Drafts works with tons of your favorite apps and services. Hone your text through integrations with popular AI LLMs.\n\nREMEMBER IT NOW – OR LATER:\nNew entries go into the Inbox. Once there, you can Tag them for organization, Flag them for importance, or Archive them for long-term storage.\n\nTAKE TEXT TO A NEW LEVEL:\nCustomize Drafts to look and work the way you want with tons of interface adjustments — custom fonts and control over spacing, line height, and margins.\n\nUse the customizable buttons above the keyboard to convert, manipulate, and transform your writing quickly.\n\nUsing Drafts as a global inbox for all of your text? Process everything quickly using unique features like Link Mode, Arrange Mode, and text manipulation actions.\n\nLEVERAGE THE POWER OF YOUR WRIST COMPUTER:\nUse your Apple Watch to quickly capture text using nothing more than your voice — and your ideas will be waiting on your iPhone, iPad, and Mac ready to be fleshed out.\n\nGETTING WORDS DOWN HAS NEVER BEEN EASIER:\nDrafts opens lightning fast and with support for capture via Siri, the widget, share extension, file import, and dictation - Drafts is like post-its updated for the smartphone era.\n\n\n## JOIN THE COMMUNITY ##\n\nCheck out our Directory (actions.getdrafts.com) for ready-to-use actions and themes. Join the Drafts Community (forums.getdrafts.com) to get help, integration guides, and a regular flow of tips & tricks.\n\n\n## DRAFTS PRO ##\n\nDrafts is always free to use, but you can get more out of Drafts with a Drafts Pro subscription:\n\n• Create and Edit Actions\n• Themes and Icons - suit the experience to your tastes with themes, custom app icons, and more\n• Workspaces - Apply preferred tag, query, and sort settings for your drafts list with Workspaces\n• Extra widgets and better share extension options\n• Enhanced Automation\n\nWe are always working hard to expand the capabilities of Drafts and keep it up-to-date with the latest technologies. Your support helps keep the app growing – thank you to Drafts Pro subscribers!\n\n\n## SUBSCRIPTION DETAILS ##\n\n• Monthly and annual subscriptions are available\n• Payment will be charged to your iTunes account at confirmation of purchase\n• Your subscription will automatically renew unless auto-renew is disabled at least 24 hours before the end of the current subscription period\n• Automatic renewals will be charged at the same price you were originally charged for the subscription\n• Subscriptions can be managed or canceled by going to Account Settings on the App Store after purchase\n\nHave questions? Contact us on Twitter at @draftsapp or email support@getdrafts.com.\n\nTerms: https://getdrafts.com/support/terms\nPrivacy Policy: https://getdrafts.com/support/privacy",
+  "releaseNotes": "All-new searchable settings screens, Editor Shortcuts actions.\n\nFor complete details on new features, bug fixes, and related documentation, visit “What’s New” in Drafts’ settings, or:\nhttps://docs.getdrafts.com/changelog",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "things": {
+  "slug": "things",
+  "id": "904237743",
+  "group": "best-in-class",
+  "subtitle": "Organize your life",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "User Content"
+    ]
+   },
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Cultured Code GmbH & Co. KG",
+    "items": []
+   },
+   "Size": {
+    "summary": "127.9 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 16.4 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 16.4 or later.",
+     "**Apple Watch**\nRequires watchOS 9.1 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 8 more",
+    "items": [
+     "English, French, German, Italian, Japanese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2008-2026 Cultured Code",
+    "items": []
+   }
+  },
+  "editors_choice": true,
+  "featured_in": [
+   "See What’s Urgent, Hide What’s Not"
+  ],
+  "phone_media_count": {
+   "screenshots": 8,
+   "videos": 1
+  },
+  "pad_count": 0,
+  "mac_count": 0,
+  "phone_dims": [
+   "1290x2796"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Things 3",
+  "sellerName": "Cultured Code GmbH & Co. KG",
+  "averageUserRating": 4.8171,
+  "userRatingCount": 28135,
+  "releaseDate": "2017-05-18T15:10:30Z",
+  "currentVersionReleaseDate": "2026-11-19T11:07:35Z",
+  "version": "3.25.3",
+  "formattedPrice": "$6.99",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/things-3/id904237743?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/90/f1/dd90f12b-031e-3d72-cb97-b8e49620662c/iPhone_14_Pro_Max_-_1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/6d/72/2e6d725b-c69b-23bf-a1d4-56ff00a0983c/iPhone_14_Pro_Max_-_2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/b6/6c/83b66cba-31d3-b2b1-3725-b0b8d962d26d/iPhone_14_Pro_Max_-_3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/15/7c/14157c4e-f416-c285-7bb4-4c57ec0aff50/iPhone_14_Pro_Max_-_4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/2c/61/2e2c61f0-f3f0-10b0-2a97-77d1585ad50a/iPhone_14_Pro_Max_-_5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/5a/2c/e35a2c50-7057-15af-d59f-d63459991144/iPhone_14_Pro_Max_-_6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/b6/e1/e1b6e13e-d47a-ecff-1125-3b33b630ac52/iPhone_14_Pro_Max_-_7.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/b1/65/2db1656d-826c-e0ca-f160-06371fa1283e/iPhone_14_Pro_Max_-_8.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+  "description": "Get things done! The award-winning Things app helps you plan your day, manage your projects, and make real progress toward your goals.\n\nBest of all, it’s easy to use. Within the hour, you’ll have everything off your mind and neatly organized—from routine tasks to your biggest life goals—and you can start focusing on what matters today.\n\n“Things offers the best combination of design and functionality of any app we tested, with nearly all the features of other power user applications and a delightful interface that never gets in the way of your work.”\n—Wirecutter, The New York Times\n\n\nKEY FEATURES\n\n• Your To-Dos\nYour basic building block is the almighty To-Do—each a small step toward a great accomplishment. You can add notes, tag it, schedule it, and break it down into smaller steps.\n\n• Your Projects\nCreate a Project for any big goal, then add the to-dos to reach it. Use headings to structure your list as you outline your plan. There’s also a place to jot down your notes, and a deadline to keep you on schedule.\n\n• Your Areas\nCreate an Area for each sphere of your life, such as Work, Family, Finance, and so on. This keeps everything neatly organized, and helps you see the big picture as you set your plans in motion.\n\n• Your Plan\nEverything on your schedule is neatly laid out in the Today and Upcoming lists, which show your to-dos and calendar events. Each morning, see what you planned for Today and decide what you want to do. The rest is down to you :)\n\n\nMORE THINGS TO LOVE\n\nAs you dive deeper, you’ll find Things packed with helpful features. Here are just a few:\n\n• Reminders — set a time and Things will remind you.\n• Repeaters — automatically repeat to-dos on a schedule you set.\n• This Evening — a special place for your evening plans.\n• Calendar integration — see your events and to-dos together.\n• Tags — categorize your to-dos and quickly filter lists.\n• Quick Find — instantly find to-dos or switch between lists.\n• Magic Plus — drag the + button to insert to-dos anywhere in a list.\n• Share extension — create to-dos with content from other apps.\n• Widgets — see lists on your home/lock screens.\n• Mail to Things — forward an email to Things; now it’s a to-do.\n• Markdown — structure & style your notes.\n• And much more!\n\n\nMADE FOR IPHONE\n\nThings is tailored to the iPhone with deep system integrations as well. A great example is the Share extension, which allows you to create to-dos with content from other apps, such as a link to a website you want to get back to.\n\nYou can also enjoy a beautiful dark mode at sunset, connect your calendars, add a variety of widgets, create to-dos via Siri, import from Reminders—Things can do it all! There’s even Shortcuts integration if you want to automate your workflows.\n\n\nMADE FOR APPLE WATCH\n\nThings comes with a great app for Apple Watch. Just raise your wrist to glance at your Today list, mark to-dos complete as you go, and dictate new ones on the fly—all synced instantly with your iPhone, iPad, and Mac.\n\n\nAWARD-WINNING DESIGN\n\nMade in Stuttgart, with two Apple Design Awards to its name, Things is a fine example of German engineering: designed not only to look fantastic, but to be perfectly functional as well. Every detail is thoughtfully considered, then polished to perfection.\n\n“It’s like the unicorn of productivity tools: deep enough for serious work, surprisingly easy to use, and gorgeous enough to enjoy staring at.”\n—Apple\n\n\nGET THINGS TODAY\n\nWhatever it is you want to accomplish in life, Things can help you get there. Install the app today and see what you can do!\n\n• Things is also available for Mac, iPad, and Apple Vision Pro (sold separately).\n• Sync is provided for free via our Things Cloud service.\n• A free trial is available for Mac: www.things.app\n\nIf you have any questions, please get in touch. We provide professional support and will be glad to help you!",
+  "releaseNotes": "• Improved performance when loading large lists, including Today, Upcoming, Anytime, Inbox, Trash, projects, and areas.\n• Improved recognition of dates typed in the When field.\n• Tweaked the layout of the tags dialog and secondary text in dialog rows.\n• Fixed a bug where rescheduling a repeating to-do to a date already in its schedule would change its repeat rule.\n• Fixed a bug where Things could take several seconds to open on a new day if you had a large Upcoming list and many repeating to-dos.\n• Fixed a bug where adding or moving a to-do could cause excessive sync activity.\n• Fixed a bug where dropping items from other apps into Things could stop working.\n• Fixed a bug where a faint image of a dialog could remain on screen when swiping back immediately after closing it.\n• Fixed a bug where Things showed an alert instead of calling the x-error callback when a Things URL couldn’t be parsed.\n• Improved the German localization.\n• Many other improvements under the hood.\n\n\nTHINGS 3.25\n\nThings is ready for iPhone Duo! We’ve tailored the app for the new device, with a dynamic layout for all poses, a sidebar for your lists, and more.\n\nA DYNAMIC LAYOUT ON iPHONE DUO\n\nOn iPhone Duo, Things reshapes itself to make the most of every pose – whether it’s closed, open, folded like a book, or sharing the screen with another app in Split View. Unfold it, and a new sidebar shows all your lists, so you can easily switch between them.\n\nSIDE CONTROLS ON iPHONE DUO\n\nOn iPhone Duo, app controls sit in a bar down the right side of the screen, within easy reach of your thumb. That includes the Magic Plus button, which you can drag into your list to insert a to-do exactly where you want it.\n\nMORE\n\n• Connect a keyboard to your iPhone Duo and get the full suite of Things’ keyboard features.\n• Updated the back and tools buttons at the top of the screen on iPhone with a new glass appearance (iOS 26 or later).\n• Various other fixes and improvements under the hood.",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "day-one": {
+  "slug": "day-one",
+  "id": "1044867788",
+  "group": "best-in-class",
+  "subtitle": "Private Gratitude Journaling",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Health & Fitness",
+     "Purchases",
+     "Location",
+     "Contact Info",
+     "User Content",
+     "Identifiers",
+     "Usage Data",
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Bloom Built Inc",
+    "items": []
+   },
+   "Size": {
+    "summary": "Up to 349.9 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Health & Fitness",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 18.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 18.0 or later.",
+     "**iPad**\nRequires iPadOS 18.0 or later.",
+     "**Apple Vision**\nRequires visionOS 2.0 or later.",
+     "**Apple Watch**\nRequires watchOS 10.0 or later."
+    ]
+   },
+   "Location": {
+    "summary": "This app may use your location even when it isn’t open, which can decrease device battery life.",
+    "items": []
+   },
+   "Languages": {
+    "summary": "English and 25 more",
+    "items": [
+     "English, Arabic, Czech, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian Bokmål, Persian, Polish, Portuguese, Russian, Simplified Chinese, Spanish, Swedish, Traditional Chinese, Turkish, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Day One Silver = $49.99",
+     "Day One Silver = $8.99",
+     "Day One Silver = $49.99",
+     "Day One Silver (1 Month) = $8.99",
+     "Premium Yearly = $49.99",
+     "Silver Yearly = $49.99",
+     "Day One Gold = $74.99",
+     "Day One Silver = $49.99",
+     "Day One Silver = $49.99",
+     "Day One Silver = $49.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2026 Automattic, Inc.",
+    "items": []
+   }
+  },
+  "editors_choice": true,
+  "featured_in": [
+   "Journal Your Way",
+   "Journal Through Your Feelings"
+  ],
+  "phone_media_count": {
+   "screenshots": 10,
+   "videos": 0
+  },
+  "pad_count": 10,
+  "mac_count": 0,
+  "phone_dims": [
+   "1320x2868"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Day One: Daily Journal & Diary",
+  "sellerName": "Bloom Built Inc",
+  "averageUserRating": 4.83092,
+  "userRatingCount": 119142,
+  "releaseDate": "2016-02-04T02:19:21Z",
+  "currentVersionReleaseDate": "2026-11-24T14:46:33Z",
+  "version": "2026.24",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Health & Fitness",
+  "trackViewUrl": "https://apps.apple.com/us/app/day-one-daily-journal-diary/id1044867788?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/6a/ba/e76abac9-086c-a4cd-c9a2-691571dee2f1/iphone-6.9-01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/a8/02/88a80261-bd3d-bcf5-9251-26d4b15e952b/iphone-6.9-02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/c9/a2/2fc9a286-c7be-36d6-cf5a-ce85b8d5057c/iphone-6.9-03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/71/f1/9171f142-c363-669a-e77c-ce4e5e67ab12/iphone-6.9-04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/67/59/666759ac-30a8-bd58-1058-0a8958e871a0/iphone-6.9-05.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/9b/a7/4e9ba751-89fb-28ea-0069-06a527f19bee/iphone-6.9-06.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/4d/f5/cf4df539-28ba-031f-8c01-11fbc95a88ca/iphone-6.9-07.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/17/41/d4174197-c809-85cc-d2af-199bc0e4730a/iphone-6.9-08.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/56/f9/5e56f922-8d85-b580-052e-59b244c106f6/iphone-6.9-09.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/74/96/5774968c-2e4a-9cdf-b9a2-cfd868fe64bc/iphone-6.9-10.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/d8/66/b5d866b2-595a-515d-a6ec-49c7e1d0bd3e/ipad-13-01.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/6d/d0/e36dd06e-ce7e-f497-90c3-21e978062de1/ipad-13-02.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/d5/0f/57d50f8b-0894-84d2-1bbb-c4482ee6b165/ipad-13-03.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/5f/86/b95f86d7-decb-30d0-c695-e35baf00ec68/ipad-13-04.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/7a/c4/897ac467-4363-1b2b-32f6-3cec9b71ccd5/ipad-13-05.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/c9/f7/aec9f78f-4cda-78d5-0bb7-d0eebdedb6f6/ipad-13-06.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/30/88/4030889c-8823-4e1a-02d7-bb1953ab853e/ipad-13-07.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/2c/27/ba2c2733-f6d1-cb02-cd8a-f176153cd23e/ipad-13-08.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/cc/1e/b5cc1e0c-912e-0a11-7ff4-ffa6b212c828/ipad-13-09.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/59/cf/a759cf52-b90a-ec67-33cf-bf8ca8c32277/ipad-13-10.png/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/48/59/0a4859f4-e505-39b5-bfbc-0cbed2b9d025/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+  "description": "Apple’s App of the Year with over 15 million downloads and 200,000 5-star ratings globally, Day One has reinvented journaling, letting you record your life as you live it. Securely save audio, video, photos, notes, and more wherever you are, whenever you want. \n\n“Day One creates something so rare it feels almost sacred: A completely private digital space.” – New York Times\n\n“Day One makes keeping a journal delightfully easy.” – Wired\n\nWHY DAY ONE?\n\nDay One is the original digital journal app. A decade of updates and feature additions make it the most private, trusted, and easiest-to-use journaling app in the world. \n\nSIMPLE TO USE, EASY TO LOVE\n• Beautiful, award-winning design\n• Unlimited text entries \n• Powerful rich text formatting with markdown\n• Different journals for every aspect of your life*\n\nPRIVATE AND SECURE \n• Automatic backups keep your journal entries safe\n• End-to-end encryption, which is a fancy way of saying your entries are 100% private\n• Journal entries stay secure with passcode, TouchID, or FaceID\n• Export options (pdf, plain text, etc.) ensure your entries always stay yours\n\nFORM A HABIT & STAY CONSISTENT \n• Streaks and calendar view help keep your momentum going \n• Programmable reminders through text message or phone notifications\n• Unique, daily journal prompts help eliminate writer’s cramp \n• Customizable templates save time and add organization to entries\n• Today view provides a summary of where you’ve been and what you’ve done\n• Integrates with the Health app to track mindfulness minutes\n\n\nMORE THAN WORDS\n• Unlimited photos and video*\n• Auto-importer for your Instagram posts*\n• Handwritten entries or drawings*\n• Voice recording and transcription*\n\nJOURNAL FROM WHEREVER, WHENEVER\n• Cross-platform apps available on iPhone, Apple Watch, iPad, and Mac \n• The ability to text or email entries straight to your journal\n\nBUILT FOR REMINISCING\n• On This Day feature allows you to revisit past memories\n• Tags, favorites, and search filters make it easy to find what you’re looking for\n• Map view quickly shows all the places you’ve journaled from\n• Print capabilities turn your digital journal into a premium physical book \n\nTYPE LESS, PRESERVE MORE\n• Time, date, weather, moon phase, and more are automatically added to every entry\n• IFTTT applets allow importing data from Spotify, YouTube, Strava, Fitbit, Facebook, Twitter, and more\n• Siri Shortcuts provides a powerful way to automate more of your journaling\n• Share sheet allows you to add content from other apps, like Apple Photos and Safari\n\n*Day One is FREE to use forever with unlimited entries. Additional features, including unlimited photos, videos, and audio recordings are available with a Day One Premium membership. \nStart a free trial today. \n\nPrivacy Policy: https://dayoneapp.com/privacy-policy/\n\nTerms of Use: https://dayoneapp.com/terms-of-use/\n\nFor technical assistance or other inquiries: https://dayoneapp.com/contact/",
+  "releaseNotes": "- New Thanksgiving Prompt Pack to reflect on gratitude\n- Your writing now saves automatically every few seconds, so you're less likely to lose text if Day One closes unexpectedly\n- Improved layout for iPhone Duo\n- Fixed an issue where some entries could get stuck while syncing\n- Fixed crashes when opening Day One or pasting certain links into an entry\n- Improved translations in various languages\n- Stability improvements and bug fixes\n\nLearn more at dayoneapp.com/releases",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "flighty": {
+  "slug": "flighty",
+  "id": "1358823008",
+  "group": "best-in-class",
+  "subtitle": "World's Fastest Delay Alerts",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Contact Info",
+     "Identifiers",
+     "Usage Data"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Flighty LLC",
+    "items": []
+   },
+   "Size": {
+    "summary": "441.8 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Travel",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 18.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 18.0 or later.",
+     "**iPad**\nRequires iPadOS 18.0 or later.",
+     "**Mac**\nRequires macOS 15.0 or later.",
+     "**Apple Vision**\nRequires visionOS 2.0 or later.",
+     "**Apple Watch**\nRequires watchOS 11.0 or later."
+    ]
+   },
+   "Location": {
+    "summary": "This app may use your location even when it isn’t open, which can decrease device battery life.",
+    "items": []
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Pay-As-You-Go = $4.99",
+     "Pro Annual Savings = $59.99",
+     "Flexible Monthly = $9.99",
+     "Annual Savings (Family) = $119.00",
+     "Lifetime = $299.00",
+     "Flexible Monthly (Family) = $15.99",
+     "Lifetime (Family) = $449.00",
+     "Add Family to Lifetime = $199.00"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2018 Flighty LLC",
+    "items": []
+   }
+  },
+  "editors_choice": true,
+  "featured_in": [
+   "Know Everything About Your Flight",
+   "Travel With Pride",
+   "5 Ways Flighty Makes Flying a Breeze"
+  ],
+  "phone_media_count": {
+   "screenshots": 10,
+   "videos": 0
+  },
+  "pad_count": 9,
+  "mac_count": 9,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Flighty – Live Flight Tracker",
+  "sellerName": "Flighty LLC",
+  "averageUserRating": 4.84794,
+  "userRatingCount": 165348,
+  "releaseDate": "2019-08-19T21:54:24Z",
+  "currentVersionReleaseDate": "2026-11-24T09:02:36Z",
+  "version": "4.12.2",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Travel",
+  "trackViewUrl": "https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/ed/78/97ed7848-d554-c5fb-67c0-9fe7a73e6aba/Title_6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/59/0b/6d590b6a-44e2-a0de-90b8-577e31f984f6/Title_2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/8e/09/7b8e098f-435e-dd5e-3a4a-e4157f960854/Live_Activities.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/f6/fb/f5f6fb6a-8202-44fd-d3d1-9117e477d25d/Where_U0027s_My_Plane.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/e2/6f/66e26ffb-a1f7-1563-84ba-2c6142ab26b3/ATC_Notices.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/85/bf/fc85bfb5-e0cd-014e-0295-9b24be3bb7fc/Flighty_Friends.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/08/21/80082121-80b5-ffa3-398c-e5f05538f394/Flight_Alerts.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/d5/c6/c1d5c6a8-caa7-59fb-f975-8e35bdc75c70/All_Airlines.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/14/5b/93145bb2-dfb5-8b6c-7f40-4cad0f105420/Annual_Stats.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/fb/2c/7cfb2cfa-6df6-5c19-c4f3-6240acc7f073/More_Features.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/47/bf/6e47bf15-1dc3-9d40-572b-b56bcd6045d6/2a689758-9d06-4d86-9451-5b0a941908e7_ipad_2nd_gen_-_Appstore_10.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/2b/74/b82b748f-c591-7f5e-d467-f2949b91b7fb/mzl.hcdwuolo.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/af/33/a6af33ea-6855-d5bf-fad7-5b77a8d7ab0e/mzl.eximehoe.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/88/26/5288262f-d52e-675c-36b5-2553a890468b/mzl.qqmoszzh.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/ff/72/54ff724c-3de5-bc45-1c91-92281900c261/mzl.vubjsqhg.png/552x414bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/fa/87/56fa879c-c94b-db33-adb2-a563bda0b87e/mzl.wgogaopi.png/552x414bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/ea/00/96ea0054-b8fa-e987-f61b-07ed19bbacff/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+  "description": "\"Don't Fly Without This App\" WSJ • Finalist for App of The Year • Winner of Apple Design Award\n\nThe flight tracker your pilot uses.\n\nFree trial does not require a credit card.\nNo account required.\nNo newsletters.\nNo ads.\n\n▶ WORLD'S FASTEST DELAY ALERTS\n- 2-90 minutes faster than airline apps\n- 24-48 hours faster cancellation alerts\n- Always be the first to know, with no effort\n\n▶ INDUSTRY-FIRST FEATURES\n- See WHY your flight is delayed\n- 25-hour where's my plane\n- Flighty Friends – private sharing among family/friends\n- Pilot-Grade data – FAA and Eurocontrol\n- Delay Predictions\n- Gate Predictions\n- Flighty Passport – auto-create your personal flight map\n- Airport Intelligence – plain word summary of the status\n- Taxi times\n- Ground radar\n- Proximity radar\n\n▶ AUTOMATIONS\n- Calendar sync\n- TripIt sync\n- Email forwarding\n- Flighty Friends: private flight sharing with friends\n\n▶ PILOT-GRADE DATA\n- Live-streaming\n- Actual flight plans\n- Commercial data – same source used by your pilot\n- FAA advisories, warnings, and delays\n- Tail number – with birthday, type, and even name\n- Full flight timetable\n- Proximity radar - see flights around you\n- Ground radar - radar even while taxiing\n\n▶ BE THE FIRST TO KNOW\n- Late arriving aircraft delays – up to 6 hours before your airline!\n- Alerts for canceled inbound aircraft\n- Alerts for airport weather or traffic\n- Delay forecast\n\n▶ ASSISTANTS\n- Morning-Of Assistant – wake up informed\n- Check In Assistant – your reservation number and check in link at the right time\n- Connection Assistant – see all the checkpoints required for your connection and how long it typically takes\n- When to Leave – know when to head to the airport, with a personalized plan, drive time estimates, traffic alerts, and leave reminders\n- Import Assistant – seamless import (plus data enrichment!) from myFlightradar24, App In The Air, OpenFlights.org, FlightMemory, Logmyflight, and JetLovers\n\n▶ WORLDWIDE + LIVE + UNLIMITED\n- Every airline\n- Every flight\n- 24/7/365 live global coverage\n\n▶ FLIGHTY FRIENDS\n- Often sharing with Family and Friends? Invite them to see your flights and never manually share again!\n- Picking someone up, excited for a friend to visit, meeting a colleague? Share your live flight status with one tap.\n\n▶ WHAT'S FREE?\n- No ads\n- Unlimited flights\n- Flighty Friends\n- Live data\n- Weather\n- Actual flight route\n- Aircraft model and image\n- Personal flight log and map\n- Personal all-time and annual stats\n- Apple Watch app\n- iCloud backup & sync\n- Historical flight input and import limited to past 365 days (due to costs)\n- Lock screen widgets (limited refresh for costs)\n- Airport Intelligence \n\n▶ WHAT'S PRO?\n- See why your flight is delayed\n- Pilot-grade FAA delay alerts\n- Delay predictions, including the reason why\n- Industry's fastest push alerts\n- 25-hour where's my plane\n- Live lock screen widgets\n- Live data, even on 'messaging-only' plane wifi\n- Live activities\n- Unlimited past flight lookup\n- Unlimited bulk import\n- Delay predictions\n- Arrival forecast\n- TripIt sync\n- Calendar sync\n- Email forwarding\n- Apple Watch complications\n- Airport \n- Tail number\n- Taxi times\n- When to Leave\n- And more\n\nPro is free on your first flight. No trial required.\n\nflightyapp.com/privacy Zero personal information is required. \nflightyapp.com/terms Personal use only. Business@flightyapp.com for business usage.",
+  "releaseNotes": "Know when to head to the airport, get traffic alerts before you go, and explore your friends’ Passports.\n\nINTRODUCING WHEN TO LEAVE\n\nKnow when to leave for the airport, with a personalized plan from door to departure. Flighty brings your travel time and airport routine together in one simple timeline.\n\n# Travel Time Estimates\nSee how long your drive will take based on predicted traffic, or enter your own travel time. Add a buffer for extra breathing room.\n\n# Traffic Alerts & Leave Reminders\nFlighty keeps an eye on traffic along your route and warns you about delays before you set off. Get a reminder when it’s time to head to the airport, based on your plan.\n\n# Local Public Holidays\nSee when your travel day falls on a public holiday at your departure airport, so you can allow extra time for travel and queues.\n\n# Your Airport Routine\nMake time for every step, from parking and check-in to security and the lounge. Set one total for your time at the airport, or build a plan activity by activity.\n\nWhen to Leave is available to Flighty Pro users.\n\nSEARCH YOUR PAST FLIGHTS\nYou can now search your past flights. No need to remember the exact details—just describe what you’re looking for. Try “longest flight this year,” “via OSL,” or “from EWR last year in business.”\n\nSEE YOUR FRIENDS’ PASSPORTS\nExplore your friends’ Passports. Compare countries visited, distance flown, and time in the sky to see how your travels stack up. Swipe through their Passports and discover everything from their longest flights to their most-visited airports—all from the Friends tab.\n\nYOUR FAVORITE PEOPLE FIRST\nReorder friends to put family and travel buddies first. Have a long friends list? Long-press “Everyone” or “Today” to jump straight to a friend.\n\nMORE FIXES AND IMPROVEMENTS\n• Friends now opens to Today when someone is flying, so you can see who’s traveling at a glance.\n• Tap the flight number at the top of Flight Details to copy it.\n• You can now remove your profile photo and return to the default avatar.\n• Your flights now show your avatar in All Flights, making them easier to spot alongside your friends’ flights.\n• Reduced stuttering when panning and zooming around friends’ flights on the map.\n• Tap a friend’s photo on the map to jump straight to their flights.\n• Passport charts now switch to a monthly view when you select an individual year, fixing the graph that showed only a single dot.\n• Fixed Passport’s home airport calculation and incorrect “Member Since” dates.\n• Fixed cropped aircraft images and flight stats overlapping planes in Aircraft Report.\n• Improved previews for social sharing stickers.\n• Adding a past flight from Passport now keeps you in the Passport tab, so you can continue filling in your flight history.\n• Improved sizing in the profile menu and fixed misaligned flight list headers on iPhone Duo.\n• Fixed gate and baggage-claim details being cut off when using larger text or Display Zoom.\n• Fixed current flights being treated as historical when using the Buddhist calendar.\n• Fixed a crash that could stop Flighty from opening if a past flight was missing its arrival time.\n• Fixed an error that prevented some users from deleting their account.\n• Updated the holiday-themed mini planes that appear on the map.",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "notedown": {
+  "slug": "notedown",
+  "id": "6785522355",
+  "group": "neighbor",
+  "subtitle": "Markdown notes, fully offline",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Yuki Okawa",
+    "items": []
+   },
+   "Size": {
+    "summary": "25 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 17.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 17.0 or later.",
+     "**Mac**\nRequires macOS 14.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+",
+     "**Contains**\nAdvertising"
+    ]
+   },
+   "Copyright": {
+    "summary": "© Yutech",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 4,
+   "videos": 0
+  },
+  "pad_count": 0,
+  "mac_count": 0,
+  "phone_dims": [
+   "1320x2868"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Notedown: Markdown Notes",
+  "sellerName": "Yuki Okawa",
+  "averageUserRating": 0,
+  "userRatingCount": 0,
+  "releaseDate": "2026-07-02T07:00:00Z",
+  "currentVersionReleaseDate": "2026-07-19T17:34:31Z",
+  "version": "1.0.3",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/notedown-markdown-notes/id6785522355?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/e2/a8/b0e2a827-d5f4-0b63-211b-a09a232dd38c/02_02edit.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/2d/3d/e42d3d38-d3b9-c0b4-59bf-d641c70fa788/03_03preview.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/f7/a3/2ff7a33d-d4a0-2074-9466-a099974d1934/01_01home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/c0/cd/c3c0cde3-9457-37f4-a216-3dc9ead806dc/05_05homedark.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/61/d4/2a61d49c-4b3d-8a89-7bfc-b8abddb2dcd8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+  "description": "Notedown is a featherweight markdown notes app for people who just want to write. No accounts, no sync, no clutter — every note is saved as a plain .md text file on your device and never leaves it.\n\nWRITE IN MARKDOWN\nUse familiar markdown to structure your thoughts: headings, bold and italic, bulleted lists, checkboxes, quotes, code, and links. A one-tap formatting toolbar inserts the syntax for you, so you never have to remember it.\n\nEDIT OR PREVIEW\nFlip between a distraction-free editor and a clean rendered preview with a single tap. See exactly how your note looks, then jump back to writing.\n\nFULLY OFFLINE, FULLY YOURS\nYour notes are stored as standard markdown files in the app's own folder on your device. There is no cloud, no login, and nothing to set up. What you write stays with you.\n\nFIND ANYTHING FAST\nSearch across all of your notes instantly. The list keeps your most recently edited notes at the top.\n\nSHARE WHEN YOU WANT\nExport any note as markdown text through the standard share sheet.\n\nSIMPLE BY DESIGN\n- Light and dark themes\n- English and Japanese\n- Portrait, one-handed friendly layout\n- Free to use (contains ads)\n\nNotedown is the calm, lightweight alternative to heavy note apps — just markdown, and nothing in your way.",
+  "releaseNotes": "Fixed minor bugs.",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "notelane": {
+  "slug": "notelane",
+  "id": "6761887912",
+  "group": "neighbor",
+  "subtitle": "Your notes, your own storage",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Asterios Digital GmbH",
+    "items": []
+   },
+   "Size": {
+    "summary": "20.3 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 18.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 18.0 or later.",
+     "**iPad**\nRequires iPadOS 18.0 or later.",
+     "**Mac**\nRequires macOS 15.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 2.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© Alexander Kaiser",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 4,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Notelane - Markdown Editor",
+  "sellerName": "Asterios Digital GmbH",
+  "averageUserRating": 4.85714,
+  "userRatingCount": 7,
+  "releaseDate": "2026-04-14T07:00:00Z",
+  "currentVersionReleaseDate": "2026-07-01T23:18:20Z",
+  "version": "1.2.2",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/notelane-markdown-editor/id6761887912?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/c2/7c/eac27c71-ca46-ca2f-1034-28130d0a16fe/Noteline_01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/19/f3/c819f334-628c-7576-212f-b547916be2e6/Noteline_02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/5d/6b/a65d6bd0-f09f-695c-ae7b-499d8d170494/Noteline_03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/8a/c5/ba8ac584-d0d7-636a-0d9c-aef37ec2b09b/Noteline_04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/36/fb/9536fb72-ea60-7bfc-e93e-6a6188e8363d/Noteline_05.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/4a/4c/6d4a4c96-1370-34fc-2afd-1d37105a6134/Noteline_01_-_iPad.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/ef/ed/53efeda7-82f6-24e6-3f9e-5bce15f694a4/Noteline_02_-_iPad.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/8c/8c/7e8c8ce4-95de-c7db-5909-a4f5cd6fe6da/Noteline_03_-_iPad.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/05/97/090597ba-d1cd-98c8-7139-c11b60d60c14/Noteline_04-_iPad.png/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/2e/14/fa2e14d2-4d08-0c86-5e00-5200f25db5eb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+  "description": "Write in markdown and see your formatting come to life as you type — headings, bold, italic, links, code blocks, checklists, and more — all rendered inline.\n\nYour files. Your folders. Your way.\nNotelane works directly with the files on your device. On first launch, pick any folder — local storage, iCloud Drive, Dropbox, or any connected cloud provider visible in the Files app. Your notes stay as standard .md files, fully portable and never locked in.\n\nWrite with clarity\nA distraction-free editor with live formatting that renders your markdown as you type. No toggle between \"edit\" and \"preview\" — just write.\n\nStore notes anywhere\nPick any folder on your device or in the cloud. Notelane works with iCloud Drive, Google Drive, Dropbox, or any storage provider visible in the Files app.\n\nConnect your thinking\nLink notes together with [[wikilinks]] and organize with #tags to build your own personal knowledge base — no complex setup required.\n\nStay in control\nRevision history lets you restore previous versions of any note. PDF export and sharing are built in. A trash bin keeps deleted notes recoverable.\n\nOrganize your way\nNested folders, pinning, and tag-based filtering keep everything tidy. A clean sidebar puts your entire library one tap away.\n\nNote statistics\nWord count, character count, paragraphs, and estimated reading time — always available at a glance.\nYour writing deserves a home that respects simplicity. Notelane is that home.",
+  "releaseNotes": "Outline & Table of Contents\nJump around long notes in a tap. A new Outline button lets you see all your headings at a glance and scroll straight to any section — the heading you picked briefly highlights so you always know where you landed.\n\nDedicated Statistics button\nWord count, character count, and reading time now live in their own button, right in the note toolbar.\n\nCleaner writing mode\nWhen you're editing, the toolbar keeps only what you need — distractions hide away and reappear the moment you switch back to preview.\n\niOS-native folder menu\nThe folder menu now slides your notes gently aside instead of covering them, matching the feel you expect from iOS. It's faster, smoother, and scrolls freely.\n\nAlso in this update\n- Added a Changelog link in Settings so you can see what's new\n- Various refinements and polish",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "notion": {
+  "slug": "notion",
+  "id": "1232780281",
+  "group": "neighbor",
+  "subtitle": "Plan, organize, track projects",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Contact Info",
+     "User Content",
+     "Search History",
+     "Identifiers",
+     "Usage Data"
+    ]
+   },
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Usage Data",
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Notion Labs, Incorporated",
+    "items": []
+   },
+   "Size": {
+    "summary": "563.4 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 18.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 18.0 or later.",
+     "**iPad**\nRequires iPadOS 18.0 or later.",
+     "**Apple Vision**\nRequires visionOS 2.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 19 more",
+    "items": [
+     "English, Arabic, Danish, Dutch, Finnish, French, German, Hebrew, Indonesian, Italian, Japanese, Korean, Norwegian Bokmål, Portuguese, Simplified Chinese, Spanish, Swedish, Thai, Traditional Chinese, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Notion – Plus Monthly = $11.99",
+     "Notion Business = $23.99",
+     "Notion – Plus Yearly = $119.99",
+     "Notion Business = $239.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "©2026 Notion Labs, Incorporated",
+    "items": []
+   }
+  },
+  "editors_choice": true,
+  "featured_in": [
+   "Find the Perfect Note-Taking App for You",
+   "Organize Everything in Notion"
+  ],
+  "phone_media_count": {
+   "screenshots": 7,
+   "videos": 0
+  },
+  "pad_count": 7,
+  "mac_count": 0,
+  "phone_dims": [
+   "1284x2778"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Notion: Notes, Tasks, AI",
+  "sellerName": "Notion Labs, Incorporated",
+  "averageUserRating": 4.77392,
+  "userRatingCount": 90808,
+  "releaseDate": "2017-09-14T19:07:31Z",
+  "currentVersionReleaseDate": "2026-11-20T17:58:35Z",
+  "version": "1.7.356",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/notion-notes-tasks-ai/id1232780281?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/9c/7b/4e9c7b5a-4e44-af47-6389-1fce93ffc6de/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/a4/5c/8fa45ce1-ea9a-8148-1928-b1939028c8ce/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/67/56/49675696-a92d-ba12-de33-59b79711b0f3/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/d0/f1/37d0f1dd-0541-712c-85f6-aa1fca59af7a/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/45/71/9e457117-05e3-a2ab-8a04-c872306f707a/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_05.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/14/f2/4614f26e-bf71-06f4-932b-dcd7ee4a15ef/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_06.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/59/6e/f0596edb-d942-60b7-ae93-b47b6c44c868/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_07.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/9c/f6/1d9cf608-5057-04bb-3aab-62dfa53c3f82/1_IPAD_13.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/47/23/284723c1-9427-b037-e46d-3491765a68dc/2_IPAD_13.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/40/28/554028c8-83f1-7db3-e160-1bb09ba6af12/3_IPAD_13.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/60/63/cd606344-55b2-71f0-2cc5-92d3039fd2f7/4_IPAD_13.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ff/95/3aff95c0-87be-182c-5203-5627cdc1c6e8/5_IPAD_13.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/10/65/9f10654a-4deb-2d03-d29c-5b3f807a7358/6_IPAD_13.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/00/f3/1000f392-a42f-4814-ba28-a0acaaf1079e/7_IPAD_13.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/1b/48/ea1b4840-9ee3-ab66-a482-659ced115cbb/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+  "description": "Notion is an AI-powered all-in-one workspace that helps individuals and teams write notes, manage tasks, organize projects, and collaborate in one place. Whether you’re tracking personal to-do lists, writing and organizing class notes, or managing projects with a team, Notion helps users plan work, stay organized, and achieve goals.\n\n\"AI's everything app\" — Forbes\n\nNotion is a productivity app where you can write, plan, and organize your notes, projects, tasks and more. Ask Notion AI about project updates, upcoming tasks, and suggestions for a more streamlined workflow.\n\nSimplify writing notes, project and task management, and collaboration. Whether for personal, student or professional use, Notion scales to meet your individual needs with customization tools for everyone.\n\nNEW features:\n• AI Meeting Notes: Perfect meeting memory. Your notetaker catches every detail and delivers actionable summaries, right where you work.\n• Maps View: Turn databases into interactive maps. Use the new Place property to pin restaurants, trips, offices, clients, and more.\n\nFREE FOR PERSONAL USE\nIndividuals manage day-to-day tasks, notes, and personal organization.\n• Create as many notes, docs, and content as you want.\n• Use one of thousands of templates to get started.\n\nFREE TO TRY WITH YOUR TEAM\nTeams run on Notion every day, from next-generation startups to established enterprises.\n• Import Google Docs, PDFs, and other content types easily to get started\n• Write and organize meeting notes, or transcribe with AI.\n• Collaboration and team work at your fingertips, in one connected workspace.\n• Connect tools like Figma, Slack, and GitHub to Notion.\n\nFREE FOR STUDENTS\nStudents organize notes, assignments, and study plans in one place.\n• Your study planner, class notes, to do lists and more, your way. Loved by millions of students worldwide.\n• Get organized for your best school year yet with beautiful, customizable templates created by students, for students.\n\nNOTES & DOCS\nCommunication is made efficient with Notion's flexible building blocks.\n• Create docs with beautiful templates, images, to-dos, and 50+ more content types.\n• Meeting notes, projects, design systems, pitch decks, and more.\n• Find exactly what you need using Search with powerful filters to find content across your workspace.\n\nTASKS & PROJECTS\nCatch all details big and small in any workflow.\n• Workflow manager: Create your own priority labels, status tags, and automations to choose the exact info you want to track.\n• Capture every detail in a table. Break projects into manageable tasks to get the work done.\n\nAI\nOne tool that does it all - search, generate, analyze, and chat - right inside Notion.\n• Create notes. Transcribe meeting notes with AI.\n• Turn databases into interactive maps. Use the new Place property to pin restaurants, trips, offices, clients, and more.\n• Write better. Use Notion AI to help write and brainstorm.\n• Get answers. Ask Notion AI questions about all your content and get answers in seconds.\n• Autofill tables. Notion AI turns overwhelming data into clear, actionable information  — automatically.\n\nSYNCS WITH BROWSER, MAC, AND WINDOWS APPS.\n• Pick up on mobile where you left off on desktop.\n\nMORE PRODUCTIVITY. FEWER TOOLS.\n• Track to-dos, write notes, create docs, and manage projects in one connected workspace.\n\nTHINK IT. MAKE IT.",
+  "releaseNotes": "Bug fixes and performance improvements.",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "zennotes": {
+  "slug": "zennotes",
+  "id": "6791751575",
+  "group": "neighbor",
+  "subtitle": "Productivity",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Contact Info",
+     "User Content",
+     "Identifiers"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Lumary Labs LLC",
+    "items": []
+   },
+   "Size": {
+    "summary": "98.4 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.0 or later.",
+     "**iPad**\nRequires iPadOS 15.0 or later.",
+     "**iPod touch**\nRequires iOS 15.0 or later.",
+     "**Mac**\nRequires macOS 12.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2026 Lumary Labs LLC",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 3,
+  "mac_count": 0,
+  "phone_dims": [
+   "1320x2868"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "ZenNotes: Markdown Notes",
+  "sellerName": "Lumary Labs LLC",
+  "averageUserRating": 4.92307,
+  "userRatingCount": 13,
+  "releaseDate": "2026-07-23T07:00:00Z",
+  "currentVersionReleaseDate": "2026-11-29T17:00:03Z",
+  "version": "1.45.0",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/zennotes-markdown-notes/id6791751575?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/53/e3/e553e338-6a9b-7ac3-57af-34f7c2af7e36/04-create.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/44/58/554458a7-5062-d76c-511b-cfb3641ff94f/01-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/ff/4e/dcff4ead-23f0-055c-b294-886654d85185/02-math.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/12/ee/ba12ee93-db65-6160-eb45-7761b247ff05/03-tasks.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/ab/d2/aaabd25c-30e3-cca9-cfe2-268c355ad7d5/05-drawer.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/83/31/db8331c5-362e-18be-7e69-eb06cde2e5d5/01-home.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/ca/50/adca50ee-c0e9-8306-97ac-15513510d66c/02-math-preview.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/5f/d1/535fd1da-bf7c-069e-7696-7b6c33b7000d/03-tasks.png/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0f/59/e80f5901-6cc0-4ee9-a8a1-9ed8c3db7d4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+  "description": "ZenNotes is a local-first markdown notes app for writing, organizing, and connecting ideas without giving up ownership of your files.\n\nYOUR NOTES, YOUR FILES\n\nEvery note is a plain .md file in a vault you control. Start with storage on your iPhone or iPad, use iCloud Drive, or open a folder through the system document picker. Local and iCloud vaults work without an account.\n\nZENNOTES CLOUD\n\nConnect an optional ZenNotes Cloud plan to:\n• Sync a vault across ZenNotes desktop and mobile\n• Sync notes and attachments\n• Create manual and automatic daily backups\n• Restore a full vault or a single note from a backup\n• Publish notes to the web and manage their public links\n\nCloud never replaces the free local-first workflow. Use it only when you want hosted sync, backup, or publishing.\n\nWRITE IN MARKDOWN\n\nUse a focused editor with headings, lists, tasks, tables, code, links, wikilinks, tags, callouts, footnotes, and frontmatter. A mobile formatting bar keeps common actions close to the keyboard, and a pinch resizes the text to your eyes.\n\nRICH, OFFLINE PREVIEW\n\nRender KaTeX math, Mermaid diagrams, JSXGraph, function plots, tables, callouts, and more directly on your device.\n\nORGANIZE YOUR WAY\n\nPin your go-to notes and folders to the top, swipe rows to act on them, create and rename nested folders, browse tags, search the full vault, manage tasks, create periodic notes, and work with table databases stored as CSV.\n\nCAPTURE QUICKLY\n\nCreate a quick note from the app or send text and links to ZenNotes from the iOS share sheet.\n\nHOME SCREEN WIDGETS\n\nStart a note, open a recent one, or check today's tasks without opening the app. New Note also lives on the Lock Screen, and the widgets wear your theme.\n\nPRIVACY BY DEFAULT\n\nZenNotes has no advertising or tracking. Local and iCloud notes stay in the storage you choose. When you enable ZenNotes Cloud, the account identity, connected-device information, and vault content needed for the Cloud features you use are sent to the ZenNotes service. Payment details are handled by Stripe.\n\nZenNotes is open source. Your vault remains useful outside the app because it is made of ordinary files.",
+  "releaseNotes": "This update brings ZenNotes 2.94.0 and 2.95.0 from the desktop: plan a task for a day without moving its deadline, and a quieter Atlas.\n\n• A task can now say which day you will work on it as well as when it is due. Long-press a task and choose Plan for… to pick the day. It shows on that day in Tasks and the calendars, and only turns late when its due date passes.\n• The Atlas stops redrawing once its map sits still, which saves battery while it is open.\n• Indent width: in Settings, Typography, Headings, choose how far Indent sections moves each heading in, from 1 to 8 spaces.\n• Tasks that end in a block id stay linked when you give them a due date or a priority, and forwarding a task always leaves its copy in the other note.\n\nYour notes stay ordinary Markdown files, and local and iCloud vaults work without an account.",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "ember": {
+  "slug": "ember",
+  "id": "6761983097",
+  "group": "neighbor",
+  "subtitle": "Private Writing & Prompt Vault",
+  "privacy": [
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Identifiers",
+     "Usage Data"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Rene DeAnda",
+    "items": []
+   },
+   "Size": {
+    "summary": "94 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 26.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 26.0 or later.",
+     "**iPad**\nRequires iPadOS 26.0 or later.",
+     "**Mac**\nRequires macOS 26.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 26.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 29 more",
+    "items": [
+     "English, Catalan, Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian Bokmål, Polish, Portuguese, Romanian, Russian, Simplified Chinese, Slovak, Spanish, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Ember Pro Monthly = $3.99",
+     "Ember Pro Lifetime = $99.99",
+     "Ember Pro Annual = $34.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2026 Rene DeAnda",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 9,
+   "videos": 0
+  },
+  "pad_count": 9,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Ember: Markdown Notes",
+  "sellerName": "Rene DeAnda",
+  "averageUserRating": 5,
+  "userRatingCount": 6,
+  "releaseDate": "2026-07-15T07:00:00Z",
+  "currentVersionReleaseDate": "2026-11-25T22:34:47Z",
+  "version": "1.3.0",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/ember-markdown-notes/id6761983097?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/53/a7/1b53a77e-a33e-e6be-7718-1c3961a1fdeb/01-capture-every-idea.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/b9/c7/28b9c794-689e-6d21-e555-1843809f07a1/02-daily-notes-with-context.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/ed/78/7ded7836-9e3b-4803-fe47-85d7927a7b9b/03-markdown-made-visual.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/d6/1e/64d61e0e-ed7e-c9b8-d5b2-01647a54cca0/04-diagram-the-system.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/3d/12/9a3d124d-aa06-bb8b-e2c0-4feffdf824aa/05-pdfs-stay-with-notes.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/3d/0f/3f3d0f73-6310-5ec1-def2-fe1669d6333d/06-prompt-vault-built-in.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/6e/9c/e86e9c81-727c-cc4c-43fc-f6c0d6654f34/07-revive-stale-notes.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/ca/7d/b2ca7de2-567b-cdbf-5baa-98ecca61854e/08-make-it-yours.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/16/df/d716df06-6a1c-d9c3-240d-012729b377c7/09-capture-by-voice.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/ad/fc/c8adfc7f-2a25-cbd1-0403-690093c3f706/01-capture-every-idea.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/34/2d/fe342d93-e155-4109-6609-7d8632f978d5/02-daily-notes-with-context.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/91/3d/fb913df0-308d-02c7-188e-be2d12b827e5/03-markdown-made-visual.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/fc/36/c9fc3654-f786-ad4a-99fc-e3490cfc6565/04-diagram-the-system.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/ef/e5/faefe526-daca-b07e-3b27-1fdf07f75139/05-pdfs-stay-with-notes.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/7d/b2/dd7db2a0-9bc4-d2f0-9755-b900fb57b063/06-prompt-vault-built-in.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/f4/7d/33f47d59-f643-0e88-6d17-6b0a1497bccb/07-revive-stale-notes.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/31/1b/e8311b0e-e3ca-b05c-22c7-2f94bcd55ed8/08-make-it-yours.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/3f/2a/f13f2a47-f116-13d8-eabc-e781c1ca9224/09-capture-by-voice.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/90/2f/5c902fc5-00e3-4863-ca00-0611adda76fd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+  "description": "Your notes should feel like home.\n\nEmber is a warm, fast place to think — Markdown notes, PDFs, diagrams, voice memos, and a vault of reusable prompts, all in one calm workspace that syncs across iPhone, iPad, and Mac.\n\nWRITE IN RICH MARKDOWN\nA live editor with real formatting: headings, tables, task lists, links, highlights, footnotes, and code — rendered as you type, never in your way. Bullets, numbers, and checkboxes feel native and effortless.\n\nMORE THAN TEXT\nDrop PDFs, images, diagrams, and voice notes right inline. Your references live beside your writing, so everything about a thought stays in one place.\n\nA VAULT FOR YOUR PROMPTS\nKeep the prompts you reuse for writing, research, and planning in a dedicated Prompt Vault — organized, searchable, and a tap away when you need them.\n\nSTAY ORGANIZED, STAY FAST\nDaily notes, folders, tags, smart filters, and pinned notes keep things tidy, and instant search finds anything the moment you look for it.\n\nYOURS EVERYWHERE\nEmber runs natively on iPhone, iPad, and Mac, with optional private iCloud sync, widgets, and a Share Extension for capturing from anywhere.\n\nFREE TO START\nCapture notes, PDFs, prompts, and attachments with the full editor — free, no account required.\n\nEMBER PRO\nUnlock advanced themes and alternate icons, premium writing and organization workflows, and deeper Prompt Vault tools, as a subscription or a one-time lifetime purchase.\n\nPRIVATE BY DESIGN\nNo accounts. No ads. No selling your words. Your notes stay on your device and your own iCloud.\n\nMake a home for your thinking. Download Ember Notes.\n\nTERMS & PRIVACY\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://embernotes.app/privacy",
+  "releaseNotes": "What’s New in Ember 1.3.0:\n\n• For iPhone Duo users, open your Duo to see your notes and editor side by side. Keep your place as you move between its displays.\n• Scan documents into the note you’re working on. Start a scanned note from Control Center or Shortcuts, and return to an interrupted review.\n• Turn photos and scans into editable text. Review handwriting, translate recognized text, and preview your formatting before adding it.\n• Share images and files to a new note, an existing note, or today’s Daily Note. Keep a shared PDF as a file, add its text, or keep both.\n• Read a PDF beside your writing, then open it full screen on the same page. Browse files and photos together on larger note cards and see attachment counts on compact cards.\n• Play GIFs and animated PNGs, or group related photos into a carousel that stays together when you reopen the note.\n• Move through long notes more smoothly, find sections faster, and see sketch changes as soon as you return. With Ember Pro, search for words in your sketches.\n• Fill reusable prompts with multiline answers and preview the finished prompt before you copy it.\n• Map out a decision with a flowchart or plan a project on a Kanban board. Choose an illustrated Mermaid template or start from scratch, preview changes as you type, and edit your diagram in full screen. Share it as an image or copy its source.",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "minimal": {
+  "slug": "minimal",
+  "id": "1442727443",
+  "group": "neighbor",
+  "subtitle": "Write with focus.",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Contact Info"
+    ]
+   },
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Contact Info",
+     "Usage Data",
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Timeless LLC",
+    "items": []
+   },
+   "Size": {
+    "summary": "62.2 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 17.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 17.0 or later.",
+     "**iPad**\nRequires iPadOS 17.0 or later.",
+     "**Mac**\nRequires macOS 14.0 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later.",
+     "**Apple Watch**\nRequires watchOS 26 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 16 more",
+    "items": [
+     "English, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Malay, Norwegian Bokmål, Portuguese, Russian, Simplified Chinese, Spanish, Thai, Traditional Chinese, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Minimal Monthly = $4.99",
+     "Minimal Annual = $49.99",
+     "Minimal Family Plan = $79.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© Timeless LLC",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 10,
+   "videos": 0
+  },
+  "pad_count": 9,
+  "mac_count": 10,
+  "phone_dims": [
+   "1290x2796"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Minimal | Notes",
+  "sellerName": "Timeless LLC",
+  "averageUserRating": 4.67558,
+  "userRatingCount": 299,
+  "releaseDate": "2021-11-18T08:00:00Z",
+  "currentVersionReleaseDate": "2026-11-15T06:41:17Z",
+  "version": "1.27",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/minimal-notes/id1442727443?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/d1/db/51d1db12-c78d-e003-4767-a4122d62e331/iPhone_-_1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/5e/a3/5e5ea386-2ebc-70df-988e-d841c600ebae/iPhone_-_2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/89/91/03899161-f2ba-4bc2-627c-07d1a40b2d40/iPhone_-_3.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/5c/7a/d65c7a85-a054-7a97-e6ce-fcb36272e6d7/iPhone_-_4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/24/69/5f246928-7cf1-550f-fe9f-dd346591c2a2/iPhone_-_5.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/dd/80/fedd8065-5c8f-f899-ca51-b34d26641c6f/iPhone_-_6.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/1c/3c/8e1c3ca4-742f-f183-1097-df856da159a9/iPhone_-_7.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/25/97/5825978b-7a41-881e-8b06-31e5451e0d84/iPhone_-_8.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/38/26/5d3826e4-0690-a4b0-8248-881cd2d5622b/iPhone_-_9.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/29/74/b929740f-4b69-0987-03cd-de06ac96e5c6/iPhone_-_10.jpg/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/d5/15/7cd5156f-e90d-b6d6-0330-c8e757a28b78/iPad_-_1.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/f8/eb/31f8ebaa-0544-1f08-be7f-dcbaa0c90b8a/iPad_-_2.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/4f/2e/2c4f2efb-8fac-252f-47ef-c33057667fcc/iPad_-_3.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/39/11/a639110a-f09f-b305-817d-7acde40f9dc1/iPad_-_4.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/65/5b/8d655b36-2a5a-cd11-1fa3-754a7d428dd6/iPad_-_5.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/44/97/844497b2-57be-614b-ddb5-fe8a97cea269/iPad_-_6.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/0d/cc/5d0dccfe-0557-656b-b9cc-4e10a069ea69/iPad_-_7.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/3a/df/893adf32-6ffd-f978-e620-696146602ff1/iPad_-_8.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/79/6e/2e796ee5-d2db-4f61-9fff-9c474c17e4e0/iPad_-_9.jpg/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/db/c5/82dbc5b2-111d-17f2-d34c-6ef65b9a5984/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.jpeg/100x100bb.jpg",
+  "description": "Write with focus. Open your mind with Minimal, a meditation-inspired notes and writing app. \n\nMinimal combines thoughtful, modern design with powerful features to deliver a spacious, beautiful writing environment. \n\n• Note Lifetime\n• Collaborative writing\n• Publish notes as websites\n• Add Todos to the Calendar app\n• Beautiful formatting\n• Sync everywhere: Mac, iPhone, iPad, and Apple Watch \n\nMinimal is a simple yet powerful notes app. Inspired by meditation, nature, and architectural design, Minimal provides a beautiful space to think, write, and organize projects.\n\nNOTE LIFETIME\nThe Note Lifetime keeps your notebook fresh and reflective of the present moment. When a note goes unedited for a duration you choose in settings, you’ll be gently notified. This is an opportunity to review the note, act on it, or let it go. \n\nCOLLABORATIVE WRITING\nShare notes with friends, family, and teammates. With a gentle design, writing remains focused and tranquil, even as thoughts merge and ideas multiply. Everyone receives changes as notes evolve, and multiple people can make edits at the same time without conflict.\n\nFOCUSED + SPACIOUS DESIGN\nMinimal is designed so only one element is ever in focus. We love the beauty of a blank page – abundant empty space allows for an ease of creative expression. \n\nPUBLISH AS WEBSITE\nTransform notes into beautifully-formatted websites in microseconds.\n\nTODO LISTS\nTodo lists are an effective way to organize projects and complete tasks. Sync with the Calendar app, get things done, and check everything off.\n\nBEAUTIFUL FORMATTING \nMinimal combines Markdown-style formatting with elegant typography. The result is simple, expressive notes that make it easy to think and write.\n\nSYNC EVERYWHERE\nBring focus to your favorite devices. Minimal is designed for Mac, iPhone, iPad, and Apple Watch. Cloud Sync is fast, reliable, and invisible. \n\nSHARE, EXPORT, IMPORT\nYou’re in control of your notes. Share directly in iMessage, export as PDF or HTML, and use the system share mechanism to take notes anywhere. Importing links + prose into Minimal is just as easy. \n\nCUSTOMIZE EVERYTHING\nThe best notebook is personal. We made everything in Minimal customizable, from fonts + themes to sorting notes + note actions. You can also build custom workflows using the Shortcuts app. \n\nA LITTLE GIFT\nWow, thanks for reading. As a little gift for tuning in, these are our favorite musicians -> Somi, Snarky Puppy, and London Grammar. They’re jazzy and introspective, just how we like it. Enjoy. \n\n——\n\nFor help, write us at team@minimal.app or on Twitter at @minimalnotesapp. \n\nTo learn about our terms + approach to privacy, visit https://minimal.app/terms. \n\nWe offer a long free trial and make cancellation easy. After that, Minimal costs $4.99 per month or $49.99 per year. These prices are in USD and may vary by region. Cancel in your iTunes account settings at least 24 hours before renewal.",
+  "releaseNotes": "# Siri Intelligence\n\nMinimal fully supports the new and improved Siri on iOS 27, iPadOS 27, and macOS 27. Give these a try…\n• “Open my ‘Japan Ski Trip’ note in Minimal”\n• “Create a new note in Minimal titled ‘Groceries’ and add to it sablefish, miso, and mirin”\n• “Search Minimal for ‘bouldering’”\n\n# iPhone Duo\n\nMinimal fully supports the new iPhone Duo. \n\n# Apple Watch Improvements\n\nWe rebuilt our Apple Watch experience for reliability and clarity. You can easily create notes on the go and then later review them on your iPhone, iPad, and Mac. \n\n# Other Fixes + Improvements\n\n• Faster search, faster and more responsive notes list.\n• Brand new on-device notes storage system. \n• Folders/tags appear in alphabetical order under the search bar. \n• 'Show Notes in Folder' when right-clicking or long-pressing a folder inside of a note to rapidly navigate a topic. \n• Smoother pull-to-search gesture. \n\n\n–––\n\nThank you for writing with Minimal. This update includes design + performance improvements.\n\nIf you enjoy writing with Minimal, please write an App Store review. Reviews are very helpful for our small team as we strive to connect with thoughtful writers and notetakers. We also love hearing from writers at team@minimal.app.\n\n- Minimal Team",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "secure-notepad": {
+  "slug": "secure-notepad",
+  "id": "711178888",
+  "group": "neighbor",
+  "subtitle": "Private Notes with Password",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Dmytro Vynokurov",
+    "items": []
+   },
+   "Size": {
+    "summary": "3.6 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 16.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 16.0 or later.",
+     "**iPad**\nRequires iPadOS 16.0 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 19 more",
+    "items": [
+     "English, Danish, Dutch, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Norwegian Bokmål, Polish, Portuguese, Russian, Simplified Chinese, Spanish, Swedish, Traditional Chinese, Turkish, Ukrainian"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Unlimited Notes = $9.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© Dmytro Vynokurov",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 4,
+   "videos": 0
+  },
+  "pad_count": 3,
+  "mac_count": 0,
+  "phone_dims": [
+   "1320x2868"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Secure Notepad",
+  "sellerName": "Dmytro Vynokurov",
+  "averageUserRating": 4.68627,
+  "userRatingCount": 13381,
+  "releaseDate": "2013-09-25T19:34:20Z",
+  "currentVersionReleaseDate": "2026-05-27T19:10:49Z",
+  "version": "4.0",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/secure-notepad/id711178888?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/97/b1/9897b19c-cb1c-a30f-e5a7-8abea5668328/iPhones__6.9-01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/a4/09/22a409a5-4f79-dc2a-c7e6-c0224a17470e/iPhones__6.9-02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/63/21/96632183-5661-a4cd-7dfb-bf2471c7f139/iPhones__6.9-03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/f4/98/0bf4983e-29b8-23a5-ec1f-6ce3e2830b65/iPhones__6.9-04.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/cb/bc/1dcbbcbe-24a0-ddb1-67f6-7b020ec42bb6/iPad__13-ipadPro129-01.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/ed/2c/30ed2c29-c2b1-250d-b3f4-0a856b7faedf/iPad__13-ipadPro129-02.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/c0/d8/d5c0d882-6dca-6bc4-df27-8fc340921014/iPad__13-ipadPro129-03.png/360x480bb.jpg"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/d3/59/bed359d5-9a46-2757-0345-104dad4fd150/AppIcon-0-1x_U007epad-0-1-sRGB-85-220-0.png/100x100bb.jpg",
+  "description": "This app will let you save personal notes, contacts, and passwords as well as any other personal or secret information which will be hidden from strangers' eyes and securely protected by a password. \n\nThe free version has no ads! \n\nAnother great feature of Secure Notepad is its simplicity and ease of use. The app has a clean and user-friendly interface, allowing you to quickly and easily create and edit notes.\n\nIf you have forgotten your password for entering the app, it can be easily restored by answering the security question. \n\nKey features:\n• Very easy to use.\n• All of your notes are securely protected and accessible only to you.\n• Use Face ID or Touch ID to unlock the app.\n• Sort your notes by date or alphabetically.\n• Automatic lock (you have 30 seconds to return to the app without entering the password).\n• Restore password by answering the security question.\n• Ability to recover recently deleted notes.\n\nWhether you're taking notes in class, brainstorming ideas for a project, or just jotting down your thoughts, Secure Notepad is a great choice for keeping your information secure and organized. With its strong password protection and advanced security features, you can be sure that your notes will always be safe and secure.",
+  "releaseNotes": "A major update with an improved app appearance and a more comfortable user experience.\n\nWhat’s new:\n• Improved app design on iPhone.\n• Completely redesigned lock screen for smoother performance and a more elegant transition between locked and unlocked states.\n• The note editor can now detect links, phone numbers, addresses, and other data.\n• Improved sorting notes by name.\n• Improved the note editing toolbar on iPhone.\n• When creating a new note on iPad, the keyboard now appears automatically.\n• Added 20 new localizations.\n• Many other small improvements.",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "blinkink": {
+  "slug": "blinkink",
+  "id": "6771880110",
+  "group": "neighbor",
+  "subtitle": "Simple, offline note taking",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Aras Wigington",
+    "items": []
+   },
+   "Size": {
+    "summary": "792.6 KB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 17.6 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 17.6 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "French and 4 more",
+    "items": [
+     "French, German, Japanese, Portuguese, Spanish"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2026 Aras Wigington",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 3,
+   "videos": 0
+  },
+  "pad_count": 0,
+  "mac_count": 0,
+  "phone_dims": [
+   "1284x2778"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "BlinkInk: Private Notes",
+  "sellerName": "Aras Wigington",
+  "averageUserRating": 0,
+  "userRatingCount": 0,
+  "releaseDate": "2026-05-26T07:00:00Z",
+  "currentVersionReleaseDate": "2026-05-26T09:08:35Z",
+  "version": "1.0",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/blinkink-private-notes/id6771880110?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/6e/b0/ab6eb04a-cb91-1871-e2e6-5f8c65844bfc/BlinkInkPic1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/4c/cc/564ccce2-452d-b0fe-24db-62e08c7cc433/BlinkInkPic2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/84/14/aa84146a-4b0e-d602-52a8-92a42d7bd529/BlinkInkPic3.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/bd/24/33bd24cc-fa13-26de-3619-87dd844a6f38/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+  "description": "BlinkInk is a simple, distraction free note taking app built around privacy.\n\nYour notes should be kept to yourself and remain private, so we have added only what is needed and nothing more. There are no accounts, no ads, and no notifications.\n\nFeatures:\n• Create and edit notes\n• View notes by date created or last edited\n• Clean, simple interface\n• Optional passcode lock",
+  "releaseNotes": null,
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ },
+ "locked-notes": {
+  "slug": "locked-notes",
+  "id": "1596300698",
+  "group": "neighbor",
+  "subtitle": "Utilities",
+  "privacy": [
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Purchases",
+     "Identifiers",
+     "Usage Data",
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "Adam Cziko",
+    "items": []
+   },
+   "Size": {
+    "summary": "29.4 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Utilities",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 13.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 13.0 or later.",
+     "**iPad**\nRequires iPadOS 13.0 or later.",
+     "**iPod touch**\nRequires iOS 13.0 or later.",
+     "**Mac**\nRequires macOS 11.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "Copyright": {
+    "summary": "© Adam Cziko",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 3,
+   "videos": 0
+  },
+  "pad_count": 3,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Locked Notes°",
+  "sellerName": "Adam Cziko",
+  "averageUserRating": 4.71907,
+  "userRatingCount": 388,
+  "releaseDate": "2021-12-02T08:00:00Z",
+  "currentVersionReleaseDate": "2024-01-02T18:00:24Z",
+  "version": "1.3",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Utilities",
+  "trackViewUrl": "https://apps.apple.com/us/app/locked-notes/id1596300698?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/e7/ca/76/e7ca769e-6bc4-ee46-b12e-300403806e3d/dd166fec-aaaf-4710-9243-92b226ba0b88_Apple_iPhone_8_Plus_Screenshot_1.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/71/80/36/71803611-d773-47f5-9530-712bcb5ea029/7ad2ff5e-8893-49f3-97e5-97bd835431cc_Apple_iPhone_8_Plus_Screenshot_2.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/14/da/af/14daaf41-fa77-f86b-1962-d9bf037709ad/f28027f5-bebe-4fa6-af10-924d42a51ddc_Apple_iPhone_8_Plus_Screenshot_3.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8a/b9/ea/8ab9ea39-4134-9077-eb12-5c3deff6f6bd/79323e14-6825-4f89-bcaa-221d1dcdb602_Apple_iPad_Pro_13_Inch_Screenshot_1.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/23/47/12/23471257-2611-3a14-bebf-e21f058eae57/ec639d64-e089-431d-bc47-605e8aad07b7_Apple_iPad_Pro_13_Inch_Screenshot_2.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/3f/94/e8/3f94e88e-28a0-d23b-5a39-d2356d39ca64/73332ff8-73a5-40f5-ba12-91c685be2edf_Apple_iPad_Pro_13_Inch_Screenshot_3.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/37/b2/d4/37b2d4fa-27e2-0714-56e6-12eb2864f21b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+  "description": "Keep your notes in a private and secure place.\nNo hassle needed, just let's get started in less than a minute!\n\nDo not worry about curious eyes and leaked passwords as the app allows only biometric authentication.\n\nKey features:\n- Take notes in a breeze\n- Organize your notes in folders\n- Search notes and folders\n- Advanced note editing capabilities\n- Biometric authentication with Face ID or Touch ID\n- Automatically hide your notes while the app is in the background\n- Automatically lock the app while the app is in the background",
+  "releaseNotes": "Hey there!\nThis update brings you some bug fixes and additional performance improvements.\nTell us what you think by writing a review! Have a great day!",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3
+  ]
+ },
+ "diary-with-password": {
+  "slug": "diary-with-password",
+  "id": "1252208166",
+  "group": "neighbor",
+  "subtitle": "No Ads Journal Diary Notebook",
+  "privacy": [
+   {
+    "title": "Data Not Collected",
+    "categories": []
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "帆 杨",
+    "items": []
+   },
+   "Size": {
+    "summary": "12 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 12.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 12.0 or later.",
+     "**iPad**\nRequires iPadOS 12.0 or later.",
+     "**iPod touch**\nRequires iOS 12.0 or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English and 28 more",
+    "items": [
+     "English, Arabic, Catalan, Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hebrew, Hungarian, Indonesian, Italian, Japanese, Malay, Norwegian Bokmål, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian, Vietnamese"
+    ]
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Pro version- One-time purchase = $12.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2017杨帆",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 7,
+   "videos": 0
+  },
+  "pad_count": 7,
+  "mac_count": 0,
+  "phone_dims": [
+   "1125x2436"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Diary With Password",
+  "sellerName": "帆 杨",
+  "averageUserRating": 4.72438,
+  "userRatingCount": 27273,
+  "releaseDate": "2017-06-26T18:43:42Z",
+  "currentVersionReleaseDate": "2026-08-11T05:35:55Z",
+  "version": "3.3.3",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/diary-with-password/id1252208166?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/df/ad/fa/dfadfa1a-2b68-6c95-2f5d-23243b3e1efb/mzl.wjgwpoxj.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/28/09/2c/28092ce9-3721-e895-cd9c-b319d75b5f0f/mzl.ozkwvplg.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/3a/7a/2e/3a7a2e92-dfed-74e0-cd60-a36fd0d03905/mzl.fydlkrab.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/63/82/10/6382108e-fbc0-1a17-b70c-cc3b48de5c8f/mzl.sbozjcbc.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e7/7d/49/e77d49d9-701b-8e7c-fb4e-39043d0f1574/mzl.nvnjwlzk.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/28/de/66/28de66ae-e3d3-ebde-65fd-eea7ff2a68ec/mzl.mpwvjely.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bc/16/f4/bc16f4cb-d11c-2bbc-13db-e85f9120a94a/pr_source.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/fc/80/eb/fc80eb51-faa0-fba6-6d67-9c5af3d67f8b/mzl.gcduqcmg.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/7f/e4/99/7fe49987-7900-ffeb-7ee8-943f6519caab/mzl.fbowrpyq.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d2/4a/70/d24a701c-4608-f16d-7fa0-0e54c8c8f2f9/mzl.ggewwlic.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/6e/72/08/6e7208fe-99d1-da25-0a9b-d3bb8fc8ef9c/mzl.ccrfvghw.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/69/fa/76/69fa76b3-22b0-f175-e81b-77ac6fa7c276/mzl.nmkrdbqp.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/9c/8f/58/9c8f58a5-887c-6a7e-341a-7a179781e376/mzl.kzlqrfyq.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/83/d7/d283d74a-babe-8dca-2cdb-0e3396b551df/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
+  "description": "Track life's progress\n\nLog a little bit about each day\n\nLook back at the emotions and the opinions and even mundane aspects of your life\n\nWrite out all your emotions in a space and no one will see\n\nThis is an electronic diary\n\nSimple and friendly\n\n■ Password \n -set a password to protect your diary secrets\n\n■ Time Stamp\n -note the time by touching the inconspicuous clock button\n\n■ Reminder \n -friendly reminder to write about your day\n\n■ Delete \n -swipe your finger to delete the diary you want to delete\n\n■ Night Mode \n -to make looking at a screen in a dark room easier on your eyes\n\n■ iCloud \n -back up your data/Restore the data on your iOS device\n\n■ Export \n -export your diary as a text/Export the diary to PDF file\n  (The exported file can be sent to you by email. Please make sure that a mail account has been set on the device. You can also choose to export your data to your iOS file system on your device)\n\n■ Sizes \n -choose a new font size from the font size list\n\n■ Sign \n -add a good diary to your favorites\n\n■ Search \n -full text search-able - search entries by containing text\n\n■ Fonts \n -to change the font type, in the font list, select a font\n\n■ Touch ID / Face ID \n -need the related hardware support (iPhone 5s+)\n\n■ Pattern Lock\n -security and ease",
+  "releaseNotes": "- various small improvements\n- bug fix",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "n-otes": {
+  "slug": "n-otes",
+  "id": "596895960",
+  "group": "neighbor",
+  "subtitle": "Quick, easy note, private lock",
+  "privacy": [
+   {
+    "title": "Data Used to Track You",
+    "categories": [
+     "Identifiers",
+     "Usage Data"
+    ]
+   },
+   {
+    "title": "Data Not Linked to You",
+    "categories": [
+     "Identifiers",
+     "Usage Data",
+     "Diagnostics"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "RIEU Limited",
+    "items": []
+   },
+   "Size": {
+    "summary": "27 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 13.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 13.0 or later.",
+     "**iPad**\nRequires iPadOS 13.0 or later.",
+     "**iPod touch**\nRequires iOS 13.0 or later.",
+     "**Mac**\nRequires macOS 11.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later.",
+     "**Apple Watch**\nRequires watchOS 8.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Ad-free Experience (Monthly) = $0.49",
+     "Ad-free Experience (1 Year) = $3.99",
+     "Ad-free Experience (3 Months) = $0.99",
+     "Remove Ads = $19.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© RIEU Ltd. 2023",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 4,
+   "videos": 1
+  },
+  "pad_count": 4,
+  "mac_count": 0,
+  "phone_dims": [
+   "1242x2688"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "n+otes",
+  "sellerName": "RIEU Limited",
+  "averageUserRating": 4.6982,
+  "userRatingCount": 45464,
+  "releaseDate": "2013-02-08T23:09:08Z",
+  "currentVersionReleaseDate": "2025-04-04T02:10:51Z",
+  "version": "1.7.3",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/n-otes/id596895960?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/5e/a1/aa/5ea1aa5b-34ba-b7e4-0f0d-0a6c1ba1baaa/mzl.xsmiokso.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b3/d7/cb/b3d7cb22-4d4e-b9ee-8c0d-59427fa6d7e6/mzl.avldpmkb.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/d2/65/1f/d2651f49-dcf3-2e38-329c-ab3daffd05af/mzl.upzfjhce.png/392x696bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/96/e2/0f/96e20f7b-b1fc-b10e-5afa-0f563efa0478/mzl.hwfuenew.png/392x696bb.png"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/5b/ca/7a/5bca7aa0-8ae3-db4c-a3c0-4075f6317946/mzl.vwlvaypg.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/81/92/b1/8192b15b-0440-62e4-6459-3decd50e9dd6/mzl.ljnbuivs.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/1b/2c/66/1b2c6643-fdbf-f4a1-54cf-97fff23f215c/mzl.mshdkjut.png/576x768bb.png",
+   "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/73/22/7e/73227e67-ae4d-c2f9-4d74-2fa39a7e93ce/mzl.dbumrkke.png/576x768bb.png"
+  ],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/28/49/2c2849e3-e2f7-0f7d-c00e-f844636d205f/AppIcon-0-0-1x_U007epad-0-6-0-85-220.png/100x100bb.jpg",
+  "description": "Great for those quick notes! Just tap the + button and start typing!\n\n\nSubscribe for the Ad-free Experience:\nTo support further development and maintenance of the app, we have a small subscription so you can use the app without advertising:\n\nA monthly, 3-monthly or yearly purchase will be applied to your iTunes account on confirmation. Subscriptions will automatically renew unless canceled within 24-hours before the end of the current period. You can cancel anytime with your iTunes account settings.  Any unused portion of a free trial period, if offered will be forfeited if you cancel a subscription.\n\nTerms: http://rieu.co.nz/terms.html\nPrivacy Policy: http://rieu.co.nz/privacy.html",
+  "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n• Minor bug fixes",
+  "lookup_matches_page": false,
+  "lookup_only_frames": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "plainsight": {
+  "slug": "plainsight",
+  "id": "6762402258",
+  "group": "neighbor",
+  "subtitle": "Minimal notes, hidden & shared",
+  "privacy": [
+   {
+    "title": "Data Linked to You",
+    "categories": [
+     "Usage Data"
+    ]
+   }
+  ],
+  "information": {
+   "Seller": {
+    "summary": "KLEEM STUDIO, LLC",
+    "items": []
+   },
+   "Size": {
+    "summary": "31.1 MB",
+    "items": []
+   },
+   "Category": {
+    "summary": "Productivity",
+    "items": []
+   },
+   "Compatibility": {
+    "summary": "Requires iOS 15.0 or later.",
+    "items": [
+     "**iPhone**\nRequires iOS 15.0 or later.",
+     "**iPod touch**\nRequires iOS 15.0 or later.",
+     "**Mac**\nRequires macOS 12.0 or later and a Mac with Apple M1 chip or later.",
+     "**Apple Vision**\nRequires visionOS 1.0 or later."
+    ]
+   },
+   "Languages": {
+    "summary": "English",
+    "items": []
+   },
+   "Age Rating": {
+    "summary": "4+",
+    "items": [
+     "4+"
+    ]
+   },
+   "In-App Purchases": {
+    "summary": "Yes",
+    "items": [
+     "Plainsight - Private Notes = $4.99"
+    ]
+   },
+   "Copyright": {
+    "summary": "© 2026 PlainSight",
+    "items": []
+   }
+  },
+  "editors_choice": false,
+  "featured_in": [],
+  "phone_media_count": {
+   "screenshots": 5,
+   "videos": 0
+  },
+  "pad_count": 0,
+  "mac_count": 0,
+  "phone_dims": [
+   "1284x2778"
+  ],
+  "header_like_keys": [
+   "accessibilityHeader",
+   "isDetailHeader",
+   "privacyHeader",
+   "storeFrontHeader"
+  ],
+  "trackName": "Plainsight - Private Notes",
+  "sellerName": "KLEEM STUDIO, LLC",
+  "averageUserRating": 0,
+  "userRatingCount": 0,
+  "releaseDate": "2026-04-30T07:00:00Z",
+  "currentVersionReleaseDate": "2026-11-23T15:27:43Z",
+  "version": "2.4",
+  "formattedPrice": "Free",
+  "primaryGenreName": "Productivity",
+  "trackViewUrl": "https://apps.apple.com/us/app/plainsight-private-notes/id6762402258?uo=4",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/49/6f/5b496f65-42e1-445e-6281-b1bfcf833427/image1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/d9/92/7ad99267-f14e-8484-1470-31840f1851d2/image2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/6f/82/ea6f82be-6667-a71e-ee90-729f6b61940e/image3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/88/5a/8c885a84-c2f0-6c8a-a67f-975f6cc4999a/image4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/2c/bf/732cbfd7-d660-3a01-50c5-7f4f785b8f86/image5.png/320x480bb.jpg"
+  ],
+  "ipadScreenshotUrls": [],
+  "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/0a/d8/f50ad861-6e17-aa7a-8a1c-7862c9146ce4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+  "description": "PlainSight: The Disguised Note Vault\n\nKeep your most sensitive notes completely invisible to everyone else. No obvious PIN pads. No suspicious lock screens. Just total privacy, hidden in plain sight.\n\nPlainSight looks and functions like a beautiful, minimal note-taking app on the surface—perfect for daily tasks, grocery lists, and quick thoughts. But underneath its calm interface holds a powerful secret.\n\nBy typing your own custom secret command phrase directly into a standard note field, PlainSight instantly unlocks your hidden workspaces. To an outside observer or anyone browsing your phone, your private vaults don't even exist.\n\nHOW IT WORKS: THE SECRET KNOCK\n\nCREATE YOUR TRIGGER\nChoose absolutely any secret phrase or word like .banana, ..manage, or a custom string of text.\n\nTYPE TO REVEAL\nType your secret phrase anywhere in the text field to instantly slide open your private workspaces.\n\nTOTAL PLAUSIBLE DENIABILITY\nPlainSight doesn't broadcast that you have something to hide. There are no \"Incorrect Password\" errors or biometric pop-ups to raise suspicion if you hand your phone to a friend, colleague, or family member.\n\nPOWERFUL PRIVACY, MINIMALIST DESIGN\n\nWRITE WITH CLARITY\nOpen instantly into a clean, distraction-free editor. No toolbars, no clutter—just a smooth, fast writing space that stays out of your way.\n\nORGANIZE EFFORTLESSLY\nGroup your sensitive data using lightweight tags and categories. Keep your personal journals, account numbers, business ideas, or travel itineraries meticulously structured.\n\nSECURE EMAIL RECOVERY\nForget your secret word? Don't panic. You can securely reset your access via an encrypted recovery code sent to your email. Your notes remain completely local, encrypted, and yours—but you'll never be locked out.\n\nSECURE REAL-TIME COLLABORATION\n\nNeed to share a shopping list with a partner or collaborate on a private project with a teammate? Turn any workspace into a shared space. PlainSight syncs instantly across devices in real time, giving you seamless multi-user collaboration without the bloat of heavy corporate productivity tools.\n\nFEATURES BUILT TO STAY INVISIBLE\n\nFast writing tools and clean formatting\nCustom tags and categories\nReal-time multi-user collaboration\nArchive, delete, and restore controls\nSecure workspace management\nSmooth, instant cloud sync\n\nNO SUBSCRIPTIONS. NO SURPRISES.\n\nPlainSight is fully free for simple, personal note-taking.\n\nIf you want advanced power—including multi-user shared workspaces, unlimited hidden spaces, and full real-time cloud sync across devices—unlock everything with a single, small, one-time upgrade. No monthly fees, ever.\n\nProtect your thoughts with absolute discretion. Download PlainSight and secure your notes today.",
+  "releaseNotes": "Plainsight 2.4 makes cloud sync easier to find, and gives you more control over your account.\n\n• Cloud sync from the menu. You can open the Cloud sync offer even before you sign in. Continue, sign in, and unlock — your notes stay with you.\n• A clearer path from Shared Workspaces. The Shared Workspaces item in the menu is now tappable, so you can learn about cloud sync and unlock it in one simple flow.\n• Delete your account anytime. A new option in the menu lets you delete your account after a short confirmation and identity check. Your one-time purchase stays with your Apple ID and can be restored later.",
+  "lookup_matches_page": true,
+  "lookup_only_frames": []
+ }
+}

@@ -1,0 +1,22 @@
+url,primary_keyword,secondary_keywords,cluster,search_intent,status,priority
+/,private markdown notes app iphone,markdown notes app iphone; offline notes app; local first notes app; notes app no account,markdown-notes-app,commercial,exists,high
+/story/,local first notes app,private notes app; notes app for privacy; notes app without ai,offline-notes-app,informational,exists,low
+/compare/,notes app comparison,obsidian alternative iphone; notion alternative offline; bear notes alternative; apple notes alternative,alt-obsidian,commercial,exists,medium (becomes hub linking to alternative pages)
+/pricing/,haven notes pricing,notes app no subscription; notes app with no subscription; best notes app no subscription,no-subscription-pricing,transactional,exists,"low (branded; keep claims exact: core free, Pro for sync)"
+/changelog/,haven notes changelog,,(branded),navigational,exists,none
+/support/,haven notes support,,(branded),navigational,exists,none
+/privacy/,haven notes privacy,notes app for privacy,encrypted-private-notes,navigational,exists,low
+/terms/,,,(branded),navigational,exists,none
+/alternatives/obsidian/,obsidian alternative iphone,obsidian alternative ios; obsidian mobile alternative; obsidian sync alternative; alternative to obsidian,alt-obsidian,commercial,proposed,high
+/alternatives/notion/,notion alternative offline,notion alternative that works offline; local notion alternative; alternative to notion; notion alternatives,alt-notion,commercial,proposed,high
+/alternatives/apple-notes/,apple notes alternative iphone,apple notes alternative; apple notes alternative for iphone; apple notes best alternative; apple notes alternative self hosted,alt-apple-notes,commercial,proposed,high
+/alternatives/bear/,bear notes alternative,bear app alternative; bear app free alternative,alt-bear,commercial,proposed,medium
+/guides/notion-to-markdown/,export notion to markdown,notion to markdown; export notion page to markdown; export notion database to markdown; migrate from notion; leave notion,notion-import-export,informational,proposed,high
+/guides/apple-notes-to-markdown/,apple notes export markdown,apple notes markdown; apple notes to markdown; apple notes but markdown; apple notes knowledge graph; apple notes zettelkasten,apple-notes-markdown-howto,informational,proposed,medium
+/no-ai-notes-app/,notes app without ai,no ai notes app; best notes app no ai; note taking app no ai; ai free notes app,no-ai-notes,commercial,proposed,high
+/guides/encrypted-notes-iphone/,encrypted notes iphone,encrypted notes app; e2e encrypted notes; encrypted markdown notes; face id notes; lock notes ios,encrypted-private-notes,informational,proposed,medium
+/guides/self-hosted-notes-sync/,self hosted notes sync,self hosted notes app; self hosted note taking; notes app without icloud; markdown notes self hosted,self-hosted-sync,informational,proposed,medium
+/guides/wiki-links-and-backlinks/,wikilinks markdown,backlinks notes; note linking app; bidirectional links notes; backlinks obsidian,wiki-links-backlinks,informational,proposed,medium
+/guides/zettelkasten-on-iphone/,zettelkasten app ios,zettelkasten app; second brain app; pkm app,zettelkasten-second-brain,informational,proposed,medium
+/guides/daily-notes-in-markdown/,daily notes app,daily note app; daily journal obsidian; apple journal markdown,daily-notes-journal,informational,proposed,low
+/guides/knowledge-graph-notes/,graph view notes app,knowledge graph app; note graph view,knowledge-graph-notes,informational,proposed,low
