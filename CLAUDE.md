@@ -47,7 +47,9 @@ Sync and encryption are **Pro-only** features gated by `SubscriptionManager` (St
 
 ### Encryption
 
-`EncryptionService` provides optional E2E encryption using PBKDF2 key derivation + AES-GCM. Keys stored in Keychain. Encryption is per-note and applied before sync.
+`EncryptionService` provides optional E2E encryption using PBKDF2 key derivation + AES-GCM. Keys stored in Keychain. Encryption is per-note and applied before sync (note title/body and task text).
+
+The PBKDF2 salt is shared through the sync server as a reserved note, ID `haven-e2e-params-v1` (`E2EParams.swift`): title `v1:<base64 salt>`, body the encrypted key check. It is never stored locally, shown, or pushed/applied as a normal note. Notes and tasks applied from a pull use the `...FromSync` repository methods, which keep the remote `updatedAt` and don't write to `sync_log`.
 
 ### Key Services
 

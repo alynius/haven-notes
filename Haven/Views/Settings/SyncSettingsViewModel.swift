@@ -7,6 +7,7 @@ final class SyncSettingsViewModel: ObservableObject {
     @Published var authToken: String = ""
     @Published var syncStatus: SyncStatus = .disabled
     @Published var unsyncedCount: Int = 0
+    @Published var skippedCount: Int = 0
     @Published var errorMessage: String?
 
     private let syncManager: SyncManagerProtocol
@@ -66,6 +67,8 @@ final class SyncSettingsViewModel: ObservableObject {
             errorMessage = error.localizedDescription
             syncStatus = syncManager.status
         }
+        skippedCount = syncManager.skippedItemCount
+        await loadUnsyncedCount()
     }
 
     func loadUnsyncedCount() async {

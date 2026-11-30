@@ -114,6 +114,25 @@ struct SyncSettingsView: View {
                                 .foregroundColor(Color.havenTextSecondary)
                         }
 
+                        if viewModel.skippedCount > 0 {
+                            VStack(alignment: .leading, spacing: 4) {
+                                HStack {
+                                    Text("Couldn't Apply")
+                                        .font(.havenBody)
+                                    Spacer()
+                                    Text("\(viewModel.skippedCount)")
+                                        .font(.havenBody)
+                                        .foregroundColor(Color.havenTextSecondary)
+                                }
+                                Text("Items from the server this device couldn't read in the last sync, such as notes encrypted with a different password.")
+                                    .font(.caption2)
+                                    .foregroundColor(Color.havenTextSecondary)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                            .accessibilityElement(children: .combine)
+                            .accessibilityIdentifier("syncSettings_row_skipped")
+                        }
+
                         Button {
                             Task { await viewModel.syncNow() }
                         } label: {

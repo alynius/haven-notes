@@ -11,6 +11,8 @@ enum SyncStatus: Equatable {
 protocol SyncManagerProtocol: AnyObject {
     var status: SyncStatus { get }
     var isEnabled: Bool { get }
+    /// Pulled notes and tasks the last pull couldn't apply.
+    var skippedItemCount: Int { get }
     func setEnabled(_ enabled: Bool) async throws
     func configure(serverURL: URL, authToken: String) async throws
     func pushChanges() async throws

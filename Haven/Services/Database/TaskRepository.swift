@@ -57,6 +57,35 @@ final class TaskRepository: TaskRepositoryProtocol {
         }
     }
 
+    func fetchAll() async throws -> [NoteTask] {
+        try db.performSync {
+            let sql = """
+                SELECT id, note_id, text, is_completed, position, created_at, updated_at
+                FROM \(HavenConstants.Database.tasksTable)
+                """
+            var tasks: [NoteTask] = []
+            try self.db.query(sql) { stmt in
+                tasks.append(self.taskFromRow(stmt))
+            }
+            return tasks
+        }
+    }
+
+    func fetchByID(_ id: String) async throws -> NoteTask? {
+        try db.performSync {
+            let sql = """
+                SELECT id, note_id, text, is_completed, position, created_at, updated_at
+                FROM \(HavenConstants.Database.tasksTable)
+                WHERE id = ?
+                """
+            var result: NoteTask?
+            try self.db.query(sql, params: [id]) { stmt in
+                result = self.taskFromRow(stmt)
+            }
+            return result
+        }
+    }
+
     // MARK: - Update
 
     func update(_ task: NoteTask) async throws {
@@ -117,6 +146,51 @@ final class TaskRepository: TaskRepositoryProtocol {
             }
 
             try self.recordSyncChange(entityType: "task", entityID: noteID, operation: "reorder")
+        }
+    }
+
+    // MARK: - Sync
+
+    /// Apply a task pulled from the sync server. Keeps the remote `updatedAt`
+    /// and doesn't queue the task for upload again. Returns false, and stores
+    /// nothing, when the task's note isn't on this device.
+    func applyFromSync(_ task: NoteTask) async throws -> Bool {
+        try db.performSync {
+            var noteExists = false
+            try self.db.query(
+                "SELECT 1 FROM \(HavenConstants.Database.notesTable) WHERE id = ?",
+                params: [task.noteID]
+            ) { _ in noteExists = true }
+            guard noteExists else { return false }
+
+            let sql = """
+                INSERT INTO \(HavenConstants.Database.tasksTable)
+                (id, note_id, text, is_completed, position, created_at, updated_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(id) DO UPDATE SET
+                    note_id = excluded.note_id,
+                    text = excluded.text,
+                    is_completed = excluded.is_completed,
+                    position = excluded.position,
+                    updated_at = excluded.updated_at
+                """
+            try self.db.executeStatement(sql, params: [
+                task.id,
+                task.noteID,
+                task.text,
+                task.isCompleted ? 1 : 0,
+                task.position,
+                task.createdAt.iso8601String,
+                task.updatedAt.iso8601String
+            ])
+            return true
+        }
+    }
+
+    /// Apply a task deletion pulled from the sync server, without queueing it for upload again.
+    func deleteFromSync(id: String) async throws {
+        try db.performSync {
+            try self.db.executeStatement("DELETE FROM \(HavenConstants.Database.tasksTable) WHERE id = ?", params: [id])
         }
     }
 

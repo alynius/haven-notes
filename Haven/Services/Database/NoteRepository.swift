@@ -119,9 +119,11 @@ final class NoteRepository: NoteRepositoryProtocol {
         let plaintext = MarkdownStripper.stripMarkdown(note.bodyHTML)
 
         try db.performSync {
+            // A folder this device doesn't have falls back to no folder (folder_id has a foreign key).
             let sql = """
                 UPDATE \(HavenConstants.Database.notesTable)
-                SET title = ?, body_html = ?, body_plaintext = ?, is_pinned = ?, is_deleted = ?, updated_at = ?
+                SET title = ?, body_html = ?, body_plaintext = ?, is_pinned = ?, is_deleted = ?,
+                    folder_id = (SELECT id FROM \(HavenConstants.Database.foldersTable) WHERE id = ?), updated_at = ?
                 WHERE id = ?
                 """
             try self.db.executeStatement(sql, params: [
@@ -130,6 +132,7 @@ final class NoteRepository: NoteRepositoryProtocol {
                 plaintext,
                 note.isPinned ? 1 : 0,
                 note.isDeleted ? 1 : 0,
+                note.folderID,
                 Date().iso8601String,
                 note.id
             ])
@@ -141,14 +144,26 @@ final class NoteRepository: NoteRepositoryProtocol {
 
     /// Insert or replace — used by the editor to save both new and existing notes.
     func upsert(_ note: Note) async throws {
+        try write(note, updatedAt: Date(), recordChange: true)
+    }
+
+    /// Apply a note pulled from the sync server. Keeps the remote `updatedAt`
+    /// so last-write-wins still works, and doesn't queue the note for upload again.
+    func applyFromSync(_ note: Note) async throws {
+        try write(note, updatedAt: note.updatedAt, recordChange: false)
+    }
+
+    private func write(_ note: Note, updatedAt: Date, recordChange: Bool) throws {
         let plaintext = MarkdownStripper.stripMarkdown(note.bodyHTML)
 
         try db.performSync {
             // On INSERT, place at the top via MIN - 1; on UPDATE, leave existing position alone.
+            // A folder this device doesn't have falls back to no folder (folder_id has a foreign key).
             let sql = """
                 INSERT INTO \(HavenConstants.Database.notesTable)
                 (id, title, body_html, body_plaintext, is_pinned, is_deleted, folder_id, created_at, updated_at, position)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, COALESCE((SELECT MIN(position) - 1 FROM \(HavenConstants.Database.notesTable)), 0))
+                VALUES (?, ?, ?, ?, ?, ?, (SELECT id FROM \(HavenConstants.Database.foldersTable) WHERE id = ?), ?, ?,
+                        COALESCE((SELECT MIN(position) - 1 FROM \(HavenConstants.Database.notesTable)), 0))
                 ON CONFLICT(id) DO UPDATE SET
                     title = excluded.title,
                     body_html = excluded.body_html,
@@ -167,11 +182,13 @@ final class NoteRepository: NoteRepositoryProtocol {
                 note.isDeleted ? 1 : 0,
                 note.folderID,
                 note.createdAt.iso8601String,
-                Date().iso8601String
+                updatedAt.iso8601String
             ])
 
             try self.updateFTS(noteID: note.id, title: note.title, plaintext: plaintext)
-            try self.recordSyncChange(entityType: "note", entityID: note.id, operation: "upsert")
+            if recordChange {
+                try self.recordSyncChange(entityType: "note", entityID: note.id, operation: "upsert")
+            }
         }
     }
 
@@ -186,6 +203,15 @@ final class NoteRepository: NoteRepositoryProtocol {
                 """
             try self.db.executeStatement(sql, params: [Date().iso8601String, id])
             try self.recordSyncChange(entityType: "note", entityID: id, operation: "delete")
+        }
+    }
+
+    /// Apply a deletion pulled from the sync server. Leaves `updated_at` alone
+    /// and doesn't queue the deletion for upload again.
+    func softDeleteFromSync(id: String) async throws {
+        try db.performSync {
+            let sql = "UPDATE \(HavenConstants.Database.notesTable) SET is_deleted = 1 WHERE id = ?"
+            try self.db.executeStatement(sql, params: [id])
         }
     }
 
