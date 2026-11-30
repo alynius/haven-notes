@@ -264,8 +264,8 @@ final class MarkdownHighlighter {
                 .underlineStyle: NSUnderlineStyle.single.rawValue
             ], range: textRange)
 
-            // Make the link text tappable
-            if let url = URL(string: urlString) {
+            // Make the link text tappable, for web and mail links only (SafeLink)
+            if let url = URL(string: urlString), SafeLink.isAllowed(url) {
                 str.addAttribute(.link, value: url, range: textRange)
             }
 
@@ -292,7 +292,7 @@ final class MarkdownHighlighter {
                 if charBefore == "(" { continue }
             }
 
-            if let url = URL(string: urlString) {
+            if let url = URL(string: urlString), SafeLink.isAllowed(url) {
                 str.addAttributes([
                     .foregroundColor: theme.linkColor,
                     .underlineStyle: NSUnderlineStyle.single.rawValue,

@@ -54,6 +54,11 @@ final class DependencyContainer: ObservableObject {
 
     lazy var notionImporter: NotionImporter = NotionImporter(noteRepo: noteRepository)
 
+    lazy var noteExporter: NoteExporter = NoteExporter(
+        noteRepo: noteRepository, folderRepo: folderRepository,
+        tagRepo: tagRepository, taskRepo: taskRepository
+    )
+
     // MARK: - Security
 
     lazy var biometricService: BiometricService = BiometricService()

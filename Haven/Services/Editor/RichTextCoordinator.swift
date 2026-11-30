@@ -28,6 +28,8 @@ struct RichTextEditor: UIViewRepresentable {
         textView.adjustsFontForContentSizeCategory = true
         textView.textColor = UIColor(Color.havenTextPrimary)
         textView.tintColor = UIColor(Color.havenAccent)
+        // VoiceOver names the editor (the accessibility audit flagged it unnamed, 30 Nov 2026).
+        textView.accessibilityLabel = "Note text"
         textView.textContainerInset = UIEdgeInsets(top: 12, left: 0, bottom: 16, right: 0)
         textView.textContainer.lineFragmentPadding = 0
         textView.textContainer.widthTracksTextView = true
@@ -130,9 +132,12 @@ struct RichTextEditor: UIViewRepresentable {
         /// Handle taps on links — wiki links route through the parent callback,
         /// plain URLs fall through to the system default (open in Safari).
         func textView(_ textView: UITextView, primaryActionFor textItem: UITextItem, defaultAction: UIAction) -> UIAction? {
-            guard case .link = textItem.content else { return nil }
+            guard case .link(let url) = textItem.content else { return nil }
             let tappedText = (textView.text as NSString?)?.substring(with: textItem.range) ?? ""
-            guard tappedText.hasPrefix("[[") else { return nil }
+            guard tappedText.hasPrefix("[[") else {
+                // Web and mail links open as usual; anything else does nothing (SafeLink).
+                return SafeLink.isAllowed(url) ? nil : UIAction { _ in }
+            }
             let title = tappedText
                 .replacingOccurrences(of: "[[", with: "")
                 .replacingOccurrences(of: "]]", with: "")
@@ -222,6 +227,8 @@ struct RichTextEditor: UIViewRepresentable {
                     .replacingOccurrences(of: "&gt;", with: ">")
                     .replacingOccurrences(of: "&#39;", with: "'")
                     .replacingOccurrences(of: "&quot;", with: "\"")
+                // Keep it plain link text: no brackets, parentheses or line breaks (SafeLink)
+                title = SafeLink.cleanTitle(title)
 
                 // Truncate very long titles
                 if title.count > 100 {

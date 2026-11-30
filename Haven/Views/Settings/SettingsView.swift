@@ -5,6 +5,8 @@ struct SettingsView: View {
     @Environment(AppState.self) var appState
     @EnvironmentObject var container: DependencyContainer
     @State private var showNotionImport = false
+    @StateObject private var exportState = NotesExportState()
+    @State private var lockEnabled = false
 
     private var biometricIconName: String {
         switch container.biometricService.availableBiometric {
@@ -39,8 +41,14 @@ struct SettingsView: View {
                             .font(.havenBody)
                             .foregroundColor(Color.havenTextSecondary)
                     }
+                    ExportNotesButton(exporter: container.noteExporter, state: exportState)
                 } header: {
                     Text("Library")
+                        .foregroundColor(Color.havenTextSecondary)
+                } footer: {
+                    Text("Export saves every note as a Markdown file in a ZIP, with folders, tags and tasks kept.")
+                        .font(.caption2)
+                        .foregroundColor(Color.havenTextSecondary)
                 }
                 .listRowBackground(Color.havenSurface)
 
@@ -48,8 +56,8 @@ struct SettingsView: View {
                 if container.biometricService.availableBiometric != .none {
                     Section {
                         Toggle(isOn: Binding(
-                            get: { container.biometricService.isEnabled },
-                            set: { container.biometricService.isEnabled = $0 }
+                            get: { lockEnabled },
+                            set: { setLock($0) }
                         )) {
                             HStack {
                                 Image(systemName: biometricIconName)
@@ -62,9 +70,11 @@ struct SettingsView: View {
                         .accessibilityIdentifier("settings_toggle_faceId")
                     } header: {
                         Text("Security")
+                            .foregroundColor(Color.havenTextSecondary)
                     } footer: {
                         Text("Require authentication to open Haven.")
                             .font(.caption2)
+                            .foregroundColor(Color.havenTextSecondary)
                     }
                     .listRowBackground(Color.havenSurface)
                 }
@@ -85,6 +95,7 @@ struct SettingsView: View {
                     }
                 } header: {
                     Text("Appearance")
+                        .foregroundColor(Color.havenTextSecondary)
                 }
                 .listRowBackground(Color.havenSurface)
 
@@ -106,6 +117,7 @@ struct SettingsView: View {
                     .accessibilityIdentifier("settings_button_importNotion")
                 } header: {
                     Text("Import")
+                        .foregroundColor(Color.havenTextSecondary)
                 }
                 .listRowBackground(Color.havenSurface)
 
@@ -130,6 +142,7 @@ struct SettingsView: View {
                     .accessibilityIdentifier("settings_navLink_encryption")
                 } header: {
                     Text("Sync")
+                        .foregroundColor(Color.havenTextSecondary)
                 }
                 .listRowBackground(Color.havenSurface)
 
@@ -142,8 +155,12 @@ struct SettingsView: View {
                     .accessibilityIdentifier("settings_navLink_subscription")
                 } header: {
                     Text("Subscription")
+                        .foregroundColor(Color.havenTextSecondary)
                 }
                 .listRowBackground(Color.havenSurface)
+
+                HelpLinksSection()
+                    .listRowBackground(Color.havenSurface)
 
                 // About section
                 Section {
@@ -168,6 +185,7 @@ struct SettingsView: View {
                     .padding(.vertical, 4)
                 } header: {
                     Text("About")
+                        .foregroundColor(Color.havenTextSecondary)
                 }
                 .listRowBackground(Color.havenSurface)
             }
@@ -180,11 +198,30 @@ struct SettingsView: View {
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
+        .notesExportSheet(exportState)
         .sheet(isPresented: $showNotionImport) {
             NotionImportView(importer: container.notionImporter)
         }
         .task {
+            lockEnabled = container.biometricService.isEnabled
             await viewModel.load()
+        }
+    }
+
+    /// Turning the lock on is immediate. Turning it off needs Face ID, Touch ID or the passcode first,
+    /// so someone holding an unlocked phone can't switch it off.
+    private func setLock(_ on: Bool) {
+        if on {
+            container.biometricService.isEnabled = true
+            lockEnabled = true
+        } else {
+            Task {
+                let ok = await container.biometricService.authenticate()
+                await MainActor.run {
+                    if ok { container.biometricService.isEnabled = false }
+                    lockEnabled = container.biometricService.isEnabled
+                }
+            }
         }
     }
 }

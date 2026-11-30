@@ -26,7 +26,7 @@ struct MacSettingsView: View {
             AboutTab()
                 .tabItem { Label("About", systemImage: "info.circle") }
         }
-        .frame(width: 500, height: 420)
+        .frame(width: 500, height: 540)
         .toggleStyle(.switch)
         .tint(Color.havenAccent)
     }
@@ -70,6 +70,8 @@ struct AboutTab: View {
 struct GeneralSettingsTab: View {
     @EnvironmentObject var container: DependencyContainer
     @AppStorage("preferredTheme") private var preferredTheme = "system"
+    @StateObject private var exportState = NotesExportState()
+    @State private var lockEnabled = false
 
     var body: some View {
         Form {
@@ -84,15 +86,39 @@ struct GeneralSettingsTab: View {
             if biometric != .none {
                 Section("Security") {
                     Toggle(biometricLabel(for: biometric), isOn: Binding(
-                        get: { container.biometricService.isEnabled },
-                        set: { container.biometricService.isEnabled = $0 }
+                        get: { lockEnabled },
+                        set: { setLock($0) }
                     ))
                     .toggleStyle(.switch)
                     .tint(Color.havenAccent)
                 }
             }
+
+            Section("Library") {
+                ExportNotesButton(exporter: container.noteExporter, state: exportState)
+            }
+
+            HelpLinksSection()
         }
         .padding()
+        .notesExportSheet(exportState)
+        .onAppear { lockEnabled = container.biometricService.isEnabled }
+    }
+
+    /// Turning the lock off needs Touch ID or the login password first.
+    private func setLock(_ on: Bool) {
+        if on {
+            container.biometricService.isEnabled = true
+            lockEnabled = true
+        } else {
+            Task {
+                let ok = await container.biometricService.authenticate()
+                await MainActor.run {
+                    if ok { container.biometricService.isEnabled = false }
+                    lockEnabled = container.biometricService.isEnabled
+                }
+            }
+        }
     }
 
     private func biometricLabel(for type: BiometricService.BiometricType) -> String {
