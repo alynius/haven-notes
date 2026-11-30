@@ -7,8 +7,7 @@
 | Screen | File | Reached from |
 |---|---|---|
 | Lock screen | `HavenApp.swift` (`LockScreenView`) | Launch, when Face ID / Touch ID lock is on |
-| Onboarding, 6 pages | `Views/Onboarding/OnboardingView.swift` | First launch only |
-| Paywall (sheet) | `Views/Settings/SubscriptionView.swift` (`isModal`) | Straight after onboarding's "Start Writing" |
+| Welcome screen (one) | `Views/Onboarding/OnboardingView.swift` | First launch only; "Start writing" opens the welcome note |
 | Note list (home) | `Views/NoteList/NoteListView.swift` | After onboarding or unlock; filter by All, folder or tag |
 | Sidebar: Today's Note, All Notes, Folders, Tags | `Views/Sidebar/SidebarView.swift` | Note list's "Folders & Tags" button (iPhone); always shown on iPad and Mac |
 | Note editor | `Views/NoteEditor/NoteEditorView.swift` (+ toolbar, tag picker, tasks, `[[` autocomplete) | Note list, sidebar's Today's Note, search, graph, wiki links, widget, `haven://` links |
@@ -39,11 +38,11 @@ Every page carries the same header (Story, Compare, Pricing) and footer (Changel
 
 ## Journeys
 
-### 1. First run
+### 1. First run (since 30 Nov 2026)
 1. App Store page → install → launch.
-2. Onboarding, 6 pages ("Your second brain, built for clarity" … "Made for people who think deeply"), Skip on each.
-3. "Start Writing" → the Haven Pro paywall opens as a sheet at once.
-4. Close the paywall → note list with a starter note.
+2. One welcome screen: "No AI. No bloat. Just notes.", no account, notes stay on the device, nothing collected. "Start writing".
+3. The welcome note opens in the editor: try bold and a heading, tick its task, follow [[How links work]], which links back.
+4. Haven Pro is offered only at Settings › Sync, Encryption and Haven Pro, never in the first run.
 
 ### 2. Capture a thought fast
 1. Home-screen Quick Note widget (or the Mac hotkey) → `haven://new-note`.
@@ -78,5 +77,5 @@ Each one is separate and needs the owner's yes. The first three are also open Sh
 1. **Export notes** (Settings › Library › Export as Markdown, a ZIP of `.md` files in their folders). There is no way to take notes out of the app today.
 2. **Help and feedback in the app** (Settings › About: Help and FAQ → havennotes.app/support/, Send feedback → mail to support@ with the app version, Rate Haven → the App Store review page). Today nothing in the app leads to support.
 3. **Ask for a rating once**, after real use (for example the 10th note or the 5th day with a note), never during onboarding.
-4. **Move the paywall out of the first run.** Haven shows it before the user has written a word. The onboarding research (research/2026-11-30-onboarding-screenshots.md) weighs this.
+4. ~~Move the paywall out of the first run.~~ Done 30 Nov 2026 on the owner's yes, with one welcome screen and a hands-on welcome note.
 5. **Privacy and terms in Settings › About**, linking to the site.
