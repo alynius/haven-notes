@@ -8,7 +8,7 @@ const { currentPath = '/' } = Astro.props;
 const links = [
   { href: '/#features', label: 'Features', path: '/#features' },
   { href: '/pricing/', label: 'Pricing', path: '/pricing' },
-  { href: '/story/', label: 'Story', path: '/story' },
+  { href: '/about/', label: 'About', path: '/about' },
   { href: '/compare/', label: 'Compare', path: '/compare' },
 ];
 
@@ -59,7 +59,7 @@ const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
   <div id="mobile-menu" class="hidden flex-col bg-bg border-t border-border py-2 pb-4 md:hidden [&.open]:flex">
     <a href="/#features" class="text-base text-text-secondary hover:text-text-primary py-3 px-6">Features</a>
     <a href="/pricing/" class="text-base text-text-secondary hover:text-text-primary py-3 px-6">Pricing</a>
-    <a href="/story/" class="text-base text-text-secondary hover:text-text-primary py-3 px-6">Story</a>
+    <a href="/about/" class="text-base text-text-secondary hover:text-text-primary py-3 px-6">About</a>
     <a href="/compare/" class="text-base text-text-secondary hover:text-text-primary py-3 px-6">Compare</a>
     <a href={appStoreUrl} class="text-base text-text-secondary hover:text-text-primary py-3 px-6" target="_blank" rel="noopener noreferrer">Download</a>
   </div>

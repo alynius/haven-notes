@@ -1,0 +1,78 @@
+---
+// Who makes Haven, in the owner's own words (2026-11-30). "David Petersson" is his pen name;
+// Privacy keeps the real operator. It replaces /story (301 in vercel.json), whose two claims about
+// other apps went further than the facts. Every product claim here was checked on 2026-11-30
+// against the app, the changelog and the pricing page.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Eyebrow from '../components/Eyebrow.astro';
+
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const profile = {
+  '@type': 'ProfilePage',
+  '@id': 'https://havennotes.app/about/#profile',
+  url: 'https://havennotes.app/about/',
+  name: 'About Haven Notes: David Petersson',
+  mainEntity: { '@id': 'https://havennotes.app/about/#david-petersson' },
+};
+---
+<BaseLayout
+  title="About Haven Notes: Who Makes It and Why"
+  description="Haven Notes is made by David Petersson in Sweden: why a quiet, private Markdown notes app, what it leaves out on purpose, and what it does."
+  currentPath="/about"
+  extraSchema={[profile]}
+>
+  <section class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif" id="david-petersson">
+      <div class="text-center mb-16">
+        <Eyebrow>About</Eyebrow>
+        <h1 class="font-serif text-display mt-4">
+          Hi, I'm <span class="accent-italic">David.</span>
+        </h1>
+        <p class="text-lg text-text-secondary mt-6 not-italic font-sans">
+          I'm David Petersson, and I make Haven Notes, a private Markdown notes app for iPhone, iPad and Mac. I live in Sweden, I write most things down, and I built Haven because I wanted a quieter place to do that.
+        </p>
+      </div>
+
+      <p>There's no company behind this page, just me. That shapes almost every decision in the app.</p>
+
+      <h2>My story</h2>
+      <p>I've kept notes for as long as I can remember. First it was paper notebooks. Then it was a single text file on my computer that slowly filled up with half-ideas, quotes from books, and lists I never finished.</p>
+      <p>What I liked about writing things down was never the organising. It was the thinking. A sentence I couldn't finish in my head would often finish itself once it was on the page.</p>
+      <p>Over the years I noticed that my most useful notes weren't the tidy ones. They were the ones that pointed somewhere else: this connects to that thing I wrote last spring. That's how I ended up with Markdown and wiki links. Plain text, a few symbols, and two square brackets to link one idea to another. It felt like the notebook I'd been trying to keep all along.</p>
+      <p>Swedish winters help. When it's dark by mid-afternoon, a lot of evenings end at the kitchen table with coffee and something to write.</p>
+
+      <h2>Why I made Haven</h2>
+      <p>The note apps I tried kept growing in directions I didn't need. One wanted a dashboard set up before I'd written a word. Another needed an evening of plugins and settings before it felt right. More and more of them added AI that reads through your drafts to "help."</p>
+      <p>I don't want help with my private thinking. I want a blank page that opens quickly and keeps what I write to myself.</p>
+      <p>So I built the app I wanted to use. It opens straight to writing, doesn't ask you to sign in, and doesn't read what you put in it. That's Haven.</p>
+
+      <h2>How I approach it</h2>
+      <p>Every decision comes back to one question: does this help the person writing?</p>
+      <p>That question rules out a lot. Haven has no notifications nudging you back, no streaks, no social feed, no AI assistant and no tracking. Your notes live on your device. If you turn on sync, they're end-to-end encrypted, and the keys stay on your devices. I can't read them.</p>
+      <p>I'd also rather ship nothing than ship something half-working. When voice dictation turned out to be unreliable, I took it out, and the <a href="/changelog/">changelog</a> says so. You'll find what I removed there, along with what I added.</p>
+      <p>Haven is independent. There are no investors and no growth team. The Pro subscription keeps development going, and the free version is the full app, not a trial.</p>
+
+      <h2>What you'll find in Haven</h2>
+      <ul>
+        <li>Live Markdown that formats as you type, so you never switch between editing and preview.</li>
+        <li>Wiki links and backlinks to connect notes with [[double brackets]].</li>
+        <li>A knowledge graph that shows how your ideas relate.</li>
+        <li>Daily notes created from a template, for journaling or planning your day.</li>
+        <li>Folders, tags and full-text search that runs on your device.</li>
+        <li>Face ID / Touch ID lock, home screen widgets, and a Quick Note shortcut on Mac.</li>
+        <li>Notion import if you're bringing Markdown pages with you.</li>
+      </ul>
+      <p>Haven is free. <a href="/pricing/">Haven Pro</a> ($1.99 a month or $19.99 a year) adds end-to-end encrypted sync through a server you run yourself.</p>
+      <p>Haven isn't for everyone. There's no collaboration, no databases, and no Android or web version. If you need those, my <a href="/compare/">comparison page</a> will tell you plainly which app might suit you better.</p>
+
+      <h2>A personal note</h2>
+      <p>If you've read this far, thank you. Haven is a small app made by one person, so I read every email that comes in. If something is broken, missing, or just bothers you, write to me at <a href="mailto:support@havennotes.app">support@havennotes.app</a>.</p>
+      <p>I hope Haven becomes a quiet place for your thinking, the way it has for mine.</p>
+      <p>— David</p>
+
+      <p class="text-center mt-16 not-italic">
+        <a href={appStoreUrl} rel="noopener noreferrer" target="_blank" class="text-accent font-semibold">Download Haven →</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
