@@ -27,7 +27,6 @@ struct HavenApp: App {
         #endif
         return !isUITesting
     }()
-    @State private var showPaywallAfterOnboarding = false
     @Environment(\.scenePhase) var scenePhase
 
     var body: some Scene {
@@ -76,19 +75,10 @@ struct HavenApp: App {
                         .environmentObject(container)
                         .environment(toastManager)
                         .preferredColorScheme(appState.preferredColorScheme)
-                        .sheet(isPresented: $showPaywallAfterOnboarding) {
-                            SubscriptionView(
-                                viewModel: SubscriptionViewModel(subscriptionManager: container.subscriptionManager),
-                                isModal: true
-                            )
-                        }
                 } else {
-                    OnboardingView(
-                        hasCompletedOnboarding: $hasCompletedOnboarding,
-                        showPaywallAfterOnboarding: $showPaywallAfterOnboarding
-                    )
-                    .environmentObject(container)
-                    .preferredColorScheme(appState.preferredColorScheme)
+                    OnboardingView(hasCompletedOnboarding: $hasCompletedOnboarding)
+                        .environmentObject(container)
+                        .preferredColorScheme(appState.preferredColorScheme)
                 }
             }
             .onAppear {
@@ -152,7 +142,8 @@ struct HavenApp: App {
             }
             .onChange(of: hasCompletedOnboarding) { _, finished in
                 if finished {
-                    createStarterNoteIfNeeded()
+                    // Straight from the welcome screen into the welcome note.
+                    createStarterNoteIfNeeded(openAfterwards: true)
                 }
             }
             .alert("Haven cannot start", isPresented: $initializationFailed) {
@@ -233,7 +224,8 @@ struct HavenApp: App {
 
     /// Seed a "Welcome to Haven" note on first launch only.
     /// Skips if the user already has notes (pre-feature install) or if we've already seeded once.
-    private func createStarterNoteIfNeeded() {
+    /// Seeds the two welcome notes on an empty library (WelcomeNotes), once per install.
+    private func createStarterNoteIfNeeded(openAfterwards: Bool = false) {
         let key = "hasCreatedStarterNote"
         guard !UserDefaults.standard.bool(forKey: key) else { return }
 
@@ -244,27 +236,14 @@ struct HavenApp: App {
                 UserDefaults.standard.set(true, forKey: key)
                 return
             }
-
-            let body = """
-            # Welcome to Haven
-
-            This is your first note. Edit or delete it any time.
-
-            Haven understands markdown:
-            - **Bold** and *italic*
-            - # Headings (one to three #)
-            - [[Wiki links]] — type `[[` to link to another note
-            - Tasks live below the editor; the daily note lives in the sidebar
-
-            Your notes stay on this device. Pro unlocks encrypted sync across devices.
-            """
-
-            _ = try? await container.noteRepository.create(
-                title: "Welcome to Haven",
-                bodyHTML: body,
-                folderID: nil
+            let welcomeID = try? await WelcomeNotes.create(
+                noteRepo: container.noteRepository,
+                taskRepo: container.taskRepository
             )
             UserDefaults.standard.set(true, forKey: key)
+            if openAfterwards, let welcomeID {
+                await MainActor.run { appState.navigateTo(.noteEditor(noteID: welcomeID)) }
+            }
         }
     }
 }

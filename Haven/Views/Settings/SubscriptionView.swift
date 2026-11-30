@@ -19,7 +19,7 @@ struct SubscriptionView: View {
                             .font(.havenContentTitle)
                             .foregroundColor(Color.havenTextPrimary)
 
-                        Text("Unlock sync and support indie development")
+                        Text("Sync your notes through a server you run, with optional end-to-end encryption.")
                             .font(.havenBody)
                             .foregroundColor(Color.havenTextSecondary)
                             .multilineTextAlignment(.center)
@@ -47,7 +47,6 @@ struct SubscriptionView: View {
                         featureRow(icon: "arrow.triangle.2.circlepath", text: "Sync through your own server")
                         featureRow(icon: "lock.shield", text: "End-to-end encrypted sync")
                         featureRow(icon: "heart", text: "Support indie development")
-                        featureRow(icon: "sparkles", text: "Early access to new features")
                     }
                     .padding(.horizontal, 24)
 
