@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haven brand kit</title>
+<style>
+  :root {
+    --bg: #FEFDFB; --surface: #FAF7F3; --text: #1A1815; --text2: #6B6560; --border: #E8E2DA;
+    --primary: #8B6F47; --accent: #6B9B8E;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161512; --surface: #252018; --text: #FAF7F3; --text2: #A89E94; --border: #3D3730; --primary: #A0855E; --accent: #7BAFA2; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1, h2, .serif { font-family: "New York", ui-serif, Georgia, serif; }
+  h1 { font-size: 40px; margin: 0 0 4px; }
+  h2 { font-size: 26px; margin: 48px 0 12px; border-top: 1px solid var(--border); padding-top: 24px; }
+  p.lead { color: var(--text2); margin: 0 0 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 16px; }
+  figure { margin: 0; text-align: center; font-size: 13px; color: var(--text2); }
+  figure img { width: 128px; height: 128px; border-radius: 28px; display: block; margin-bottom: 6px; background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 50% / 16px 16px; }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+  .sw { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); font-size: 13px; }
+  .sw .chips { display: flex; height: 64px; }
+  .sw .chips div { flex: 1; display: flex; align-items: flex-end; padding: 4px 6px; font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .sw p { margin: 0; padding: 8px 10px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .pass { color: var(--text); } .fail { color: #B3261E; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .fail { color: #F2B8B5; } }
+  .type-sample { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+  .btn { display: inline-block; background: #8B6F47; color: #fff; border-radius: 8px; padding: 10px 18px; font-weight: 600; }
+  .note { font-size: 14px; color: var(--text2); }
+  .table-wrap { overflow-x: auto; }
+  ol li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Haven brand kit</h1>
+  <p class="lead">Documented 29 November 2026 from the live app and site. Exact values: <a href="brand.md" style="color:var(--primary)">brand.md</a>.</p>
+  <p class="serif" style="font-size:22px;margin:16px 0 0">No AI. No bloat. Just notes.</p>
+
+  <h2>Icon</h2>
+  <div class="row">
+    <figure><img src="assets/icon-light-256.png" alt="Haven app icon, light: a white H on brown">Light (default)</figure>
+    <figure><img src="assets/icon-dark-256.png" alt="Haven app icon, dark: a brown H on a clear ground">Dark</figure>
+    <figure><img src="assets/icon-tinted-256.png" alt="Haven app icon, tinted: a grey H">Tinted</figure>
+    <figure><img src="assets/favicon.png" alt="Site favicon" style="image-rendering:auto">Site favicon</figure>
+  </div>
+  <p class="note">The March plan's "Layered Thought" icon was not built; the geometric H replaced it. Social card: <a href="assets/og-image-600.png" style="color:var(--primary)">og-image</a>.</p>
+
+  <h2>Color</h2>
+  <p class="note">Each card shows light, then dark. The app follows the system setting; the site is dark only.</p>
+  <div class="swatches">
+    <div class="sw"><div class="chips"><div style="background:#8B6F47;color:#fff">#8B6F47</div><div style="background:#A0855E;color:#161512">#A0855E</div></div><p><b>Primary brown</b><br>buttons, selection, headings</p></div>
+    <div class="sw"><div class="chips"><div style="background:#6B9B8E;color:#fff">#6B9B8E</div><div style="background:#7BAFA2;color:#161512">#7BAFA2</div></div><p><b>Accent celadon</b><br>links, sidebar icons, cursor</p></div>
+    <div class="sw"><div class="chips"><div style="background:#C9B59A;color:#1A1815">#C9B59A</div><div style="background:#D4C2AA;color:#1A1815">#D4C2AA</div></div><p><b>Taupe</b><br>defined, unused</p></div>
+    <div class="sw"><div class="chips"><div style="background:#FEFDFB;color:#1A1815">#FEFDFB</div><div style="background:#161512;color:#FAF7F3">#161512</div></div><p><b>Background</b></p></div>
+    <div class="sw"><div class="chips"><div style="background:#FAF7F3;color:#1A1815">#FAF7F3</div><div style="background:#252018;color:#FAF7F3">#252018</div></div><p><b>Surface</b></p></div>
+    <div class="sw"><div class="chips"><div style="background:#1A1815;color:#FAF7F3">#1A1815</div><div style="background:#FAF7F3;color:#1A1815">#FAF7F3</div></div><p><b>Text primary</b></p></div>
+    <div class="sw"><div class="chips"><div style="background:#6B6560;color:#fff">#6B6560</div><div style="background:#A89E94;color:#161512">#A89E94</div></div><p><b>Text secondary</b></p></div>
+    <div class="sw"><div class="chips"><div style="background:#E8E2DA;color:#1A1815">#E8E2DA</div><div style="background:#3D3730;color:#FAF7F3">#3D3730</div></div><p><b>Border</b></p></div>
+  </div>
+
+  <h3 style="margin-top:28px">Contrast</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Pair</th><th>Ratio</th><th>Small text</th></tr>
+    <tr><td>Text primary on background (light / dark)</td><td>17.4 / 17.1</td><td class="pass">pass</td></tr>
+    <tr><td>Text secondary on background (light / dark)</td><td>5.7 / 6.9</td><td class="pass">pass</td></tr>
+    <tr><td>Brown on background (light <code>#8B6F47</code> / dark <code>#A0855E</code>)</td><td>4.6 / 5.2</td><td class="pass">pass</td></tr>
+    <tr><td>White on brown button</td><td>4.7</td><td class="pass">pass</td></tr>
+    <tr><td>Celadon on background, light</td><td>3.1</td><td class="fail">fail (icons only)</td></tr>
+    <tr><td>Celadon on background, dark</td><td>7.4</td><td class="pass">pass</td></tr>
+    <tr><td>Taupe on background, light</td><td>2.0</td><td class="fail">fail</td></tr>
+  </table></div>
+
+  <h2>Type</h2>
+  <div class="type-sample">
+    <p class="serif" style="font-size:28px;font-weight:600;margin:0">A note title in New York</p>
+    <p class="serif" style="margin:4px 0 12px">Note text is set in the system serif, so reading feels like a page. Links look like <span style="color:var(--accent)">[[Weekly review]]</span>.</p>
+    <p style="margin:0 0 12px">The interface (lists, buttons, labels) is SF Pro, the system sans, with Dynamic Type.</p>
+    <code style="font: 15px ui-monospace, SFMono-Regular, Menlo, monospace">let code = "SF Mono"</code>
+  </div>
+  <p class="note">The March plan named Sohne and Crimson Text; the build uses the system fonts (no files to license or bundle, zero dependencies). The site uses Georgia and the system sans.</p>
+
+  <h2>Voice</h2>
+  <p>Calm, honest, focused, plain. Says only what is true.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Do</th><th>Don't</th></tr>
+    <tr><td>"Your notes live on your device."</td><td>"AI-powered", "revolutionary"</td></tr>
+    <tr><td>"Works offline." "Built for focus."</td><td>"Seamless", "enterprise-grade"</td></tr>
+    <tr><td>Say what Haven leaves out, and why.</td><td>Hype, exclamation marks, hidden limits</td></tr>
+  </table></div>
+  <p style="margin-top:16px"><span class="btn">Upgrade to Pro</span></p>
+
+  <h2>Suggestions (not applied)</h2>
+  <ol>
+    <li>Light-mode celadon for text: <code>#4A7A6D</code> (4.8:1) instead of <code>#6B9B8E</code> (3.1:1). <span style="display:inline-block;width:14px;height:14px;background:#4A7A6D;border-radius:3px;vertical-align:middle"></span></li>
+    <li>Delete the unused taupe token, or give it one non-text job.</li>
+    <li>A light mode for the site that matches the app, or a line saying dark only is on purpose.</li>
+    <li>"HAVEN NOTES" as the wordmark, matching the store name and the domain.</li>
+  </ol>
+</main>
+</body>
+</html>

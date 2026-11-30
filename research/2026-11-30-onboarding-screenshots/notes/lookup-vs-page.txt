@@ -1,0 +1,60 @@
+# Lookup API frames vs App Store page frames, US, fetched 29-30 Nov 2026
+# Lookup sizes 392x696 are the 5.5-inch (9:16) set; the page shows the largest uploaded set, which current iPhones use.
+bear            lookup 01.jpg (599x1065) closest page frame 01.jpg distance  57 -> DIFFERENT
+bear            lookup 02.jpg (599x1065) closest page frame 04.jpg distance  29 -> DIFFERENT
+bear            lookup 03.jpg (599x1065) closest page frame 03.jpg distance  43 -> DIFFERENT
+bear            lookup 04.jpg (599x1065) closest page frame 04.jpg distance  27 -> DIFFERENT
+bear            lookup 05.jpg (599x1065) closest page frame 05.jpg distance  20 -> same picture
+bear            lookup 06.jpg (599x1065) closest page frame 06.jpg distance  39 -> DIFFERENT
+bear            lookup 07.jpg (599x1065) closest page frame 07.jpg distance  25 -> DIFFERENT
+bear            lookup 08.jpg (599x1065) closest page frame 04.jpg distance  29 -> DIFFERENT
+bear            lookup 09.jpg (599x1065) closest page frame 09.jpg distance  26 -> DIFFERENT
+bear            lookup 10.jpg (599x1065) closest page frame 10.jpg distance  24 -> DIFFERENT
+haven           lookup 01.jpg (414x900) closest page frame 02.jpg distance   1 -> same picture
+haven           lookup 02.jpg (414x900) closest page frame 01.jpg distance   2 -> same picture
+haven           lookup 03.jpg (414x900) closest page frame 03.jpg distance   1 -> same picture
+haven           lookup 04.jpg (414x900) closest page frame 04.jpg distance   0 -> same picture
+haven           lookup 05.jpg (414x900) closest page frame 05.jpg distance   0 -> same picture
+joplin          lookup 01.jpg (599x1065) closest page frame 03.jpg distance  73 -> DIFFERENT
+noteplan        lookup 01.jpg (599x1065) closest page frame 01.jpg distance  45 -> DIFFERENT
+noteplan        lookup 02.jpg (599x1065) closest page frame 02.jpg distance  28 -> DIFFERENT
+noteplan        lookup 03.jpg (599x1065) closest page frame 03.jpg distance  33 -> DIFFERENT
+noteplan        lookup 04.jpg (599x1065) closest page frame 04.jpg distance  40 -> DIFFERENT
+noteplan        lookup 05.jpg (599x1065) closest page frame 05.jpg distance  48 -> DIFFERENT
+noteplan        lookup 06.jpg (599x1065) closest page frame 06.jpg distance  32 -> DIFFERENT
+noteplan        lookup 07.jpg (599x1065) closest page frame 07.jpg distance  30 -> DIFFERENT
+noteplan        lookup 08.jpg (599x1065) closest page frame 04.jpg distance  44 -> DIFFERENT
+noteplan        lookup 09.jpg (599x1065) closest page frame 09.jpg distance  31 -> DIFFERENT
+noteplan        lookup 10.jpg (599x1065) closest page frame 10.jpg distance  29 -> DIFFERENT
+notesnook       lookup 01.jpg (599x1065) closest page frame 06.jpg distance  66 -> DIFFERENT
+notesnook       lookup 02.jpg (599x1065) closest page frame 02.jpg distance  62 -> DIFFERENT
+notesnook       lookup 03.jpg (599x1065) closest page frame 04.jpg distance  46 -> DIFFERENT
+notesnook       lookup 04.jpg (599x1065) closest page frame 06.jpg distance  59 -> DIFFERENT
+notesnook       lookup 05.jpg (599x1065) closest page frame 06.jpg distance  63 -> DIFFERENT
+notesnook       lookup 06.jpg (599x1065) closest page frame 06.jpg distance  63 -> DIFFERENT
+notesnook       lookup 07.jpg (599x1065) closest page frame 06.jpg distance  62 -> DIFFERENT
+notesnook       lookup 08.jpg (599x1065) closest page frame 06.jpg distance  56 -> DIFFERENT
+obsidian        lookup 01.jpg (599x1065) closest page frame 01.jpg distance  35 -> DIFFERENT
+obsidian        lookup 02.jpg (599x1065) closest page frame 02.jpg distance  45 -> DIFFERENT
+obsidian        lookup 03.jpg (599x1065) closest page frame 03.jpg distance  40 -> DIFFERENT
+obsidian        lookup 04.jpg (599x1065) closest page frame 03.jpg distance  48 -> DIFFERENT
+obsidian        lookup 05.jpg (599x1065) closest page frame 05.jpg distance  32 -> DIFFERENT
+obsidian        lookup 06.jpg (599x1065) closest page frame 06.jpg distance  15 -> same picture
+obsidian        lookup 07.jpg (599x1065) closest page frame 07.jpg distance  40 -> DIFFERENT
+simplenote      lookup 01.jpg (599x1065) closest page frame 02.jpg distance  40 -> DIFFERENT
+simplenote      lookup 02.jpg (599x1065) closest page frame 04.jpg distance  77 -> DIFFERENT
+simplenote      lookup 03.jpg (599x1065) closest page frame 03.jpg distance  44 -> DIFFERENT
+simplenote      lookup 04.jpg (599x1065) closest page frame 04.jpg distance  71 -> DIFFERENT
+simplenote      lookup 05.jpg (599x1065) closest page frame 02.jpg distance  45 -> DIFFERENT
+simplenote      lookup 06.jpg (599x1065) closest page frame 04.jpg distance  61 -> DIFFERENT
+standard-notes  lookup 01.jpg (599x1065) closest page frame 01.jpg distance  38 -> DIFFERENT
+standard-notes  lookup 02.jpg (599x1065) closest page frame 03.jpg distance  45 -> DIFFERENT
+standard-notes  lookup 03.jpg (599x1065) closest page frame 03.jpg distance  36 -> DIFFERENT
+standard-notes  lookup 04.jpg (599x1065) closest page frame 04.jpg distance  30 -> DIFFERENT
+standard-notes  lookup 05.jpg (599x1065) closest page frame 05.jpg distance  46 -> DIFFERENT
+upnote          lookup 01.jpg (599x1065) closest page frame 01.jpg distance  48 -> DIFFERENT
+upnote          lookup 02.jpg (599x1065) closest page frame 02.jpg distance  43 -> DIFFERENT
+upnote          lookup 03.jpg (599x1065) closest page frame 03.jpg distance  31 -> DIFFERENT
+upnote          lookup 04.jpg (599x1065) closest page frame 04.jpg distance  38 -> DIFFERENT
+upnote          lookup 05.jpg (599x1065) closest page frame 05.jpg distance  22 -> DIFFERENT
+# All lookup-only frames were then deleted: the DIFFERENT ones are the 5.5-inch (9:16) set, shown only on old iPhones such as the iPhone 8 Plus. Their URLs stay in listings.json (screenshotUrls).

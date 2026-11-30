@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haven screen map</title>
+<style>
+  :root { --bg:#FEFDFB; --surface:#FAF7F3; --text:#1A1815; --text2:#6B6560; --border:#E8E2DA; --line:#B9AE9F; --primary:#8B6F47; --accent:#4A7A6D; --pro:#F3ECE2; --gap:#FBEDEA; --gapline:#B3261E; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161512; --surface:#252018; --text:#FAF7F3; --text2:#A89E94; --border:#3D3730; --line:#6B6157; --primary:#A0855E; --accent:#7BAFA2; --pro:#33291C; --gap:#3A1F1C; --gapline:#F2B8B5; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:32px 16px 64px; }
+  h1, h2 { font-family:"New York", ui-serif, Georgia, serif; }
+  h1 { margin:0 0 4px; font-size:36px; } h2 { margin:40px 0 8px; font-size:24px; }
+  p.lead { color:var(--text2); margin:0 0 16px; }
+  .scroll { overflow-x:auto; border:1px solid var(--border); border-radius:12px; background:var(--surface); }
+  svg { display:block; min-width:980px; }
+  svg text { fill:var(--text); font:13px -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+  svg .small { fill:var(--text2); font-size:11px; }
+  svg .box { fill:var(--bg); stroke:var(--border); stroke-width:1.5; }
+  svg .home { fill:var(--bg); stroke:var(--primary); stroke-width:2.5; }
+  svg .pro { fill:var(--pro); stroke:var(--primary); stroke-width:1.2; }
+  svg .gap { fill:var(--gap); stroke:var(--gapline); stroke-width:1.5; stroke-dasharray:5 4; }
+  svg .edge { stroke:var(--line); stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+  svg .edge.gapedge { stroke:var(--gapline); stroke-dasharray:5 4; }
+  svg .lane { fill:var(--text2); font-size:12px; letter-spacing:.06em; text-transform:uppercase; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; color:var(--text2); margin:12px 0 0; }
+  .legend span::before { content:""; display:inline-block; width:14px; height:14px; border-radius:3px; margin-right:6px; vertical-align:-2px; border:1.5px solid var(--border); background:var(--bg); }
+  .legend .l-home::before { border-color:var(--primary); border-width:2.5px; }
+  .legend .l-pro::before { background:var(--pro); border-color:var(--primary); }
+  .legend .l-gap::before { background:var(--gap); border:1.5px dashed var(--gapline); }
+  a { color:var(--primary); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Haven screen map</h1>
+  <p class="lead">The iOS app and havennotes.app as built on 29 November 2026 (main, 82597fa). Journeys and file names: <a href="journeys.md">journeys.md</a>.</p>
+
+  <h2>App</h2>
+  <div class="scroll">
+  <svg viewBox="0 0 1060 560" role="img" aria-labelledby="appmap-title">
+    <title id="appmap-title">Haven app screens and how they link</title>
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A8F82"/></marker></defs>
+
+    <text class="lane" x="20" y="28">Entry</text>
+    <text class="lane" x="250" y="28">Home</text>
+    <text class="lane" x="500" y="28">Notes</text>
+    <text class="lane" x="800" y="28">Settings</text>
+
+    <!-- Entry -->
+    <rect class="box" x="20" y="50" width="180" height="46" rx="8"/><text x="32" y="78">Lock screen (Face ID)</text>
+    <rect class="box" x="20" y="120" width="180" height="56" rx="8"/><text x="32" y="143">Onboarding</text><text class="small" x="32" y="162">6 pages, Skip, Start Writing</text>
+    <rect class="pro" x="20" y="200" width="180" height="46" rx="8"/><text x="32" y="228">Paywall sheet</text>
+    <rect class="box" x="20" y="300" width="180" height="56" rx="8"/><text x="32" y="323">Widgets</text><text class="small" x="32" y="342">Quick Note · Daily Note</text>
+    <rect class="box" x="20" y="380" width="180" height="56" rx="8"/><text x="32" y="403">Mac Quick Note</text><text class="small" x="32" y="422">global hotkey panel</text>
+
+    <!-- Home -->
+    <rect class="home" x="250" y="120" width="200" height="56" rx="8"/><text x="262" y="143">Note list</text><text class="small" x="262" y="162">All · folder · tag</text>
+    <rect class="box" x="250" y="220" width="200" height="66" rx="8"/><text x="262" y="243">Sidebar</text><text class="small" x="262" y="262">Today's Note · All Notes</text><text class="small" x="262" y="277">Folders · Tags</text>
+
+    <!-- Notes -->
+    <rect class="home" x="500" y="120" width="220" height="70" rx="8"/><text x="512" y="143">Note editor</text><text class="small" x="512" y="162">toolbar · tags · tasks</text><text class="small" x="512" y="177">[[ autocomplete · backlinks</text>
+    <rect class="box" x="500" y="230" width="220" height="46" rx="8"/><text x="512" y="258">Search</text>
+    <rect class="box" x="500" y="300" width="220" height="46" rx="8"/><text x="512" y="328">Knowledge graph</text>
+
+    <!-- Settings -->
+    <rect class="box" x="800" y="50" width="220" height="86" rx="8"/><text x="812" y="73">Settings</text><text class="small" x="812" y="92">Library · Security · Appearance</text><text class="small" x="812" y="107">Import · Sync · Subscription</text><text class="small" x="812" y="122">About (version only)</text>
+    <rect class="box" x="800" y="160" width="220" height="46" rx="8"/><text x="812" y="188">Notion import</text>
+    <rect class="pro" x="800" y="225" width="220" height="46" rx="8"/><text x="812" y="253">Sync settings (Pro)</text>
+    <rect class="pro" x="800" y="290" width="220" height="46" rx="8"/><text x="812" y="318">Encryption (Pro)</text>
+    <rect class="pro" x="800" y="355" width="220" height="46" rx="8"/><text x="812" y="383">Haven Pro</text>
+
+    <!-- Missing (suggestions) -->
+    <text class="lane" x="800" y="440">Missing today</text>
+    <rect class="gap" x="800" y="452" width="220" height="40" rx="8"/><text x="812" y="477">Export notes (Markdown ZIP)</text>
+    <rect class="gap" x="800" y="502" width="220" height="40" rx="8"/><text x="812" y="527">Help · Feedback · Rate Haven</text>
+
+    <!-- Edges -->
+    <path class="edge" d="M110,96 L110,118"/>
+    <path class="edge" d="M110,176 L110,198"/>
+    <path class="edge" d="M200,223 C225,223 225,160 248,155"/>
+    <path class="edge" d="M200,73 C225,73 225,135 248,138"/>
+    <path class="edge" d="M350,176 L350,218"/>
+    <path class="edge" d="M450,148 L498,150"/>
+    <path class="edge" d="M450,250 C475,250 475,175 498,170"/>
+    <path class="edge" d="M200,328 C330,328 420,200 498,182"/>
+    <path class="edge" d="M200,408 C350,408 440,215 505,190"/>
+    <path class="edge" d="M450,160 C475,200 480,250 498,253"/>
+    <path class="edge" d="M450,168 C470,260 480,320 498,323"/>
+    <path class="edge" d="M610,230 L610,192"/>
+    <path class="edge" d="M720,323 C760,323 760,165 722,160"/>
+    <path class="edge" d="M450,128 C600,60 700,80 798,90"/>
+    <path class="edge" d="M910,136 L910,158"/>
+    <path class="edge" d="M1020,110 C1050,140 1050,240 1022,248"/>
+    <path class="edge" d="M1020,120 C1056,160 1056,300 1022,313"/>
+    <path class="edge" d="M1020,128 C1060,200 1060,360 1022,378"/>
+    <path class="edge gapedge" d="M800,110 C770,200 770,440 798,470"/>
+    <path class="edge gapedge" d="M800,120 C760,260 760,500 798,520"/>
+  </svg>
+  </div>
+  <div class="legend"><span class="l-home">Main screens</span><span>Screen</span><span class="l-pro">Pro</span><span class="l-gap">Missing (suggestion)</span></div>
+
+  <h2>Site</h2>
+  <div class="scroll">
+  <svg viewBox="0 0 1060 250" role="img" aria-labelledby="sitemap-title">
+    <title id="sitemap-title">havennotes.app pages and how they link</title>
+    <rect class="home" x="20" y="95" width="150" height="50" rx="8"/><text x="32" y="125">/ (home)</text>
+    <rect class="box" x="240" y="20" width="150" height="44" rx="8"/><text x="252" y="47">/story/</text>
+    <rect class="box" x="240" y="78" width="150" height="44" rx="8"/><text x="252" y="105">/compare/</text>
+    <rect class="box" x="240" y="136" width="150" height="44" rx="8"/><text x="252" y="163">/pricing/</text>
+    <rect class="box" x="240" y="194" width="150" height="44" rx="8"/><text x="252" y="221">404</text>
+    <text class="lane" x="470" y="14">Footer, every page</text>
+    <rect class="box" x="470" y="24" width="150" height="40" rx="8"/><text x="482" y="49">/changelog/</text>
+    <rect class="box" x="470" y="74" width="150" height="40" rx="8"/><text x="482" y="99">/support/</text>
+    <rect class="box" x="470" y="124" width="150" height="40" rx="8"/><text x="482" y="149">/privacy/</text>
+    <rect class="box" x="470" y="174" width="150" height="40" rx="8"/><text x="482" y="199">/terms/</text>
+    <rect class="pro" x="720" y="95" width="200" height="50" rx="8"/><text x="732" y="118">App Store</text><text class="small" x="732" y="136">id6761369750</text>
+    <path class="edge" d="M170,110 L238,42"/>
+    <path class="edge" d="M170,118 L238,100"/>
+    <path class="edge" d="M170,128 L238,158"/>
+    <path class="edge" d="M240,216 C200,216 120,200 95,147"/>
+    <path class="edge" d="M390,42 C560,0 680,60 718,110"/>
+    <path class="edge" d="M390,100 C560,100 640,112 718,118"/>
+    <path class="edge" d="M390,158 C560,170 640,140 718,130"/>
+    <path class="edge" d="M390,100 L388,100"/>
+  </svg>
+  </div>
+  <p class="lead" style="margin-top:12px">The header (Story, Compare, Pricing) and footer (Changelog, Support, Privacy, Terms) are on every page. /support/ lists support@havennotes.app.</p>
+</main>
+</body>
+</html>
