@@ -1,38 +1,99 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Eyebrow from '../components/Eyebrow.astro';
+
+// Each entry matches the version's "What's New" text in App Store Connect.
+// Newest first. Add the next release here on the day it goes live.
+const releases = [
+  {
+    version: 'iOS 1.1.1',
+    date: '2026-05-18',
+    label: '18 May 2026',
+    summary: 'A small maintenance update.',
+    items: [
+      'Removed voice dictation. The speech recognition it relied on was unreliable, and we would rather ship nothing than something half-working.',
+      'Simplified the note list toolbar. Selecting several notes at once (Edit) went with it; move a note by pressing and holding it, then Move to.',
+      'Polish and small bug fixes.',
+    ],
+  },
+  {
+    version: 'iOS 1.1',
+    date: '2026-05',
+    label: 'May 2026',
+    summary: 'Better ways to sort and move notes.',
+    items: [
+      'Folder colors: give each folder a color so you can scan the sidebar faster.',
+      'Drag to reorder notes and folders, on any screen.',
+      'Move many notes at once: tap Edit, pick the notes, then move them to a folder together.',
+      'Fixed: the Face ID / Touch ID lock switch no longer shows on devices that have neither.',
+      'Polish across the editor and the sidebar.',
+    ],
+  },
+  {
+    version: 'Mac 1.0',
+    date: '2026',
+    label: '2026',
+    summary: 'Haven for Mac. The same notes, in a native Mac app.',
+    items: [
+      'Live Markdown, [[wiki links]], backlinks and the knowledge graph, as on iPhone and iPad.',
+      'Quick Note: a small panel you open from anywhere with a keyboard shortcut.',
+      'Menu bar commands and a Settings window, the Mac way.',
+      'The app quits when you close its last window.',
+    ],
+  },
+  {
+    version: 'iOS 1.0',
+    date: '2026-04-10',
+    label: '10 April 2026',
+    summary: 'The first release, for iPhone and iPad.',
+    items: [
+      'Markdown editor that formats as you type: headings, bold, italic, lists, code blocks.',
+      '[[Wiki links]] with autocomplete, and backlinks.',
+      'Knowledge graph: your notes and their links as a map you can tap through.',
+      'Folders and tags, and full-text search.',
+      'Daily note from a template.',
+      'Import the Markdown pages of a Notion export.',
+      'Face ID / Touch ID lock.',
+      'Quick Note and Daily Note widgets for the home screen.',
+      'Light and dark appearance.',
+      'Voice dictation (removed in 1.1.1).',
+      'Haven Pro: sync through your own server, with end-to-end encryption.',
+    ],
+  },
+];
 ---
 <BaseLayout
-  title="Changelog — Haven Notes"
-  description="What's new in Haven."
+  title="Changelog: every Haven Notes release — Haven Notes"
+  description="Every Haven Notes release for iPhone, iPad and Mac, newest first: what changed, what was fixed and what was removed, with dates."
   ogUrl="https://havennotes.app/changelog"
   currentPath="/changelog"
 >
   <section class="py-20 md:py-24">
     <div class="max-w-prose mx-auto px-6">
-      <div class="text-center mb-16">
+      <div class="text-center mb-12">
         <Eyebrow>Updates</Eyebrow>
         <h1 class="font-serif text-display mt-4">
           <span class="accent-italic">Changelog.</span>
         </h1>
-        <p class="text-lg text-text-secondary mt-6">What's new in Haven.</p>
+        <p class="text-lg text-text-secondary mt-6">Every Haven release, newest first.</p>
       </div>
 
-      <article class="border-b border-border py-12">
-        <div class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary mb-2">
-          <time datetime="2026-04">April 2026</time>
-        </div>
-        <h2 class="font-serif text-2xl mb-6">Version 1.0</h2>
-        <ul class="list-disc list-inside text-text-secondary space-y-2 leading-relaxed">
-          <li>Initial release</li>
-          <li>Markdown editor with wiki links and live preview</li>
-          <li>Knowledge graph visualization</li>
-          <li>Daily notes for habitual journaling</li>
-          <li>Full-text search</li>
-          <li>Dark mode by default</li>
-          <li>Haven Pro: cloud sync and end-to-end encryption</li>
-        </ul>
-      </article>
+      <p class="text-text-secondary leading-relaxed">
+        Haven updates through the App Store, so your iPhone, iPad or Mac installs new versions on its own. Updates never move your notes anywhere: they stay in the app's database on your device. This page lists what each version changed, including what we took out and why. If something broke for you after an update, write to <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/support/">support</a> with the version number from Settings, About.
+      </p>
+
+      {releases.map((r) => (
+        <article class="border-b border-border py-12">
+          <div class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary mb-2">
+            <time datetime={r.date}>{r.label}</time>
+          </div>
+          <h2 class="font-serif text-2xl mb-2">{r.version}</h2>
+          <p class="text-text-primary mb-4">{r.summary}</p>
+          <ul class="list-disc pl-5 text-text-secondary space-y-2 leading-relaxed">
+            {r.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </article>
+      ))}
     </div>
   </section>
 </BaseLayout>

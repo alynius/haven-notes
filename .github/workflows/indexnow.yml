@@ -1,0 +1,46 @@
+# Tells IndexNow (Bing, and the engines that share its list: Yandex, Seznam, Naver and others) which
+# pages of havennotes.app changed. The site is deployed from the CLI, not from git, so there is no
+# deploy event to wait for: this runs once a day and on demand (Actions, IndexNow, Run workflow, right
+# after a deploy). docs/scripts/indexnow.mjs compares each live page with the last run's fingerprints
+# and sends only the changes, so a day with no deploy sends nothing. ops/indexnow.md has the details.
+name: IndexNow
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time, so two runs cannot overwrite each other's fingerprints.
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    name: Tell search engines what changed
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: docs
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # The last run's fingerprints. A daily run reads the cache every day, so GitHub keeps it; if it is
+      # ever dropped, the next run sends every page once, which does no harm.
+      - uses: actions/cache@v6
+        with:
+          path: docs/.indexnow
+          key: indexnow-${{ github.run_id }}
+          restore-keys: indexnow-
+
+      # Needs no install: the script uses only what comes with Node.
+      - run: node --test scripts/lib/indexnow.test.mjs
+      - run: node scripts/indexnow.mjs

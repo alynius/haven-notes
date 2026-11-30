@@ -4,20 +4,29 @@ import Eyebrow from '../components/Eyebrow.astro';
 import Button from '../components/Button.astro';
 
 const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const checked = '29 November 2026';
 
+// Facts about other apps come from their own sites, App Store pages and release notes,
+// checked on the date above. Re-check them at each review in ops/refresh.json.
+const apps = ['Haven', 'Notion', 'Bear', 'Apple Notes', 'Obsidian'];
 const rows = [
-  { feature: 'Local-first', haven: '✓', notion: '—', bear: '✓', apple: '✓', obsidian: '✓' },
-  { feature: 'E2E encryption', haven: '✓', notion: '—', bear: '—', apple: '—', obsidian: 'Plugin' },
-  { feature: 'Wiki links', haven: '✓', notion: '✓', bear: '—', apple: '—', obsidian: '✓' },
-  { feature: 'Knowledge graph', haven: '✓', notion: '—', bear: '—', apple: '—', obsidian: '✓' },
-  { feature: 'Native iOS', haven: '✓', notion: 'Non-native', bear: '✓', apple: '✓', obsidian: 'Non-native' },
-  { feature: 'No AI training', haven: '✓', notion: '—', bear: '—', apple: '—', obsidian: '✓' },
-  { feature: 'No account required', haven: '✓', notion: '—', bear: '—', apple: '—', obsidian: '✓' },
+  { feature: 'Where your notes live', cells: ['On your device', 'Notion’s cloud; pages you download work offline', 'On your device, synced by iCloud', 'On your device or in iCloud', 'Markdown files on your device'] },
+  { feature: 'Account needed', cells: ['No', 'Yes', 'No', 'No for “On My iPhone” notes; an Apple Account for iCloud', 'No (only for paid Sync)'] },
+  { feature: 'Write in Markdown', cells: ['Yes, formatted as you type', 'Shortcuts, import and export', 'Yes', 'Import, export and paste only', 'Yes'] },
+  { feature: '[[Wiki links]] and backlinks', cells: ['Yes', 'Yes', 'Yes', 'Note links, no backlinks', 'Yes'] },
+  { feature: 'Graph of linked notes', cells: ['Yes', 'No', 'No', 'No', 'Yes'] },
+  { feature: 'End-to-end encryption', cells: ['Optional, before sync (Pro)', 'No', 'Single notes you lock (Pro)', 'With Advanced Data Protection turned on', 'With Obsidian Sync (paid)'] },
+  { feature: 'Sync between devices', cells: ['Through a server you run (Pro)', 'Notion’s servers', 'iCloud (Pro)', 'iCloud', 'Obsidian Sync, or your own file sync'] },
+  { feature: 'AI built in', cells: ['None', 'Notion AI (full use on the Business plan)', 'None built in; an optional Claude connector', 'Apple Intelligence Writing Tools', 'None built in; community plugins'] },
+  { feature: 'Platforms', cells: ['iPhone, iPad, Mac', 'All, plus the web', 'iPhone, iPad, Mac', 'Apple devices, iCloud.com', 'All desktop and mobile'] },
+  { feature: 'Price', cells: ['Free; Pro $1.99 a month or $19.99 a year', 'Free; Plus from $10 a month', 'Free; Pro $2.99 a month or $29.99 a year', 'Free', 'Free; Sync from $4 a month, billed yearly'] },
 ];
+
+const lastmod = '2026-11-29';
 ---
 <BaseLayout
-  title="Haven vs Notion, Bear, Obsidian — Haven Notes"
-  description="How Haven compares to other note apps. Privacy, speed, and craft over features and bloat."
+  title="Haven vs Notion, Bear, Apple Notes, Obsidian — Haven Notes"
+  description="An honest comparison of Haven with Notion, Bear, Apple Notes and Obsidian: where notes live, Markdown, links, encryption, AI and price."
   ogUrl="https://havennotes.app/compare"
   currentPath="/compare"
 >
@@ -25,64 +34,98 @@ const rows = [
     <div class="max-w-[1080px] mx-auto px-6">
       <Eyebrow>Compare</Eyebrow>
       <h1 class="font-serif text-display mt-4">
-        Haven vs <span class="accent-italic">the rest.</span>
+        Haven vs Notion, Bear, <span class="accent-italic">Apple Notes and Obsidian.</span>
       </h1>
       <p class="text-lg text-text-secondary mt-6 max-w-prose mx-auto">
-        We're not trying to be Notion. We're not trying to be Obsidian. Here's where Haven stands.
+        Haven is a Markdown notes app for iPhone, iPad and Mac. It keeps your notes on your device, links them with [[wiki links]], and leaves out AI, accounts and tracking. Here is how it differs from four apps people often move from, and when one of them is the better pick.
       </p>
     </div>
   </section>
 
-  <section class="pb-24">
+  <section class="pb-16">
     <div class="max-w-[1080px] mx-auto px-6">
       <p class="md:hidden text-xs text-text-secondary text-center mb-3" aria-hidden="true">
         Swipe to compare →
       </p>
       <div tabindex="0" role="region" aria-label="Feature comparison, scrolls sideways" class="overflow-x-auto md:[mask-image:none] [mask-image:linear-gradient(to_right,black_calc(100%-32px),transparent)]">
-        <table class="w-full border-collapse text-sm min-w-[640px]">
-          <caption class="sr-only">Feature support across Haven, Notion, Bear, Apple Notes, and Obsidian.</caption>
-            <thead>
-              <tr>
-                <th scope="col" class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-left py-4 px-4 border-b border-border bg-surface">Feature</th>
-                <th scope="col" class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-center py-4 px-4 border-b border-border bg-accent/10">Haven</th>
-                <th scope="col" class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-center py-4 px-4 border-b border-border bg-surface">Notion</th>
-                <th scope="col" class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-center py-4 px-4 border-b border-border bg-surface">Bear</th>
-                <th scope="col" class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-center py-4 px-4 border-b border-border bg-surface">Apple Notes</th>
-                <th scope="col" class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-center py-4 px-4 border-b border-border bg-surface">Obsidian</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((row) => (
-                <tr class="hover:bg-accent/5 transition-colors">
-                  <th scope="row" class="py-4 px-4 border-b border-border text-text-primary text-left font-normal">{row.feature}</th>
-                  <td class="py-4 px-4 border-b border-border text-center bg-accent/5">
-                    {row.haven === '✓' ? <><span aria-hidden="true" class="text-accent font-bold">✓</span><span class="sr-only">Supported</span></> : row.haven === '—' ? <><span aria-hidden="true" class="text-text-secondary">—</span><span class="sr-only">Not supported</span></> : <span class="text-text-primary text-xs">{row.haven}</span>}
-                  </td>
-                  <td class="py-4 px-4 border-b border-border text-center">
-                    {row.notion === '✓' ? <><span aria-hidden="true" class="text-accent font-bold">✓</span><span class="sr-only">Supported</span></> : row.notion === '—' ? <><span aria-hidden="true" class="text-text-secondary">—</span><span class="sr-only">Not supported</span></> : <span class="text-text-secondary text-xs">{row.notion}</span>}
-                  </td>
-                  <td class="py-4 px-4 border-b border-border text-center">
-                    {row.bear === '✓' ? <><span aria-hidden="true" class="text-accent font-bold">✓</span><span class="sr-only">Supported</span></> : row.bear === '—' ? <><span aria-hidden="true" class="text-text-secondary">—</span><span class="sr-only">Not supported</span></> : <span class="text-text-secondary text-xs">{row.bear}</span>}
-                  </td>
-                  <td class="py-4 px-4 border-b border-border text-center">
-                    {row.apple === '✓' ? <><span aria-hidden="true" class="text-accent font-bold">✓</span><span class="sr-only">Supported</span></> : row.apple === '—' ? <><span aria-hidden="true" class="text-text-secondary">—</span><span class="sr-only">Not supported</span></> : <span class="text-text-secondary text-xs">{row.apple}</span>}
-                  </td>
-                  <td class="py-4 px-4 border-b border-border text-center">
-                    {row.obsidian === '✓' ? <><span aria-hidden="true" class="text-accent font-bold">✓</span><span class="sr-only">Supported</span></> : row.obsidian === '—' ? <><span aria-hidden="true" class="text-text-secondary">—</span><span class="sr-only">Not supported</span></> : <span class="text-text-secondary text-xs">{row.obsidian}</span>}
-                  </td>
-                </tr>
+        <table class="w-full border-collapse text-sm min-w-[860px]">
+          <caption class="sr-only">Haven, Notion, Bear, Apple Notes and Obsidian compared, checked {checked}.</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-left py-4 px-4 border-b border-border bg-surface">Feature</th>
+              {apps.map((name, i) => (
+                <th scope="col" class={`font-sans text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-left py-4 px-4 border-b border-border ${i === 0 ? 'bg-accent/10' : 'bg-surface'}`}>{name}</th>
               ))}
-            </tbody>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row) => (
+              <tr>
+                <th scope="row" class="py-4 px-4 border-b border-border text-text-primary text-left font-normal align-top">{row.feature}</th>
+                {row.cells.map((cell, i) => (
+                  <td class={`py-4 px-4 border-b border-border align-top ${i === 0 ? 'bg-accent/5 text-text-primary' : 'text-text-secondary'}`}>{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
         </table>
+      </div>
+      <p class="text-xs text-text-secondary mt-4">
+        Checked <time datetime={lastmod}>{checked}</time> against each app's own site, App Store page and release notes. Prices are US prices before tax; App Store prices can differ by country.
+      </p>
+    </div>
+  </section>
+
+  <section class="pb-8">
+    <div class="max-w-prose mx-auto px-6 space-y-12 text-text-secondary leading-relaxed">
+      <div>
+        <h2 class="font-serif text-3xl text-text-primary mb-4">Haven vs Notion</h2>
+        <p>Notion is a workspace: databases, shared pages, wikis for teams, and Notion AI. It keeps your pages on its servers. Since August 2025 you can work offline, but only on pages you have downloaded to that device.</p>
+        <p class="mt-4">Haven does much less on purpose. There are no databases and no team sharing. In return it opens straight into your notes, works the same with or without a connection, and never asks you to sign in. If you mostly use Notion as a private notebook, Haven can import the Markdown pages of a Notion export: unzip the export, then pick the folder in Settings, Import.</p>
+        <p class="mt-4"><strong class="text-text-primary">Pick Notion</strong> for team wikis, project databases or shared docs. <strong class="text-text-primary">Pick Haven</strong> for personal notes that stay on your phone.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-3xl text-text-primary mb-4">Haven vs Bear</h2>
+        <p>Bear is the closest app to Haven: a polished Markdown editor for Apple devices with [[wiki links]], tags and backlinks. Bear Pro adds iCloud sync, locked notes and more export formats. It has years of polish and a large community.</p>
+        <p class="mt-4">The differences are small but real. Haven shows your links as a graph, so you can see which notes connect. Haven's encryption covers every note before it syncs, instead of single notes you lock. And Haven Pro costs $1.99 a month against Bear's $2.99. Bear syncs through iCloud with no setup; Haven syncs through a server you run, which takes more work and means no company holds your notes.</p>
+        <p class="mt-4"><strong class="text-text-primary">Pick Bear</strong> if you want iCloud sync with no setup and many export formats. <strong class="text-text-primary">Pick Haven</strong> if you want a graph of your notes and sync that never passes through a company's cloud.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-3xl text-text-primary mb-4">Haven vs Apple Notes</h2>
+        <p>Apple Notes is free, already on your iPhone, and syncs through iCloud. Since iOS 26 it imports and exports Markdown, and iOS 27 turns pasted Markdown into formatting. You can link one note to another. With Advanced Data Protection turned on, iCloud notes are end-to-end encrypted.</p>
+        <p class="mt-4">You can't write in Markdown in Apple Notes, though: the syntax turns into rich text. It has no backlinks and no graph, and Apple Intelligence tools sit in the editor. Haven keeps Markdown as Markdown, shows what links to each note, and has no AI at all.</p>
+        <p class="mt-4"><strong class="text-text-primary">Pick Apple Notes</strong> for quick lists, scans and drawings that sync without thought. <strong class="text-text-primary">Pick Haven</strong> when your notes are writing you link and come back to.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-3xl text-text-primary mb-4">Haven vs Obsidian</h2>
+        <p>Obsidian stores notes as plain Markdown files, runs on every desktop and phone, and has thousands of community plugins. The app is free; Obsidian Sync, end-to-end encrypted, costs from $4 a month billed yearly. It is the most flexible app on this page.</p>
+        <p class="mt-4">That flexibility takes setup: choosing plugins, themes and a sync method. Haven gives you wiki links, backlinks, a graph and daily notes with nothing to configure, in an app built only for iPhone, iPad and Mac.</p>
+        <p class="mt-4"><strong class="text-text-primary">Pick Obsidian</strong> if you use Windows, Linux or Android, or want plugins. <strong class="text-text-primary">Pick Haven</strong> if you want the linked-notes idea without the setup, on Apple devices only.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-3xl text-text-primary mb-4">What Haven doesn't do</h2>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>No sync run by us. Pro syncs through a server you host yourself.</li>
+          <li>No sharing or collaboration. Haven is for one person's notes.</li>
+          <li>No Android, Windows or web app.</li>
+          <li>No AI features, and no plans to add them.</li>
+          <li>No databases, boards or page templates beyond the daily note.</li>
+        </ul>
+        <p class="mt-4">If any of these matter to you, one of the apps above will serve you better. Questions are welcome at <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/support/">support</a>.</p>
       </div>
     </div>
   </section>
 
-  <section class="py-24 text-center border-t border-border">
+  <section class="py-24 text-center border-t border-border mt-16">
     <div class="max-w-[600px] mx-auto px-6">
       <h2 class="font-serif text-4xl md:text-5xl">
         Try Haven <span class="accent-italic">for free.</span>
       </h2>
+      <p class="text-text-secondary mt-4">Every note feature is free. Pro adds sync and encryption.</p>
       <div class="mt-8">
         <Button href={appStoreUrl} variant="primary" external={true}>Download for iOS</Button>
       </div>

@@ -14,6 +14,7 @@ production, and the website is static.
 |---|---|---|
 | iOS and macOS app | None of its own. Purchases go through StoreKit 2 with Apple directly; there is no analytics, crash or payment SDK | Nothing to store |
 | Website (`docs/`, Astro, Vercel project `havennotes`) | None. No environment variables in code, and the Vercel project has none set (`vercel env ls`, 26 Nov 2026) | Nothing to store |
+| IndexNow (`docs/public/<32 hex>.txt`, added 29 Nov 2026) | The IndexNow key, which is the file's name. It is public by design: IndexNow fetches it from havennotes.app to check who is sending, and it can only say that a page of this site changed | In the repo and on the site; nothing to protect (`ops/indexnow.md`) |
 | Sync server (`haven-sync-server/`, outside this repo, not deployed anywhere) | `JWT_SECRET` (signs sync sessions), plus the plain settings `PORT` and `DB_PATH` | Only `.env.example` exists, with placeholder values. If the server is ever deployed, `JWT_SECRET` goes in the host's secret store, never in a file that is committed |
 | Old landing page (`haven-landing/`, outside this repo) | None. Its email form posts to Buttondown's public embed address for the list `haven` | The Buttondown account itself is a login, below |
 

@@ -34,13 +34,13 @@ import FAQItem from '../components/FAQItem.astro';
           Sync requires Haven Pro. Go to Settings → Sync, subscribe to Haven Pro, then enter your sync server URL. Haven never operates sync servers; you bring your own.
         </FAQItem>
         <FAQItem question="What servers work with Haven?">
-          Any WebDAV-compatible server works. Many users run a simple self-hosted server on a Raspberry Pi, VPS, or NAS.
+          Haven syncs with its own small sync server, which you run yourself on a VPS, a NAS or a computer at home. It is not WebDAV. The server's public release and setup guide are coming; until then, write to support@havennotes.app.
         </FAQItem>
         <FAQItem question="Is my data encrypted?">
-          Yes. With Haven Pro, your notes are encrypted with AES-256 on your device before being sent to your sync server. Nobody but you can read them.
+          If you turn on encryption (Haven Pro, Settings › Sync › Encryption), your notes are encrypted with AES-256 on your device before they go to your sync server, so the server can't read them. On the device itself, notes are protected by iOS and by Haven's optional Face ID lock.
         </FAQItem>
         <FAQItem question="Can I export my notes?">
-          Yes. Go to Settings → Export to download all your notes as markdown files.
+          Yes, from Haven 1.2: Settings › Library › Export All Notes saves every note as a Markdown file, in a ZIP, with its folder, tags and tasks.
         </FAQItem>
         <FAQItem question="Does Haven work offline?">
           Haven is offline-first. The app works entirely without an internet connection. Sync (with Pro) runs in the background when you're online.
