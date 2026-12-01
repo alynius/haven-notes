@@ -50,7 +50,9 @@ targets:
         CFBundleVersion: "5"
         ITSAppUsesNonExemptEncryption: false
         LSRequiresIPhoneOS: true
-        UILaunchScreen: {}
+        UILaunchScreen:
+          # The paper background (havenBackground), so a cold start doesn't flash white.
+          UIColorName: LaunchBackground
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
         UISupportedInterfaceOrientations:
