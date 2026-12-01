@@ -14,6 +14,11 @@ Take your notes anywhere, and get help faster.
 • Encryption (Pro): every device with the same password now reads the same notes, and task text is encrypted too.
 • Security: the Face ID lock can't be skipped when Face ID is unavailable, notes are hidden in the app switcher, and the Mac's Settings window waits behind the lock.
 • Links in notes open only web and mail addresses.
+• A new look: paper and espresso colors, a new icon, and no white flash when Haven starts.
+• Notes always open in full: long headings no longer hide the last lines.
+• The graph opens fitted to your screen, with names you can read.
+• Haven Pro subscribers get Sync and Encryption straight away, without opening the Haven Pro screen first.
+• Larger text: note titles wrap and folder names stay whole at the biggest sizes.
 ```
 
 ## Description: lines to correct
