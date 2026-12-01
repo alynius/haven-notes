@@ -28,6 +28,48 @@ enum GraphLabelPolicy {
         4 / max(scale, 0.01)
     }
 
+    /// What the layout needs to know about a note.
+    struct NodeInfo {
+        let id: String
+        let position: CGPoint
+        /// Half the dot's size, in canvas units.
+        let radius: CGFloat
+        let title: String
+        let linkCount: Int
+        let isSelected: Bool
+    }
+
+    /// Where each shown label goes, in canvas units, keyed by note id: centred under its dot, and
+    /// left out where it would overlap a better-linked note's label (`visibleLabels`).
+    /// `measure` gives the size of a title at a font size (semibold for the selected note).
+    static func labelFrames(for nodes: [NodeInfo], scale: CGFloat,
+                            measure: (String, CGFloat, Bool) -> CGSize) -> [String: CGRect] {
+        let size = fontSize(scale: scale)
+        let gap = labelGap(scale: scale)
+        let candidates = nodes.map { node -> Candidate in
+            let text = measure(displayTitle(node.title), size, node.isSelected)
+            return Candidate(id: node.id,
+                             frame: CGRect(x: node.position.x - text.width / 2, y: node.position.y + node.radius + gap,
+                                           width: text.width, height: text.height),
+                             linkCount: node.linkCount, isSelected: node.isSelected)
+        }
+        let shown = Set(visibleLabels(candidates, spacing: labelSpacing(scale: scale)))
+        var frames: [String: CGRect] = [:]
+        for candidate in candidates where shown.contains(candidate.id) {
+            frames[candidate.id] = candidate.frame
+        }
+        return frames
+    }
+
+    /// The area a note answers to, for taps, drags and VoiceOver: its dot (at least 44 canvas
+    /// units across) and its label when one is shown. With the label inside, the accessibility
+    /// audit no longer finds text that no element covers.
+    static func hitFrame(position: CGPoint, nodeSize: CGFloat, label: CGRect?) -> CGRect {
+        let side = max(44, nodeSize)
+        let dot = CGRect(x: position.x - side / 2, y: position.y - side / 2, width: side, height: side)
+        return label.map { dot.union($0) } ?? dot
+    }
+
     static func displayTitle(_ title: String) -> String {
         title.count > maxCharacters ? String(title.prefix(maxCharacters - 1)) + "…" : title
     }

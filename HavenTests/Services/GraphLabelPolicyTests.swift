@@ -40,6 +40,40 @@ final class GraphLabelPolicyTests: XCTestCase {
         XCTAssertTrue(cut.hasSuffix("…"))
     }
 
+    // MARK: - Label layout and hit areas
+
+    private func node(_ id: String, x: CGFloat, links: Int = 1) -> GraphLabelPolicy.NodeInfo {
+        GraphLabelPolicy.NodeInfo(id: id, position: CGPoint(x: x, y: 100), radius: 12,
+                                  title: id, linkCount: links, isSelected: false)
+    }
+
+    /// Every title measures 60 x 14, whatever the font size.
+    private let fixedMeasure: (String, CGFloat, Bool) -> CGSize = { _, _, _ in CGSize(width: 60, height: 14) }
+
+    func testALabelSitsCentredUnderItsNote() throws {
+        let frames = GraphLabelPolicy.labelFrames(for: [node("a", x: 200)], scale: 1, measure: fixedMeasure)
+        let frame = try XCTUnwrap(frames["a"])
+        XCTAssertEqual(frame.midX, 200, accuracy: 0.001)
+        XCTAssertEqual(frame.minY, 100 + 12 + GraphLabelPolicy.labelGap(scale: 1), accuracy: 0.001)
+    }
+
+    func testOverlappingLabelsLeaveOnlyTheBestLinkedOne() {
+        let frames = GraphLabelPolicy.labelFrames(for: [node("few", x: 200, links: 1), node("many", x: 220, links: 4),
+                                                       node("far", x: 500)], scale: 1, measure: fixedMeasure)
+        XCTAssertEqual(Set(frames.keys), ["many", "far"])
+    }
+
+    func testANoteAnswersOnItsLabelToo() {
+        let label = CGRect(x: 170, y: 116, width: 60, height: 14)
+        let hit = GraphLabelPolicy.hitFrame(position: CGPoint(x: 200, y: 100), nodeSize: 24, label: label)
+        XCTAssertTrue(hit.contains(label), "the label is part of the note's tap and VoiceOver area")
+        XCTAssertGreaterThanOrEqual(hit.height, 44)
+        // Without a label, the dot's area is still at least 44 across.
+        let bare = GraphLabelPolicy.hitFrame(position: CGPoint(x: 200, y: 100), nodeSize: 24, label: nil)
+        XCTAssertEqual(bare.width, 44)
+        XCTAssertEqual(bare.midY, 100)
+    }
+
     // MARK: - Viewport
 
     private let canvas = CGSize(width: 1000, height: 1000)

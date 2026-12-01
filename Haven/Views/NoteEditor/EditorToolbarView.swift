@@ -33,6 +33,10 @@ struct EditorToolbarView: View {
             Divider().background(Color.havenBorder),
             alignment: .top
         )
+        // A bar, like the system's: its icons stop growing at the largest standard text size (at the
+        // accessibility sizes they spilled out of their 44 pt buttons, 1 Dec 2026), and a long
+        // press shows each button large instead (Large Content Viewer).
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
     }
 
     #if os(iOS)
@@ -55,6 +59,9 @@ struct EditorToolbarView: View {
         }
         .buttonStyle(ToolbarPressStyle())
         .accessibilityLabel(label)
+        .accessibilityShowsLargeContentViewer {
+            Label(label, systemImage: systemName)
+        }
         .accessibilityAddTraits(isActive ? .isSelected : [])
     }
 }
