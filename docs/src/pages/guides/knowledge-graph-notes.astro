@@ -1,0 +1,101 @@
+---
+// Guide: graph view in notes apps (keyword map: "graph view notes app", informational; also
+// "knowledge graph app", "note graph view"). Checked 2026-12-01 against Obsidian's, Logseq's,
+// Capacities' and Anytype's own docs, and Haven 1.1.1's GraphView and GraphViewModel. Sources:
+// research/2026-12-01-alternatives/guides-sources.md.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import { articleSchema, breadcrumbSchema } from '../../data/schema';
+
+const url = 'https://havennotes.app/guides/knowledge-graph-notes/';
+const title = 'Graph view in notes apps';
+const description =
+  'What a notes graph view shows, when it helps and when backlinks are better, and which iPhone apps have one: Obsidian, Logseq, Capacities and Haven.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const src = {
+  obsidian: 'https://obsidian.md/help/plugins/graph',
+  obsidianMobile: 'https://obsidian.md/mobile',
+  logseq: 'https://github.com/logseq/docs/blob/master/pages/Knowledge%20Graph.md',
+  capacities: 'https://docs.capacities.io/reference/graph-view',
+  capacitiesPhone: 'https://docs.capacities.io/faq/editing/full-graph-view',
+  anytype: 'https://doc.anytype.io/anytype/resources/faq',
+};
+const schema = [
+  articleSchema({ url, headline: title, description, published: '2026-12-01' }),
+  breadcrumbSchema([
+    { name: 'Guides', url: 'https://havennotes.app/guides/' },
+    { name: title, url },
+  ]),
+];
+---
+<BaseLayout
+  title="Graph View in Notes Apps: What It Shows, Which Apps"
+  description={description}
+  currentPath="/guides/knowledge-graph-notes"
+  ogType="article"
+  extraSchema={schema}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Guide</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          A graph view draws each note as a point and each link between notes as a line, so you can see which notes connect and which stand alone. On iPhone, Obsidian, Logseq and Haven have one for all your notes, and Capacities has one per note. It only shows links you've made, so it's a picture of your <code>[[wiki links]]</code>, not something the app works out for you.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against each app's own documentation on <time datetime="2026-12-01">1 December 2026</time>.
+        </p>
+      </header>
+
+      <h2 id="shows">What the graph shows</h2>
+      <p>Every point is a note, and every line is a link from one note to another. Notes with many links end up surrounded by their neighbours, and notes with none sit apart. In Obsidian, a note's circle grows with the number of notes linking to it (<a href={src.obsidian}>Obsidian help</a>).</p>
+      <p>There are usually two kinds:</p>
+      <ul>
+        <li>A global graph of every note, which shows the overall shape: clusters of related notes, and orphans with no links at all.</li>
+        <li>A local graph of the notes around the one you're reading, a step or two out. Obsidian has both, Logseq has a page graph in its sidebar, and Capacities shows a graph for each object (<a href={src.obsidian}>Obsidian</a>, <a href={src.logseq}>Logseq</a>, <a href={src.capacities}>Capacities</a>).</li>
+      </ul>
+
+      <h2 id="useful">When it helps, and when it doesn't</h2>
+      <p>A graph is good for a few questions: which notes have no links yet, which topics have grown into a cluster, and which note joins two clusters you thought were separate. It's also a quick way to jump between linked notes on a large screen.</p>
+      <p>For everyday work it's less useful than it looks. Once you have hundreds of notes, the global graph turns into a dense web, and the list of a note's backlinks tells you more: which notes link here, with their titles. Capacities' own docs point people to backlinks for a plain list of connections and to the graph for seeing how notes cluster (<a href={src.capacities}>Capacities</a>).</p>
+
+      <h2 id="apps">Notes apps with a graph view on iPhone</h2>
+      <ul>
+        <li>Obsidian: a global graph and a local graph, with filters for tags, attachments and orphans. Obsidian says its core plugins, the graph included, work the same on mobile (<a href={src.obsidianMobile}>Obsidian</a>).</li>
+        <li>Logseq: a Knowledge Graph of all pages on every platform, plus a graph for each page (<a href={src.logseq}>Logseq docs</a>). Its App Store app hasn't been updated since April 2024.</li>
+        <li>Capacities: a graph for each object on a phone; the graph of a whole space needs a computer or tablet (<a href={src.capacitiesPhone}>Capacities</a>).</li>
+        <li>Haven: tap the Knowledge Graph button in the notes list. Every note is a point, including notes without links, each <code>[[link]]</code> is a line, and the graph shows how many notes and links you have. Tap a point to open that note.</li>
+      </ul>
+      <p>Bear has links and backlinks but no graph, and Apple Notes has links only. Anytype has a graph on the desktop but not yet on mobile (<a href={src.anytype}>Anytype FAQ</a>).</p>
+
+      <h2 id="better">Getting a graph worth looking at</h2>
+      <ul>
+        <li>Link as you write. A graph with few lines is a sign the notes aren't linked yet, not that they're unrelated.</li>
+        <li>Make topic notes. A short note called <code>[[Sleep]]</code> that other notes link to becomes a visible hub.</li>
+        <li>Check the orphans now and then. Each one is a note that might belong next to something else.</li>
+      </ul>
+      <p>The guide to <a href="/guides/wiki-links-and-backlinks/">wiki links and backlinks</a> covers the linking itself, and <a href="/guides/zettelkasten-on-iphone/">Zettelkasten on iPhone</a> covers a method built around links.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Does Apple Notes have a graph view?</h3>
+      <p>No. Apple Notes can link one note to another since iOS 17, but it has no backlinks and no graph.</p>
+
+      <h3>Is a graph view the same as a knowledge graph?</h3>
+      <p>In notes apps, people use the words for the same thing: a map of your notes and the links between them. In databases and search, a knowledge graph means structured facts about things and how they relate, which is a different idea.</p>
+
+      <h3>Why is my graph just separate dots?</h3>
+      <p>Because the notes aren't linked yet. The graph only draws links you've made, so it fills in as you add <code>[[wiki links]]</code>.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

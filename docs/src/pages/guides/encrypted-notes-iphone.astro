@@ -1,0 +1,124 @@
+---
+// Guide: encrypted notes on iPhone (keyword map: "encrypted notes iphone", informational; also
+// "lock notes ios", "face id notes", "e2e encrypted notes"). Checked 2026-12-01 against Apple
+// Support (lock notes, 102537, 102651, 108756, 122234, lock an app), the Apple Platform Security
+// guide, each app's own help and pricing pages, and Haven 1.1.1's code (Settings, Security and
+// Sync, Encryption). Sources: research/2026-12-01-alternatives/guides-sources.md.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import { articleSchema, breadcrumbSchema } from '../../data/schema';
+
+const url = 'https://havennotes.app/guides/encrypted-notes-iphone/';
+const title = 'Encrypted notes on iPhone';
+const description =
+  'How to lock and encrypt notes on iPhone: locked notes in Apple Notes, Advanced Data Protection, Face ID app locks, and apps that encrypt every note.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const src = {
+  lock: 'https://support.apple.com/guide/iphone/lock-notes-iphf177bb154/ios',
+  lockFaq: 'https://support.apple.com/en-us/102537',
+  categories: 'https://support.apple.com/en-us/102651',
+  adp: 'https://support.apple.com/en-us/108756',
+  uk: 'https://support.apple.com/en-us/122234',
+  appLock: 'https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios',
+  dataProtection: 'https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web',
+  notesnook: 'https://notesnook.com/help/how-is-my-data-encrypted',
+  standardNotes: 'https://standardnotes.com/plans',
+  obsidian: 'https://obsidian.md/help/sync/security',
+  bear: 'https://bear.app/faq/how-to-encrypt-lock-notes-with-bear/',
+  joplin: 'https://joplinapp.org/help/apps/sync/e2ee/',
+};
+const schema = [
+  articleSchema({ url, headline: title, description, published: '2026-12-01' }),
+  breadcrumbSchema([
+    { name: 'Guides', url: 'https://havennotes.app/guides/' },
+    { name: title, url },
+  ]),
+];
+---
+<BaseLayout
+  title="Encrypted Notes on iPhone: Lock, Encrypt, Choose an App"
+  description={description}
+  currentPath="/guides/encrypted-notes-iphone"
+  ogType="article"
+  extraSchema={schema}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Guide</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          In Apple Notes, open a note, tap Note Actions, then Lock: a locked note is end-to-end encrypted, so not even Apple can read it. Your other iCloud notes are encrypted end to end only if you turn on Advanced Data Protection. For every note encrypted without changing iCloud settings, use an app that does it by default, such as Notesnook or Standard Notes.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against <a href={src.lockFaq}>Apple Support</a> and each app's own help pages on <time datetime="2026-12-01">1 December 2026</time>.
+        </p>
+      </header>
+
+      <h2 id="terms">Locked, encrypted, end to end</h2>
+      <p>These words get used as if they meant the same thing. They don't:</p>
+      <ul>
+        <li>A lock asks for Face ID or a password before it shows something. It stops someone holding your unlocked phone.</li>
+        <li>Encryption scrambles the data so it can't be read without a key. Your iPhone already encrypts what's stored on it once you set a passcode, and keeps protected data out of reach while the phone is locked (<a href={src.dataProtection}>Apple Platform Security</a>).</li>
+        <li>End-to-end encryption means a note is encrypted on your device before it syncs, and only your devices hold the key. The company running the server can't read it, and neither can anyone who breaks into that server.</li>
+      </ul>
+      <p>So the question for synced notes is who holds the key: you, or the company.</p>
+
+      <h2 id="lock-apple-notes">Lock a note in Apple Notes</h2>
+      <ol>
+        <li>Open the note.</li>
+        <li>Tap Note Actions, then Lock.</li>
+        <li>The first time, choose whether to unlock notes with your iPhone passcode or a separate Notes password, and whether Face ID can unlock them.</li>
+      </ol>
+      <p>You can change that choice later in Settings, then Apps, then Notes, then Password (<a href={src.lock}>Apple's guide</a>). Locked notes are end-to-end encrypted for iCloud accounts (<a href={src.lockFaq}>Apple Support</a>).</p>
+      <p>Some notes can't be locked: shared notes, notes with tags, notes with PDF, audio, video or Pages, Numbers and Keynote attachments, and notes in Gmail, Yahoo and other IMAP accounts.</p>
+      <p>If you use a separate Notes password and forget it, you can reset it, but the reset doesn't unlock notes you locked with the old password. Apple can't open them either (<a href={src.lockFaq}>Apple Support</a>).</p>
+
+      <h2 id="adp">Encrypt all your iCloud notes</h2>
+      <p>With iCloud's standard protection, Notes isn't end-to-end encrypted: Apple encrypts your notes on its servers but holds the keys. Turning on Advanced Data Protection adds Notes, iCloud Drive, Photos, backups and more to what's end-to-end encrypted (<a href={src.categories}>Apple Support</a>).</p>
+      <p>Before you can turn it on, you need two-factor authentication, a passcode, every device on iOS 16.2 or macOS 13.1 or later, and a recovery contact or a 28-character recovery key, because Apple can't help you recover the data (<a href={src.adp}>Apple Support</a>). Apple no longer offers it to new users in the UK (<a href={src.uk}>Apple Support</a>).</p>
+      <p>To turn it on, open Settings, tap your name, then iCloud, scroll down to Advanced Data Protection and tap Turn on Advanced Data Protection (<a href={src.adp}>Apple Support</a>).</p>
+
+      <h2 id="app-lock">Lock a whole notes app with Face ID</h2>
+      <p>In iOS 18 and later you can lock most apps: touch and hold its icon on the Home Screen, then tap Require Face ID. The app then needs Face ID to open, and its content stays out of search, notification previews and Siri suggestions. The lock works on that iPhone only (<a href={src.appLock}>Apple's guide</a>).</p>
+      <p>A lock like this protects the app on your phone. It doesn't change how the app stores or syncs your notes.</p>
+
+      <h2 id="apps">Apps that encrypt every note</h2>
+      <ul>
+        <li>Notesnook encrypts every note end to end on every plan, the free one included, and its notebook and tag names too (<a href={src.notesnook}>Notesnook</a>).</li>
+        <li>Standard Notes encrypts every note end to end on every plan; the free plan is plain text only (<a href={src.standardNotes}>Standard Notes</a>).</li>
+        <li>Obsidian Sync encrypts end to end by default, from $4 a month billed yearly. The notes stored on your iPhone aren't encrypted by Obsidian, and a lost encryption password can't be recovered (<a href={src.obsidian}>Obsidian help</a>).</li>
+        <li>Bear Pro lets you encrypt single notes with a password; their titles still show in the note list, and Bear can't reset the password (<a href={src.bear}>Bear FAQ</a>).</li>
+        <li>Joplin can encrypt everything end to end, but you have to turn it on yourself (<a href={src.joplin}>Joplin help</a>).</li>
+      </ul>
+
+      <h2 id="haven">In Haven</h2>
+      <p>Haven keeps your notes on your iPhone, iPad or Mac and doesn't send them anywhere unless you set up sync. Two settings protect them:</p>
+      <ul>
+        <li>The app lock, free: in Haven's Settings, under Security, turn on Face ID (or Touch ID on a Mac). Haven then asks for it every time it opens.</li>
+        <li>Encryption, with Haven Pro: in Settings, under Sync, open Encryption and choose a password. Haven then encrypts each note with AES-256 before it syncs to your server. There's no password reset, so keep the password in a password manager.</li>
+      </ul>
+      <p>On the device itself, Haven relies on the iPhone's own encryption and the app lock; it doesn't add a separate layer there.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Are Apple Notes encrypted?</h3>
+      <p>Every iCloud note is encrypted on Apple's servers, but with keys Apple holds. Locked notes, and all notes once you turn on Advanced Data Protection, are end-to-end encrypted, so only your devices can read them.</p>
+
+      <h3>What happens if I forget my Notes password?</h3>
+      <p>You can set a new one in Settings, then Apps, then Notes, then Password, then Reset Password. Notes locked with the old password stay locked until you remember it.</p>
+
+      <h3>Is Face ID enough to keep notes private?</h3>
+      <p>It keeps notes from someone holding your unlocked iPhone. It doesn't stop the company that syncs your notes from reading them; only end-to-end encryption does that.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

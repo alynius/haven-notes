@@ -1,6 +1,6 @@
 ---
-// The guides hub. Kept out of search (noindex, follow; not in the sitemap) until it lists at least
-// three guides; with one entry it is too thin to rank and would only compete with the guide.
+// The guides hub. Indexed and in the sitemap since it lists seven guides (1 Dec 2026); it was
+// noindex while it had fewer than three.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Eyebrow from '../../components/Eyebrow.astro';
 import AppCta from '../../components/AppCta.astro';
@@ -17,6 +17,30 @@ const guides = [
     title: 'Export Apple Notes to Markdown',
     summary:
       'How to export Apple Notes as Markdown on iPhone, iPad and Mac, how to export every note at once, and what to check in the files afterwards.',
+  },  {
+    href: '/guides/wiki-links-and-backlinks/',
+    title: 'Wiki links and backlinks in Markdown',
+    summary: 'How [[wiki links]] and backlinks work, and the exact syntax in Obsidian, Bear, Logseq, NotePlan, iA Writer and Haven.',
+  },
+  {
+    href: '/guides/knowledge-graph-notes/',
+    title: 'Graph view in notes apps',
+    summary: 'What a graph of your notes shows, when backlinks are more useful, and which iPhone apps have one.',
+  },
+  {
+    href: '/guides/zettelkasten-on-iphone/',
+    title: 'Zettelkasten on iPhone',
+    summary: "How Luhmann's slip box worked, the principles behind it, and how to keep one on your phone.",
+  },
+  {
+    href: '/guides/daily-notes-in-markdown/',
+    title: 'Daily notes in Markdown',
+    summary: 'One note per day: a simple template, and how six apps handle daily notes.',
+  },
+  {
+    href: '/guides/encrypted-notes-iphone/',
+    title: 'Encrypted notes on iPhone',
+    summary: 'Locked notes, Advanced Data Protection, Face ID app locks, and apps that encrypt every note end to end.',
   },
 ];
 ---
@@ -24,7 +48,6 @@ const guides = [
   title="Haven Notes Guides"
   description="Step-by-step guides for moving your notes and working with Markdown, checked against each app's own help pages."
   currentPath="/guides"
-  noindex
 >
   <section class="py-20 md:py-24">
     <div class="max-w-prose mx-auto px-6 prose-serif guide">
@@ -33,6 +56,9 @@ const guides = [
         <h1 class="font-serif text-display mt-4">Guides</h1>
         <p class="text-lg text-text-secondary mt-6 font-sans">
           Step-by-step guides for moving your notes and working with Markdown, checked against each app's own help pages.
+        </p>
+        <p class="text-text-secondary mt-4 font-sans">
+          Two guides cover getting your notes out of Notion and Apple Notes as Markdown files. Three cover linking notes: wiki links and backlinks, graph views, and the Zettelkasten method. The last two cover daily notes and keeping notes private on an iPhone. Each guide names its sources and the date they were checked, and says where Haven fits and where it doesn't.
         </p>
       </header>
       <ul class="guide-list">

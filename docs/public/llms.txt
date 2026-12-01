@@ -10,6 +10,11 @@
 - [About](https://havennotes.app/about/): who makes Haven (David Petersson, in Sweden) and why it exists
 - [Export Notion to Markdown](https://havennotes.app/guides/notion-to-markdown/): exporting a Notion page, database or workspace to Markdown, and bringing it into Obsidian, Haven or any app
 - [Export Apple Notes to Markdown](https://havennotes.app/guides/apple-notes-to-markdown/): exporting one note or every note as Markdown on iPhone, iPad and Mac
+- [Wiki links and backlinks in Markdown](https://havennotes.app/guides/wiki-links-and-backlinks/): how [[wiki links]] and backlinks work, and the syntax in each app
+- [Graph view in notes apps](https://havennotes.app/guides/knowledge-graph-notes/): what a notes graph shows, and which iPhone apps have one
+- [Zettelkasten on iPhone](https://havennotes.app/guides/zettelkasten-on-iphone/): Luhmann's method and how to keep a Zettelkasten on a phone
+- [Daily notes in Markdown](https://havennotes.app/guides/daily-notes-in-markdown/): one note per day, a template, and how each app does it
+- [Encrypted notes on iPhone](https://havennotes.app/guides/encrypted-notes-iphone/): locked notes, Advanced Data Protection, app locks and end-to-end encrypted apps
 - [Obsidian alternatives for iPhone](https://havennotes.app/alternatives/obsidian/): six iPhone notes apps compared with Obsidian
 - [Notion alternatives that work offline](https://havennotes.app/alternatives/notion/): how Notion's offline mode works, and apps that keep everything on the device
 - [Apple Notes alternatives for iPhone](https://havennotes.app/alternatives/apple-notes/): apps for Markdown, backlinks, Windows and Android, or encryption

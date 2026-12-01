@@ -1,0 +1,115 @@
+---
+// Guide: daily notes in Markdown (keyword map: "daily notes app", informational; also "daily note
+// app", "daily journal obsidian", "apple journal markdown"). Checked 2026-12-01 against Obsidian's,
+// Logseq's, NotePlan's, Bear's and Day One's own help pages, Apple Support (Journal), and Haven
+// 1.1.1's DailyNoteService.swift. Sources: research/2026-12-01-alternatives/guides-sources.md.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import { articleSchema, breadcrumbSchema } from '../../data/schema';
+
+const url = 'https://havennotes.app/guides/daily-notes-in-markdown/';
+const title = 'Daily notes in Markdown';
+const description =
+  'What a daily note is, a simple template, and how Obsidian, Logseq, NotePlan, Haven, Bear and Apple Journal handle one note per day.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const src = {
+  obsidian: 'https://obsidian.md/help/plugins/daily-notes',
+  logseq: 'https://blog.logseq.com/how-to-set-up-an-automated-daily-template-in-logseq',
+  noteplan: 'https://help.noteplan.co/article/43-part-1-daily-notes',
+  noteplanFiles: 'https://help.noteplan.co/article/61-use-noteplan-with-obsidian',
+  bear: 'https://blog.bear.app/2024/02/effortless-productivity-creating-and-using-templates-in-bear/',
+  dayone: 'https://dayoneapp.com/guides/tips-and-tutorials/exporting-entries/',
+  journal: 'https://support.apple.com/guide/iphone/print-and-export-entries-iph4cad323fe/ios',
+  journalAll: 'https://support.apple.com/en-us/121822',
+};
+const schema = [
+  articleSchema({ url, headline: title, description, published: '2026-12-01' }),
+  breadcrumbSchema([
+    { name: 'Guides', url: 'https://havennotes.app/guides/' },
+    { name: title, url },
+  ]),
+];
+const template = `# Monday, Dec 1, 2026
+
+## Tasks
+- [ ]
+
+## Notes
+
+
+## Reflections
+`;
+---
+<BaseLayout
+  title="Daily Notes in Markdown: How 6 Notes Apps Do It"
+  description={description}
+  currentPath="/guides/daily-notes-in-markdown"
+  ogType="article"
+  extraSchema={schema}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Guide</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          A daily note is one note per day that the app makes for you, where the day's tasks, meeting notes and stray thoughts land. Obsidian, Logseq, NotePlan and Haven create one automatically and keep it as Markdown. Bear and Apple Notes have no daily-note feature, and Apple's Journal app keeps entries but doesn't export Markdown.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against each app's own help pages on <time datetime="2026-12-01">1 December 2026</time>.
+        </p>
+      </header>
+
+      <h2 id="why">Why keep one note per day</h2>
+      <p>You don't have to decide where something belongs before you write it down. It goes in the day's note, and the date files it for you. Later you move the parts worth keeping into their own notes and link back, so the day still shows where an idea started.</p>
+
+      <h2 id="template">A simple template</h2>
+      <p>Most apps let you start each day from a template. This is the one Haven uses, and it works in any app that reads Markdown:</p>
+      <pre><code>{template}</code></pre>
+      <p>Keep it short. A template with ten headings turns into a form you fill in out of duty; two or three headings leave room for the day.</p>
+
+      <h2 id="apps">How each app does it</h2>
+
+      <h3 id="obsidian">Obsidian</h3>
+      <p>The Daily notes plugin comes with Obsidian. Its command Open today's daily note creates the note if it doesn't exist yet. In the plugin's settings you choose the date format (YYYY-MM-DD by default, which also becomes the file name), the folder new daily notes go in, and a template file (<a href={src.obsidian}>Obsidian help</a>).</p>
+
+      <h3 id="logseq">Logseq</h3>
+      <p>Logseq opens on a journal page for today and makes a new one each day. In the file-based app, journal pages are Markdown files in a journals folder, named like 2026_12_01, and a daily template is set in the app's config file (<a href={src.logseq}>Logseq blog</a>). The new database version, in beta since 2026, may work differently.</p>
+
+      <h3 id="noteplan">NotePlan</h3>
+      <p>NotePlan keeps one note for every day in your calendar (<a href={src.noteplan}>NotePlan help</a>). The notes are plain-text files named by date, like 20261201, in a Calendar folder; they're saved as .txt by default, and you can switch to .md (<a href={src.noteplanFiles}>NotePlan help</a>). Templates can be added to each new day automatically.</p>
+
+      <h3 id="haven">Haven</h3>
+      <p>Tap Today's Note in the sidebar. Haven opens today's note, or creates it from the template above, titled like <code>Daily Note — Monday, Dec 1, 2026</code>. Link it to other notes with <code>[[wiki links]]</code>, and each of those notes lists the days that mention it under Linked from.</p>
+
+      <h3 id="bear">Bear</h3>
+      <p>Bear has no daily-note feature. Its own blog suggests tagging a note #template and duplicating it each day, or making one with Shortcuts (<a href={src.bear}>Bear blog</a>).</p>
+
+      <h3 id="journal">Apple Journal and Day One</h3>
+      <p>Journaling apps keep one entry per moment rather than one note per day, and they aren't Markdown notes apps. Apple's Journal exports entries as PDF, and Settings, then Apps, then Journal, then Export All Journal Entries saves everything as a ZIP file; Apple doesn't say what format the entries inside it use (<a href={src.journal}>Apple's guide</a>, <a href={src.journalAll}>Apple Support</a>). Day One writes in Markdown and exports Plain Text/Markdown on iPhone and Mac, without photos (<a href={src.dayone}>Day One</a>).</p>
+
+      <h2 id="linking">Linking days to everything else</h2>
+      <p>A daily note becomes useful when it points elsewhere. Write <code>[[Kitchen renovation]]</code> or <code>[[Anna]]</code> in the day's note instead of copying the details in. Then the Kitchen renovation note shows every day it came up in its backlinks, and you can read the whole history from one place. The guide to <a href="/guides/wiki-links-and-backlinks/">wiki links and backlinks</a> covers how links work in each app.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Can Apple Journal export Markdown?</h3>
+      <p>No. Apple documents PDF export for entries, plus an Export All option that makes a ZIP file. To keep a journal as Markdown, write it in a notes app with daily notes or in Day One.</p>
+
+      <h3>What date format should daily notes use?</h3>
+      <p>YYYY-MM-DD, such as 2026-12-01, sorts in date order as plain text and is Obsidian's default. Any format works inside one app; it matters when you move the files.</p>
+
+      <h3>Should tasks live in daily notes?</h3>
+      <p>For tasks you'll do that day, yes. Anything bigger belongs in its own note, linked from the day you thought of it.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>
