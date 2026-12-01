@@ -5,7 +5,7 @@ final class SyncSettingsUITests: XCTestCase {
 
     override func setUpWithError() throws {
         continueAfterFailure = false
-        app = XCUIApplication.launchForTesting()
+        app = XCUIApplication.launchForTesting(pro: true)
     }
 
     private func navigateToSyncSettings() {

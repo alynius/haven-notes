@@ -1,9 +1,10 @@
 import XCTest
 
 extension XCUIApplication {
-    static func launchForTesting() -> XCUIApplication {
+    /// `pro`: start as a Haven Pro subscriber (debug builds only), for the Sync and Encryption screens.
+    static func launchForTesting(pro: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["--uitesting"]
+        app.launchArguments = pro ? ["--uitesting", "--uitesting-pro"] : ["--uitesting"]
         app.launch()
         return app
     }

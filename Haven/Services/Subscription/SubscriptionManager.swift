@@ -9,8 +9,10 @@ final class SubscriptionManager: ObservableObject, SubscriptionManagerProtocol {
     private var transactionListener: Task<Void, Never>?
 
     init() {
-        // Start listening for transactions immediately
         transactionListener = Task {
+            // Read the current subscription first: Transaction.updates reports only new
+            // transactions, so without this every launch began on the free tier (found 1 Dec 2026).
+            await checkEntitlement()
             await listenForTransactionUpdates()
         }
     }
@@ -56,6 +58,13 @@ final class SubscriptionManager: ObservableObject, SubscriptionManagerProtocol {
     }
 
     func checkEntitlement() async {
+        #if DEBUG
+        // UI tests of the Pro screens (Sync, Encryption) launch with this; release builds don't have it.
+        if ProcessInfo.processInfo.arguments.contains("--uitesting-pro") {
+            entitlement = .pro(expiresAt: nil)
+            return
+        }
+        #endif
         // Check for active subscription
         for await result in Transaction.currentEntitlements {
             if let transaction = try? checkVerified(result) {

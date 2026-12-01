@@ -5,7 +5,7 @@ final class EncryptionUITests: XCTestCase {
 
     override func setUpWithError() throws {
         continueAfterFailure = false
-        app = XCUIApplication.launchForTesting()
+        app = XCUIApplication.launchForTesting(pro: true)
     }
 
     private func navigateToEncryption() {
@@ -47,6 +47,14 @@ final class EncryptionUITests: XCTestCase {
         XCTAssertTrue(confirmField.exists)
         confirmField.tap()
         confirmField.typeText("securepass123")
+
+        // Enabling also needs "I understand my password cannot be recovered". Tap the switch
+        // itself (the right end of the row): in a form, the toggle's text doesn't flip it.
+        let acknowledge = app.switches["encryption_toggle_acknowledge"]
+        XCTAssertTrue(acknowledge.waitForExistence(timeout: 3))
+        if app.keyboards.count > 0 { confirmField.typeText("\n") }
+        acknowledge.coordinate(withNormalizedOffset: CGVector(dx: 0.93, dy: 0.5)).tap()
+        XCTAssertEqual(acknowledge.value as? String, "1", "the acknowledgement didn't switch on")
 
         let enableButton = app.buttons["encryption_button_enable"]
         XCTAssertTrue(enableButton.exists)

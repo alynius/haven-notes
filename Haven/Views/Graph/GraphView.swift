@@ -1,4 +1,9 @@
 import SwiftUI
+#if canImport(UIKit)
+import UIKit
+#else
+import AppKit
+#endif
 
 struct GraphView: View {
     @StateObject var viewModel: GraphViewModel
@@ -12,6 +17,9 @@ struct GraphView: View {
     /// screen and follows the layout as it settles (GraphViewport). Reset zoom goes back to it.
     @State private var followsLayout = true
     @State private var draggedNodeID: String?
+    /// Where the finger took hold of the dragged note, relative to its dot, so a note grabbed by
+    /// its label doesn't jump to the finger.
+    @State private var dragAnchor: CGSize = .zero
 
     /// The canvas the layout runs in (GraphViewModel's canvasSize).
     private let canvasSize = CGSize(width: 1000, height: 1000)
@@ -94,11 +102,14 @@ struct GraphView: View {
                     HStack {
                         Text("\(viewModel.nodes.count) notes \u{00B7} \(viewModel.edges.count) links")
                             .font(.havenCaption)
-                            .foregroundColor(Color.havenTextSecondary)
+                            // Solid surface and full ink: on a see-through material, nodes and
+                            // lines behind it failed the audit's contrast check (1 Dec 2026).
+                            .foregroundColor(Color.havenTextPrimary)
                             .padding(.horizontal, Spacing.md)
                             .padding(.vertical, Spacing.xs)
-                            .background(.regularMaterial)
+                            .background(Color.havenSurface)
                             .clipShape(Capsule())
+                            .overlay(Capsule().stroke(Color.havenBorder, lineWidth: 0.5))
                             .accessibilityIdentifier("graph_badge_stats")
                         Spacer()
                         Button {
@@ -110,8 +121,9 @@ struct GraphView: View {
                                 .font(.havenCaption)
                                 .foregroundColor(Color.havenTextSecondary)
                                 .padding(Spacing.sm)
-                                .background(.regularMaterial)
+                                .background(Color.havenSurface)
                                 .clipShape(Circle())
+                                .overlay(Circle().stroke(Color.havenBorder, lineWidth: 0.5))
                         }
                         .accessibilityLabel("Reset zoom")
                         .accessibilityIdentifier("graph_button_resetZoom")
@@ -151,7 +163,16 @@ struct GraphView: View {
     private func graphCanvas(viewport: Viewport) -> some View {
         // Canvas + node overlays are in the same coordinate space,
         // both transformed together by scaleEffect and offset.
-        ZStack {
+        let labelFrames = GraphLabelPolicy.labelFrames(
+            for: viewModel.nodes.map { node in
+                GraphLabelPolicy.NodeInfo(id: node.id, position: node.position, radius: nodeSize(for: node) / 2,
+                                          title: node.title, linkCount: node.linkCount,
+                                          isSelected: node.id == viewModel.selectedNodeID)
+            },
+            scale: viewport.scale,
+            measure: Self.measureLabel
+        )
+        return ZStack {
             Canvas { context, _ in
                 // Draw edges
                 for edge in viewModel.edges {
@@ -165,10 +186,7 @@ struct GraphView: View {
                     context.stroke(path, with: .color(Color.havenBorder), lineWidth: 1)
                 }
 
-                // Draw nodes, and measure each one's label
-                let fontSize = GraphLabelPolicy.fontSize(scale: viewport.scale)
-                var candidates: [GraphLabelPolicy.Candidate] = []
-                var labels: [String: (text: GraphicsContext.ResolvedText, center: CGPoint)] = [:]
+                // Draw nodes
                 for node in viewModel.nodes {
                     let nodeSize = nodeSize(for: node)
                     let rect = CGRect(
@@ -185,45 +203,33 @@ struct GraphView: View {
                         Path(ellipseIn: rect),
                         with: .color(fillColor.opacity(0.85))
                     )
-
-                    let text = context.resolve(
-                        Text(GraphLabelPolicy.displayTitle(node.title))
-                            .font(.system(size: fontSize, weight: isSelected ? .semibold : .regular))
-                            .foregroundColor(Color.havenTextPrimary)
-                    )
-                    let size = text.measure(in: CGSize(width: CGFloat.greatestFiniteMagnitude,
-                                                       height: CGFloat.greatestFiniteMagnitude))
-                    let center = CGPoint(
-                        x: node.position.x,
-                        y: node.position.y + nodeSize / 2 + GraphLabelPolicy.labelGap(scale: viewport.scale) + size.height / 2
-                    )
-                    labels[node.id] = (text, center)
-                    candidates.append(GraphLabelPolicy.Candidate(
-                        id: node.id,
-                        frame: CGRect(x: center.x - size.width / 2, y: center.y - size.height / 2,
-                                      width: size.width, height: size.height),
-                        linkCount: node.linkCount,
-                        isSelected: isSelected
-                    ))
                 }
 
                 // Labels go on top, a constant size on screen, and never on top of each other
-                for id in GraphLabelPolicy.visibleLabels(candidates, spacing: GraphLabelPolicy.labelSpacing(scale: viewport.scale)) {
-                    if let label = labels[id] {
-                        context.draw(label.text, at: label.center)
-                    }
+                let fontSize = GraphLabelPolicy.fontSize(scale: viewport.scale)
+                for node in viewModel.nodes {
+                    guard let frame = labelFrames[node.id] else { continue }
+                    let isSelected = node.id == viewModel.selectedNodeID
+                    context.draw(
+                        Text(GraphLabelPolicy.displayTitle(node.title))
+                            .font(.system(size: fontSize, weight: isSelected ? .semibold : .regular))
+                            .foregroundColor(Color.havenTextPrimary),
+                        at: CGPoint(x: frame.midX, y: frame.midY)
+                    )
                 }
             }
 
             // Node hit targets — same coordinate space as the canvas
             ForEach(viewModel.nodes) { node in
-                let size = max(44, nodeSize(for: node))
+                // The dot and its label, so a tap on the name works and VoiceOver's frame covers both.
+                let hit = GraphLabelPolicy.hitFrame(position: node.position, nodeSize: nodeSize(for: node),
+                                                    label: labelFrames[node.id])
 
-                Circle()
+                Rectangle()
                     .fill(Color.clear)
-                    .frame(width: size, height: size)
-                    .contentShape(Circle())
-                    .position(node.position)
+                    .frame(width: hit.width, height: hit.height)
+                    .contentShape(Rectangle())
+                    .position(x: hit.midX, y: hit.midY)
                     .accessibilityLabel("\(node.title), \(node.linkCount) links")
                     .onTapGesture {
                         viewModel.selectedNodeID = node.id
@@ -235,11 +241,17 @@ struct GraphView: View {
                         DragGesture()
                             .onChanged { value in
                                 stopFollowingLayout(at: viewport)
-                                draggedNodeID = node.id
+                                if draggedNodeID != node.id {
+                                    dragAnchor = CGSize(width: node.position.x - value.startLocation.x,
+                                                        height: node.position.y - value.startLocation.y)
+                                    draggedNodeID = node.id
+                                }
                                 // The gesture sits inside the scaled canvas, so its location is
                                 // already in canvas units. Converting it again with the scale and
                                 // offset threw the note off the screen (found 1 Dec 2026).
-                                viewModel.updateNodePosition(id: node.id, position: value.location)
+                                viewModel.updateNodePosition(id: node.id, position: CGPoint(
+                                    x: value.location.x + dragAnchor.width,
+                                    y: value.location.y + dragAnchor.height))
                             }
                             .onEnded { _ in
                                 draggedNodeID = nil
@@ -280,6 +292,17 @@ struct GraphView: View {
     }
 
     // MARK: - Helpers
+
+    /// A title's size at a font size, as the canvas will draw it.
+    private static func measureLabel(_ text: String, fontSize: CGFloat, semibold: Bool) -> CGSize {
+        #if canImport(UIKit)
+        let font = UIFont.systemFont(ofSize: fontSize, weight: semibold ? .semibold : .regular)
+        #else
+        let font = NSFont.systemFont(ofSize: fontSize, weight: semibold ? .semibold : .regular)
+        #endif
+        let size = (text as NSString).size(withAttributes: [.font: font])
+        return CGSize(width: ceil(size.width), height: ceil(size.height))
+    }
 
     private func nodeSize(for node: GraphNode) -> CGFloat {
         CGFloat(max(24, min(48, 24 + node.linkCount * 6)))

@@ -1,4 +1,5 @@
 import Foundation
+import Combine
 
 @MainActor
 final class DependencyContainer: ObservableObject {
@@ -46,9 +47,19 @@ final class DependencyContainer: ObservableObject {
 
     // MARK: - Subscription
 
-    lazy var subscriptionManager: SubscriptionManager = {
-        SubscriptionManager()
-    }()
+    /// Made with the container rather than on first use, so it reads the current subscription at
+    /// launch, and the container passes its changes on, so the screens that read `entitlement`
+    /// (Sync, Encryption) redraw when it arrives. Made lazily, those screens created it on their
+    /// first draw, drew as free and never redrew: subscribers saw "Haven Pro Required" on every
+    /// launch until they opened the Haven Pro screen (found 1 Dec 2026).
+    let subscriptionManager = SubscriptionManager()
+    private var subscriptionChanges: AnyCancellable?
+
+    init() {
+        subscriptionChanges = subscriptionManager.objectWillChange.sink { [weak self] _ in
+            self?.objectWillChange.send()
+        }
+    }
 
     // MARK: - Import
 
