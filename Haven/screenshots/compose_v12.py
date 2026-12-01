@@ -73,7 +73,7 @@ SIZES = {
                        phone_w=0.80, bezel=0.030, screen_r=0.125, bottom=96, widget_y=0.650),
     "iphone-6.3": dict(W=1206, H=2622, kind="phone", frames=range(1, 10),
                        head_px=92, line_px=46, chip_px=40, text_w=0.86,
-                       phone_w=0.80, bezel=0.030, screen_r=0.125, bottom=88, widget_y=0.592),
+                       phone_w=0.80, bezel=0.030, screen_r=0.125, bottom=88, widget_y=0.630),
     "ipad-13":    dict(W=2064, H=2752, kind="ipad", frames=(1, 3, 4, 5, 9),
                        head_px=124, line_px=60, chip_px=52, text_w=0.80,
                        phone_w=0.80, bezel=0.026, screen_r=0.026, bottom=96),
