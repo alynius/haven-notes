@@ -221,7 +221,7 @@ struct SyncSettingsView: View {
             NavigationLink(value: Route.subscription) {
                 Text("Upgrade to Pro")
                     .font(.havenBody.weight(.semibold))
-                    .foregroundColor(.white)
+                    .foregroundColor(Color.havenOnAccent)
                     .padding(.horizontal, 24)
                     .padding(.vertical, 12)
                     .background(Color.havenAccent)

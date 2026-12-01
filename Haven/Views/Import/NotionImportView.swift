@@ -101,7 +101,7 @@ struct NotionImportView: View {
         } label: {
             Label("Select Notion Export", systemImage: "folder")
                 .font(.body.weight(.semibold))
-                .foregroundColor(.white)
+                .foregroundColor(Color.havenOnPrimary)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, Spacing.md)
                 .background(Color.havenPrimary)
@@ -155,7 +155,7 @@ struct NotionImportView: View {
 
             Button("Done") { dismiss() }
                 .font(.body.weight(.semibold))
-                .foregroundColor(.white)
+                .foregroundColor(Color.havenOnPrimary)
                 .frame(maxWidth: 200)
                 .padding(.vertical, Spacing.md)
                 .background(Color.havenPrimary)
@@ -189,7 +189,7 @@ struct NotionImportView: View {
         HStack(alignment: .top, spacing: Spacing.md) {
             Text(number)
                 .font(.havenCaption.weight(.bold))
-                .foregroundColor(.white)
+                .foregroundColor(Color.havenOnPrimary)
                 .frame(width: 24, height: 24)
                 .background(Color.havenPrimary)
                 .clipShape(Circle())

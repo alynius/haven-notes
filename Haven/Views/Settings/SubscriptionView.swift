@@ -77,7 +77,7 @@ struct SubscriptionView: View {
                                                 if isYearly {
                                                     Text("Best value")
                                                         .font(.caption2.weight(.bold))
-                                                        .foregroundColor(.white)
+                                                        .foregroundColor(Color.havenOnAccent)
                                                         .padding(.horizontal, Spacing.sm)
                                                         .padding(.vertical, Spacing.xxs)
                                                         .background(

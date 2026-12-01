@@ -68,7 +68,7 @@ struct EmptyStateView: View {
                 Button(action: onCreateNote) {
                     Text(ctaLabel)
                         .font(.body.weight(.semibold))
-                        .foregroundColor(.white)
+                        .foregroundColor(Color.havenOnPrimary)
                         .frame(maxWidth: 220)
                         .padding(.vertical, Spacing.md)
                         .background(Color.havenPrimary)
