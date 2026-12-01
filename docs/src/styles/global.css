@@ -3,6 +3,35 @@
 @tailwind utilities;
 
 @layer base {
+  /* Paper and espresso: cream by day, espresso at night (design/brand/brand.md).
+     Every text color is 4.5:1 or better on the background and the surface. */
+  :root {
+    color-scheme: light dark;
+    --c-bg: 244 236 224;            /* #F4ECE0 */
+    --c-surface: 251 246 238;       /* #FBF6EE */
+    --c-elevated: 255 255 255;
+    --c-text-primary: 43 33 24;     /* #2B2118 */
+    --c-text-secondary: 91 74 60;   /* #5B4A3C */
+    --c-accent: 122 92 51;          /* #7A5C33 */
+    --c-accent-hover: 94 70 38;     /* #5E4626 */
+    --c-border: 217 204 184;        /* #D9CCB8 */
+    --c-border-strong: 196 180 156; /* #C4B49C */
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --c-bg: 34 26 19;               /* #221A13 */
+      --c-surface: 46 36 27;          /* #2E241B */
+      --c-elevated: 58 46 35;         /* #3A2E23 */
+      --c-text-primary: 244 236 224;  /* #F4ECE0 */
+      --c-text-secondary: 201 185 166;/* #C9B9A6 */
+      --c-accent: 217 168 102;        /* #D9A866 */
+      --c-accent-hover: 230 188 130;  /* #E6BC82 */
+      --c-border: 74 60 46;           /* #4A3C2E */
+      --c-border-strong: 92 75 58;    /* #5C4B3A */
+    }
+  }
+
   *, *::before, *::after {
     box-sizing: border-box;
   }
@@ -26,12 +55,12 @@
   }
 
   ::selection {
-    background: rgba(160, 133, 94, 0.25);
-    color: #FAF7F3;
+    background: rgb(var(--c-accent) / 0.25);
+    color: rgb(var(--c-text-primary));
   }
 
   :focus-visible {
-    outline: 2px solid #A0855E;
+    outline: 2px solid rgb(var(--c-accent));
     outline-offset: 2px;
     border-radius: 4px;
   }

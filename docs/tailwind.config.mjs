@@ -4,20 +4,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        bg: '#161512',
-        surface: '#1E1B17',
-        elevated: '#252018',
+        // Palette "Paper and espresso" (design/brand/brand.md, owner's pick 30 Nov 2026).
+        // Values live in src/styles/global.css as RGB triplets: cream by day, espresso at night.
+        bg: 'rgb(var(--c-bg) / <alpha-value>)',
+        surface: 'rgb(var(--c-surface) / <alpha-value>)',
+        elevated: 'rgb(var(--c-elevated) / <alpha-value>)',
         text: {
-          primary: '#FAF7F3',
-          secondary: '#A89E94',
+          primary: 'rgb(var(--c-text-primary) / <alpha-value>)',
+          secondary: 'rgb(var(--c-text-secondary) / <alpha-value>)',
         },
         accent: {
-          DEFAULT: '#A0855E',
-          hover: '#B8996A',
+          DEFAULT: 'rgb(var(--c-accent) / <alpha-value>)',
+          hover: 'rgb(var(--c-accent-hover) / <alpha-value>)',
         },
         border: {
-          DEFAULT: 'hsl(30, 8%, 20%)',
-          strong: 'hsl(30, 10%, 28%)',
+          DEFAULT: 'rgb(var(--c-border) / <alpha-value>)',
+          strong: 'rgb(var(--c-border-strong) / <alpha-value>)',
         },
       },
       fontFamily: {
