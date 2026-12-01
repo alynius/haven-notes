@@ -1,0 +1,41 @@
+---
+// The guides hub. Kept out of search (noindex, follow; not in the sitemap) until it lists at least
+// three guides; with one entry it is too thin to rank and would only compete with the guide.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+
+const guides = [
+  {
+    href: '/guides/notion-to-markdown/',
+    title: 'Export Notion to Markdown',
+    summary:
+      'How to export a Notion page, database or whole workspace to Markdown, what the files contain, and how to bring them into Obsidian, Haven or any app.',
+  },
+];
+---
+<BaseLayout
+  title="Guides — Haven Notes"
+  description="Step-by-step guides for moving your notes and working with Markdown, checked against each app's own help pages."
+  currentPath="/guides"
+  noindex
+>
+  <section class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <header class="mb-12">
+        <Eyebrow>Guides</Eyebrow>
+        <h1 class="font-serif text-display mt-4">Guides</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          Step-by-step guides for moving your notes and working with Markdown, checked against each app's own help pages.
+        </p>
+      </header>
+      <ul class="guide-list">
+        {guides.map((g) => (
+          <li>
+            <h2><a href={g.href}>{g.title}</a></h2>
+            <p>{g.summary}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

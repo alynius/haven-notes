@@ -1,0 +1,148 @@
+---
+// Guide: export Notion to Markdown (keyword map, research/2026-11-30-keywords/keyword-page-map.csv:
+// "export notion to markdown", informational). Every step and limit was checked on 2026-12-01
+// against Notion's help page (export-your-content), Obsidian's help page (import/notion) and
+// Haven's own importer (Haven/Services/Import/NotionImporter.swift). Re-check them in the content
+// refresh (ops/refresh.json); Notion moves its menus now and then.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+
+const url = 'https://havennotes.app/guides/notion-to-markdown/';
+const checked = '1 December 2026';
+const title = 'Export Notion to Markdown';
+const description =
+  'How to export a Notion page, database or whole workspace to Markdown, what the files contain, and how to bring them into Obsidian, Haven or any app.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const notionHelp = 'https://www.notion.com/help/export-your-content';
+const obsidianHelp = 'https://obsidian.md/help/import/notion';
+
+const article = {
+  '@type': 'Article',
+  '@id': `${url}#article`,
+  headline: title,
+  description,
+  url,
+  mainEntityOfPage: url,
+  inLanguage: 'en',
+  datePublished: '2026-12-01',
+  dateModified: '2026-12-01',
+  author: { '@id': 'https://havennotes.app/about/#david-petersson' },
+  publisher: { '@id': 'https://havennotes.app/#organization' },
+  isPartOf: { '@id': 'https://havennotes.app/#website' },
+};
+const breadcrumbs = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://havennotes.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://havennotes.app/guides/' },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+};
+---
+<BaseLayout
+  title="Export Notion to Markdown: Pages, Databases and Workspace"
+  description={description}
+  currentPath="/guides/notion-to-markdown"
+  ogType="article"
+  extraSchema={[article, breadcrumbs]}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Guide</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          Notion can save any page, database or whole workspace as Markdown files that open in almost any notes app or text editor. This guide shows each export, what the files look like, and how to bring them into Obsidian, Haven or another app.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against <a href={notionHelp}>Notion's</a> and <a href={obsidianHelp}>Obsidian's</a> help pages on <time datetime="2026-12-01">{checked}</time>.
+        </p>
+      </header>
+
+      <h2 id="which-export">Which export do you need?</h2>
+      <ul>
+        <li>For a copy you can open anywhere, or a move to an app that reads Markdown files (Haven, iA Writer, any text editor), use Notion's Markdown &amp; CSV export, below.</li>
+        <li>For a move to Obsidian, skip the Markdown export. Obsidian's Importer plugin reads your workspace through Notion's API or from Notion's HTML export, and Obsidian's own guide warns that the Markdown export leaves data out. See <a href="#obsidian">Moving to Obsidian</a>.</li>
+        <li>For a backup, any of the exports below works. Keep the ZIP file as it is.</li>
+      </ul>
+
+      <h2 id="page">Export one page</h2>
+      <p>On a computer, in the Notion app or a browser:</p>
+      <ol>
+        <li>Open the page and click ••• at the top right.</li>
+        <li>Click Export.</li>
+        <li>Under Export format, choose Markdown &amp; CSV.</li>
+        <li>Turn on Include subpages if you want the pages inside this one too.</li>
+        <li>Click Export and save the ZIP file.</li>
+      </ol>
+      <p>On a phone, tap •••, then Export, choose Markdown &amp; CSV and tap Export. The share sheet opens with the file, and Notion also emails you a download link.</p>
+
+      <h2 id="database">Export a database</h2>
+      <p>A full-page database exports as a CSV file with one row per entry, plus a Markdown file for each entry's page. The CSV opens in Numbers, Excel or Google Sheets.</p>
+      <p>Notion exports one view at a time, either the current view or the default view. You can't export every view at once.</p>
+
+      <h2 id="workspace">Export your whole workspace</h2>
+      <p>This works on a computer or in a browser, not in the phone app.</p>
+      <ol>
+        <li>Open Settings in the sidebar.</li>
+        <li>Under Workspace, choose General.</li>
+        <li>Choose Export all workspace content, and pick Markdown &amp; CSV as the format.</li>
+      </ol>
+      <p>Notion emails you a download link that works for 7 days. A large workspace can take up to 30 hours to export. If you own the workspace, the export includes every teamspace, but not other people's private pages. Very large exports can arrive as a ZIP that holds more ZIP files (Part-1, Part-2 and so on).</p>
+
+      <h2 id="whats-inside">What's in the export</h2>
+      <p>Unzip the file and you'll find:</p>
+      <ul>
+        <li>One Markdown file per page. Each file name ends with a 32-character ID, so a page called Trip plan becomes something like <code>Trip plan 3f2a9c…e81.md</code>.</li>
+        <li>Links between pages that point to those exact file names, with spaces written as <code>%20</code>.</li>
+        <li>A CSV file for each database, next to a folder of its entries.</li>
+        <li>Images and attachments, in folders next to the pages that use them.</li>
+        <li>Callouts written as HTML, because Markdown has no callout block.</li>
+      </ul>
+      <p>On Windows, File Explorer can fail to open the ZIP when the folder and file names add up to more than 260 characters. Turn off Create folders for subpages when you export, or unzip the file with 7-Zip.</p>
+
+      <h2 id="tidying">Tidying the files</h2>
+      <p>Keep the ZIP you downloaded and work on a copy.</p>
+      <p>The links between pages point at the file names, IDs included, so renaming files by hand breaks them. If you want clean names, use a tool that renames the files and rewrites the links together, and check a few pages afterwards. If your next app cleans up the names when it imports, as Obsidian's Importer and Haven do, leave the files alone.</p>
+
+      <h2 id="obsidian">Moving to Obsidian</h2>
+      <p>Install Obsidian's official Importer plugin and pick one of its two routes:</p>
+      <ul>
+        <li>Notion (API) connects to your workspace with a Notion integration token and keeps your databases, which become Obsidian Bases. Obsidian recommends this route.</li>
+        <li>Notion (.zip) reads Notion's HTML export of the whole workspace, made with Include everything and Create folders for subpages turned on. It doesn't keep databases, but it needs no token and works offline.</li>
+      </ul>
+      <p>Obsidian's <a href={obsidianHelp}>Import from Notion</a> page has the full steps.</p>
+
+      <h2 id="haven">Moving to Haven</h2>
+      <p>Haven on iPhone and iPad reads the Markdown files from Notion's Markdown &amp; CSV export.</p>
+      <ol>
+        <li>Unzip the export. In the Files app, tap the ZIP file once.</li>
+        <li>In Haven, open Settings, then Import from Notion, and tap Select Notion Export.</li>
+        <li>Choose the unzipped folder, or pick single Markdown files.</li>
+      </ol>
+      <p>Every Markdown page becomes a note, titled without the Notion ID, and links back to notion.so become plain text.</p>
+      <p>Some things don't come across yet: database tables (the CSV files), images and attachments, and your folders, so every note lands in All Notes. Links between your pages stay as ordinary Markdown links rather than Haven's <code>[[wiki links]]</code>, so you may want to relink the notes you use most.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Haven Notes on the App Store</a> · <a href="/compare/">How Haven compares with Notion and Obsidian</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Can I export Notion to Markdown on my phone?</h3>
+      <p>Yes, one page at a time: •••, Export, Markdown &amp; CSV. Exporting the whole workspace needs a computer or a browser.</p>
+
+      <h3>Can I put the export back into Notion later?</h3>
+      <p>Notion says you can't instantly recreate a workspace by uploading its export. Keep your Notion workspace until you've checked the new setup.</p>
+
+      <h3>Are comments included?</h3>
+      <p>Notion's help mentions exporting comments only for the HTML export.</p>
+
+      <h3>Why does every file name end in letters and numbers?</h3>
+      <p>That's the page's ID in Notion. It keeps two pages with the same title apart, and the links between pages use it.</p>
+    </div>
+  </article>
+</BaseLayout>
