@@ -1,0 +1,145 @@
+---
+// Notion alternatives that work offline (keyword map: "notion alternative offline", commercial).
+// Notion's offline facts come from its help pages and release notes linked below; other apps'
+// facts live in src/data/apps.ts. All checked 1 Dec 2026.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import AppFacts from '../../components/AppFacts.astro';
+import { CHECKED, factsFor, type FactKey } from '../../data/apps';
+
+const url = 'https://havennotes.app/alternatives/notion/';
+const title = 'Notion alternatives that work offline';
+const description =
+  "Notion works offline only for pages you download. Seven apps that work fully offline, with prices, databases and encryption compared.";
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const keys: FactKey[] = ['price', 'offline', 'databases', 'encryption', 'ai', 'platforms'];
+
+const notion = {
+  release: 'https://www.notion.com/releases/2025-08-19',
+  offline: 'https://www.notion.com/help/use-pages-offline',
+  offlineGuide: 'https://www.notion.com/help/guides/working-offline-in-notion-everything-you-need-to-know',
+  pricing: 'https://www.notion.com/pricing',
+  security: 'https://www.notion.com/security',
+};
+const hn = 'https://news.ycombinator.com/item?id=44954665';
+const anytwo = 'https://community.anytype.io/t/anytwo-and-the-future-of-anytype/31235';
+
+const article = {
+  '@type': 'Article',
+  '@id': `${url}#article`,
+  headline: title,
+  description,
+  url,
+  mainEntityOfPage: url,
+  image: { '@type': 'ImageObject', url: 'https://havennotes.app/og-image.png', width: 1200, height: 630 },
+  inLanguage: 'en',
+  datePublished: CHECKED.iso,
+  dateModified: CHECKED.iso,
+  author: { '@id': 'https://havennotes.app/about/#david-petersson' },
+  publisher: { '@id': 'https://havennotes.app/#organization' },
+  isPartOf: { '@id': 'https://havennotes.app/#website' },
+};
+const breadcrumbs = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://havennotes.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Alternatives', item: 'https://havennotes.app/alternatives/' },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+};
+---
+<BaseLayout
+  title="Notion Alternatives That Work Offline: 7 Apps Compared"
+  description={description}
+  currentPath="/alternatives/notion"
+  ogType="article"
+  extraSchema={[article, breadcrumbs]}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/alternatives/">Alternatives</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Alternatives</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          Notion has worked offline since August 2025, but only for pages you've downloaded to that device, and a database comes with just its first 50 rows. If you want an app that keeps everything on the device, Obsidian, Anytype and AFFiNE come closest to Notion's databases, while Apple Notes, Notesnook and Haven are simpler notebooks that never need a connection.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against Notion's help pages and each app's own site and App Store page on <time datetime={CHECKED.iso}>{CHECKED.text}</time>. Haven is the app this site is for; it gets the same treatment as the others.
+        </p>
+      </header>
+
+      <h2 id="notion-offline">How Notion's offline mode works</h2>
+      <p>Notion added offline mode to its desktop and mobile apps on 19 August 2025 (<a href={notion.release}>release notes</a>). It doesn't work in a browser. From <a href={notion.offline}>Notion's help page</a>:</p>
+      <ul>
+        <li>You make a page available offline from its ••• menu, one device at a time. Subpages aren't included.</li>
+        <li>On paid plans, Notion also downloads your recent and favourite pages for you. On the free plan you pick each page.</li>
+        <li>A database downloads only the first 50 rows of its first view.</li>
+        <li>Embeds, AI blocks, forms, buttons and sharing don't work offline (<a href={notion.offlineGuide}>Notion's guide</a>).</li>
+      </ul>
+      <p>Everything else stays on Notion's servers. Notion encrypts your data in transit and at rest, but not end to end (<a href={notion.security}>security page</a>), and you need an account to use it. Plus costs $10 a month billed yearly, and Notion AI in full needs Business at $20 a month billed yearly (<a href={notion.pricing}>pricing</a>).</p>
+
+      <h2 id="why">Why people want a local alternative</h2>
+      <p>When Notion launched offline mode, the <a href={hn}>Hacker News discussion</a> came back to the same points: work lost during outages, the speed of an app that reads from the device, and wanting notes as plain files that no company can lock away. Offline mode helps with the first. The others need a different app.</p>
+
+      <h2 id="apps">The alternatives</h2>
+
+      <h3 id="obsidian">Obsidian</h3>
+      <AppFacts facts={factsFor('obsidian', keys)} />
+      <p>Obsidian keeps every note as a Markdown file on your device, so it works offline by design. Its built-in Bases feature gives you database views over your notes: tables, cards, lists, kanban boards and maps. It runs on every desktop and phone, but not in a browser.</p>
+      <p>Pick Obsidian if you want databases and plain files, and don't mind setting things up.</p>
+
+      <h3 id="anytype">Anytype</h3>
+      <AppFacts facts={factsFor('anytype', keys)} />
+      <p>Anytype is the closest to Notion in feel: pages built from blocks, objects with properties, and views as grids, boards, calendars and galleries. It's local-first and end-to-end encrypted, and you can create an account with no connection at all.</p>
+      <p>One caution: in September 2026 its makers announced a successor, Anytwo, that will need a migration, and said work on Anytype will slow down (<a href={anytwo}>announcement</a>). Pick Anytype if you want Notion's structure without the cloud, and are fine moving again later.</p>
+
+      <h3 id="affine">AFFiNE</h3>
+      <AppFacts facts={factsFor('affine', keys)} />
+      <p>AFFiNE mixes documents, whiteboards and databases. Its desktop app keeps your work on your computer and runs without an account; the cloud is optional. It isn't end-to-end encrypted yet.</p>
+      <p>Pick AFFiNE if you use Notion on a computer and want docs and boards in one local app.</p>
+
+      <h3 id="craft">Craft</h3>
+      <AppFacts facts={factsFor('craft', keys)} />
+      <p>Craft keeps every document on your Mac, iPhone and iPad, so it works offline there, and its collections give you tables, galleries and boards. Your documents also sync to Craft's cloud, which isn't end-to-end encrypted.</p>
+      <p>Pick Craft for good-looking documents on Apple devices.</p>
+
+      <h3 id="notesnook">Notesnook</h3>
+      <AppFacts facts={factsFor('notesnook', keys)} />
+      <p>Notesnook saves each note on your device first and encrypts it before it syncs. It's open source and you can host the sync server yourself. There are no databases; tables live inside notes.</p>
+      <p>Pick Notesnook if privacy is why you're leaving Notion.</p>
+
+      <h3 id="apple-notes">Apple Notes</h3>
+      <AppFacts facts={factsFor('applenotes', keys)} />
+      <p>Apple Notes is already on your iPhone. Notes in the “On My iPhone” account never leave the device; iCloud notes sync to your other Apple devices. Since iOS 26 it can import Markdown, so pages from a Notion export can come across.</p>
+      <p>Pick Apple Notes for simple notes and lists if you don't need databases.</p>
+
+      <h3 id="haven">Haven Notes</h3>
+      <AppFacts facts={factsFor('haven', keys)} />
+      <p>Haven is a Markdown notes app for iPhone, iPad and Mac. Notes live on the device, so it works the same with or without a connection, and it never asks you to sign in. You link notes with <code>[[wiki links]]</code> and see them as a graph. It has no databases, no team sharing and no AI.</p>
+      <p>Pick Haven if you used Notion as a private notebook and want it on your phone, offline, without an account.</p>
+
+      <h2 id="moving">Moving out of Notion</h2>
+      <p>Notion exports pages, databases and whole workspaces as Markdown and CSV files. The guide on <a href="/guides/notion-to-markdown/">how to export Notion to Markdown</a> covers each export, what the files look like, and how to bring them into Obsidian or Haven. Haven reads the Markdown pages of the export straight from its Import from Notion screen; database tables don't come across.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Does Notion work offline now?</h3>
+      <p>Partly. Since August 2025 the desktop and mobile apps open pages you've made available offline, plus recent and favourite pages on paid plans. Anything else needs a connection, and databases bring only their first 50 rows.</p>
+
+      <h3>Which offline alternative has databases like Notion?</h3>
+      <p>Anytype and AFFiNE are closest, with Obsidian's Bases next. Craft has collections but stores your documents in its cloud as well.</p>
+
+      <h3>Is there a free local alternative to Notion?</h3>
+      <p>Obsidian, Anytype, AFFiNE, Notesnook, Apple Notes and Haven all have free plans that work offline. Their paid plans add sync, more storage or more features.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

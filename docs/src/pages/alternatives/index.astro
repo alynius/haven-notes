@@ -1,0 +1,58 @@
+---
+// The alternatives hub, so /alternatives/ (the breadcrumb on each alternatives page) is a real page.
+// Kept out of search (noindex, follow; not in the sitemap): /compare/ is the indexed hub for these
+// pages, and a list of four links would only compete with it.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+
+const pages = [
+  {
+    href: '/alternatives/obsidian/',
+    title: 'Obsidian alternatives for iPhone',
+    summary: 'Six iPhone apps to use instead of Obsidian.',
+  },
+  {
+    href: '/alternatives/notion/',
+    title: 'Notion alternatives that work offline',
+    summary: "How Notion's offline mode works, and seven apps that work fully offline.",
+  },
+  {
+    href: '/alternatives/apple-notes/',
+    title: 'Apple Notes alternatives for iPhone',
+    summary: 'When Apple Notes is not enough: apps with Markdown and backlinks, apps for Windows and Android, and apps that encrypt every note before it syncs.',
+  },
+  {
+    href: '/alternatives/bear/',
+    title: 'Bear notes alternatives',
+    summary: "What changed with Bear Pro's price, and seven alternatives, free ones included.",
+  },
+];
+---
+<BaseLayout
+  title="Notes App Alternatives | Haven Notes"
+  description="Alternatives to Obsidian, Notion, Apple Notes and Bear, with each app's price, storage, links, encryption and AI checked against its own site."
+  currentPath="/alternatives"
+  noindex
+>
+  <section class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <header class="mb-12">
+        <Eyebrow>Alternatives</Eyebrow>
+        <h1 class="font-serif text-display mt-4">Alternatives</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          Alternatives to four notes apps people often leave, with each app's price, storage, links, encryption and AI checked against its own site. For Haven side by side with all four, see the <a href="/compare/">comparison</a>.
+        </p>
+      </header>
+      <ul class="guide-list">
+        {pages.map((g) => (
+          <li>
+            <h2><a href={g.href}>{g.title}</a></h2>
+            <p>{g.summary}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <AppCta />
+</BaseLayout>

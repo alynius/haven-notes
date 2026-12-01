@@ -1,0 +1,143 @@
+---
+// Obsidian alternatives for iPhone (keyword map, research/2026-11-30-keywords/keyword-page-map.csv:
+// "obsidian alternative iphone", commercial). Facts about each app live in src/data/apps.ts;
+// the reasons people switch come from the Obsidian forum threads linked below (read 1 Dec 2026).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import AppFacts from '../../components/AppFacts.astro';
+import { CHECKED, factsFor, type FactKey } from '../../data/apps';
+
+const url = 'https://havennotes.app/alternatives/obsidian/';
+const title = 'Obsidian alternatives for iPhone';
+const description =
+  'Six iPhone notes apps to use instead of Obsidian, with prices, where your notes live, links, encryption and AI, checked against each app.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const keys: FactKey[] = ['price', 'storage', 'links', 'encryption', 'ai', 'platforms'];
+
+const forum = {
+  wakeup: 'https://forum.obsidian.md/t/extremely-slow-ios-app-wakeup/108392',
+  startup: 'https://forum.obsidian.md/t/ios-startup-time-is-slower-than-reported-by-obsidian/113900',
+  mobile: 'https://forum.obsidian.md/t/mobile-problem-how-about-you/103069',
+  icloud: 'https://forum.obsidian.md/t/ios-your-icloud-vault-was-not-detected/115862',
+};
+const obsidianSync = 'https://obsidian.md/sync';
+const obsidianSyncHelp = 'https://obsidian.md/help/Getting+started/Sync+your+notes+across+devices';
+
+const article = {
+  '@type': 'Article',
+  '@id': `${url}#article`,
+  headline: title,
+  description,
+  url,
+  mainEntityOfPage: url,
+  image: { '@type': 'ImageObject', url: 'https://havennotes.app/og-image.png', width: 1200, height: 630 },
+  inLanguage: 'en',
+  datePublished: CHECKED.iso,
+  dateModified: CHECKED.iso,
+  author: { '@id': 'https://havennotes.app/about/#david-petersson' },
+  publisher: { '@id': 'https://havennotes.app/#organization' },
+  isPartOf: { '@id': 'https://havennotes.app/#website' },
+};
+const breadcrumbs = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://havennotes.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Alternatives', item: 'https://havennotes.app/alternatives/' },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+};
+---
+<BaseLayout
+  title="Obsidian Alternatives for iPhone: 6 Apps Compared"
+  description={description}
+  currentPath="/alternatives/obsidian"
+  ogType="article"
+  extraSchema={[article, breadcrumbs]}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/alternatives/">Alternatives</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Alternatives</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          If Obsidian feels slow or fiddly on your iPhone, Bear is the most polished swap, iA Writer and NotePlan keep your notes as plain Markdown files, Notesnook encrypts everything, Apple Notes is free and already installed, and Haven gives you linked notes and a graph with nothing to set up. Each one is below, with what it costs and what you give up.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Prices and features checked against each app's own site and App Store page on <time datetime={CHECKED.iso}>{CHECKED.text}</time>. Haven is the app this site is for; it gets the same treatment as the others.
+        </p>
+      </header>
+
+      <h2 id="why">Why people look for something else</h2>
+      <p>Obsidian is a desktop app first. On a phone, the complaints in its own forum come back to a few things:</p>
+      <ul>
+        <li>It takes a second or more to come back after the app has been in the background (<a href={forum.wakeup}>thread</a>), and about two seconds to start (<a href={forum.startup}>thread</a>).</li>
+        <li>The app reloads now and then, and some plugins don't run on mobile at all (<a href={forum.mobile}>thread</a>).</li>
+        <li>On iPhone, a vault syncs only through iCloud Drive or Obsidian Sync, and an iCloud vault sometimes goes missing (<a href={forum.icloud}>thread</a>).</li>
+      </ul>
+      <p>If those are your reasons, it's worth trying the fixes below before you move. If you want an app made for the phone, skip to <a href="#apps">the alternatives</a>.</p>
+
+      <h2 id="stay">Before you switch</h2>
+      <p>Obsidian's own advice for iPhone is to keep the vault in the Obsidian folder in iCloud Drive or use Obsidian Sync, and never both at once (<a href={obsidianSyncHelp}>Obsidian help</a>). Dropbox, Google Drive and Syncthing aren't supported on iOS. <a href={obsidianSync}>Obsidian Sync</a> costs $4 a month billed yearly and is end-to-end encrypted, and in a reply to an App Store review the developer recommends it over iCloud.</p>
+      <p>What you keep by staying: plain files you can open anywhere, Windows, Android and Linux apps, and thousands of community plugins. None of the apps below has all three.</p>
+
+      <h2 id="apps">The alternatives</h2>
+
+      <h3 id="haven">Haven Notes</h3>
+      <AppFacts facts={factsFor('haven', keys)} />
+      <p>Haven is a Markdown notes app for iPhone, iPad and Mac with the parts of Obsidian most people use on a phone: <code>[[wiki links]]</code>, backlinks, a graph of linked notes, daily notes and tags. There are no plugins or vault settings, so it opens straight into your notes. It has no AI and no account.</p>
+      <p>What you give up: notes live in Haven's database rather than as files in a folder, there's no Windows or Android app, and syncing between devices needs Haven Pro and a server you run yourself. Pick Haven if you want the linked-notes idea on Apple devices without the setup.</p>
+
+      <h3 id="bear">Bear</h3>
+      <AppFacts facts={factsFor('bear', keys)} />
+      <p>Bear is the most polished Markdown notes app for Apple devices, with <code>[[wiki links]]</code>, backlinks and nested tags. Bear Pro adds iCloud sync and, since November 2026, Bear Web, so you can reach your notes from a browser on any computer.</p>
+      <p>What you give up: there's no graph, notes sit in Bear's database, and sync is iCloud only. Pick Bear if you want iCloud sync with no setup and a well-made editor.</p>
+
+      <h3 id="ia-writer">iA Writer</h3>
+      <AppFacts facts={factsFor('iawriter', keys)} />
+      <p>iA Writer works on plain Markdown files where they are, in iCloud Drive, Dropbox or a folder on the device. It's a writing app more than a notes app: a clean editor, <code>[[wiki links]]</code>, no backlinks, and you pay once.</p>
+      <p>Pick iA Writer if you mostly write long pieces and want to keep plain files.</p>
+
+      <h3 id="noteplan">NotePlan</h3>
+      <AppFacts facts={factsFor('noteplan', keys)} />
+      <p>NotePlan joins Markdown notes with a calendar and tasks, keeps notes as Markdown files, and has <code>[[wiki links]]</code> and backlinks. It's the most expensive app here and has no free plan.</p>
+      <p>Pick NotePlan if your notes and your day planning belong together.</p>
+
+      <h3 id="notesnook">Notesnook</h3>
+      <AppFacts facts={factsFor('notesnook', keys)} />
+      <p>Notesnook encrypts every note on your device before it syncs, is open source, and lets you host the sync server yourself. Its editor is rich text rather than Markdown, though it imports and exports Markdown files.</p>
+      <p>Pick Notesnook if encrypted sync across every platform matters more than writing in Markdown.</p>
+
+      <h3 id="apple-notes">Apple Notes</h3>
+      <AppFacts facts={factsFor('applenotes', keys)} />
+      <p>Apple Notes is free, quick and syncs through iCloud with no setup. Since iOS 17 you can link one note to another, and since iOS 26 it exports a note as Markdown. You can't write in Markdown, though, and there are no backlinks.</p>
+      <p>Pick Apple Notes for lists, quick capture and scans rather than a web of linked notes.</p>
+
+      <h3 id="also">Also looked at</h3>
+      <p>Logseq's App Store app hasn't been updated since April 2024; its new version is still in invite-only testing on iPhone. Craft is a good-looking document editor, but notes live in its cloud and aren't end-to-end encrypted. Joplin needs community plugins for backlinks.</p>
+
+      <h2 id="moving">Moving your notes</h2>
+      <p>An Obsidian vault is a folder of Markdown files, so any app that reads Markdown can take it. iA Writer can work on the files where they are. Bear imports a whole folder of Markdown files, and Notesnook has an importer for Obsidian vaults.</p>
+      <p>Haven imports them too. On iPhone or iPad, open Settings, then Import from Notion, and choose your vault folder: the importer reads any Markdown files, not only Notion's, and skips Obsidian's hidden settings folder. Each file becomes a note titled with its file name, so <code>[[links]]</code> between notes keep working, because Haven matches a link to the note with that title. Links with a folder path or a heading (<code>[[Folder/Note]]</code>, <code>[[Note#Heading]]</code>), embedded images and your folders don't come across.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Is there a free Obsidian alternative for iPhone?</h3>
+      <p>Apple Notes is free, and so is Notesnook's basic plan, sync included. Haven and Bear are free on one device and charge for sync. Obsidian itself is free too: only Sync and Publish cost money.</p>
+
+      <h3>Which alternatives keep notes as plain Markdown files?</h3>
+      <p>iA Writer and NotePlan. Haven, Bear and Notesnook keep notes in their own storage and import Markdown files.</p>
+
+      <h3>Which ones have a graph view like Obsidian?</h3>
+      <p>Haven draws a graph of linked notes like Obsidian's. Bear, NotePlan and Notesnook show backlinks instead.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

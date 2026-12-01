@@ -1,0 +1,136 @@
+---
+// Apple Notes alternatives for iPhone (keyword map: "apple notes alternative iphone", commercial).
+// Apple Notes facts come from Apple Support pages linked below; other apps' facts live in
+// src/data/apps.ts. Checked 1 Dec 2026.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import AppFacts from '../../components/AppFacts.astro';
+import { CHECKED, factsFor, type FactKey } from '../../data/apps';
+
+const url = 'https://havennotes.app/alternatives/apple-notes/';
+const title = 'Apple Notes alternatives for iPhone';
+const description =
+  'Six iPhone notes apps for when Apple Notes is not enough: Markdown, backlinks, Windows and Android, or encryption. Prices and trade-offs compared.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const keys: FactKey[] = ['price', 'storage', 'links', 'encryption', 'ai', 'platforms'];
+
+const apple = {
+  links: 'https://support.apple.com/guide/iphone/add-links-iph908d1558b/ios',
+  importMd: 'https://support.apple.com/en-us/102223',
+  adp: 'https://support.apple.com/en-us/102651',
+  windows: 'https://support.apple.com/guide/icloud-windows/icwd3c1cca5e/icloud',
+};
+const hn = 'https://news.ycombinator.com/item?id=44191558';
+
+const article = {
+  '@type': 'Article',
+  '@id': `${url}#article`,
+  headline: title,
+  description,
+  url,
+  mainEntityOfPage: url,
+  image: { '@type': 'ImageObject', url: 'https://havennotes.app/og-image.png', width: 1200, height: 630 },
+  inLanguage: 'en',
+  datePublished: CHECKED.iso,
+  dateModified: CHECKED.iso,
+  author: { '@id': 'https://havennotes.app/about/#david-petersson' },
+  publisher: { '@id': 'https://havennotes.app/#organization' },
+  isPartOf: { '@id': 'https://havennotes.app/#website' },
+};
+const breadcrumbs = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://havennotes.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Alternatives', item: 'https://havennotes.app/alternatives/' },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+};
+---
+<BaseLayout
+  title="Apple Notes Alternatives for iPhone: 6 Apps Compared"
+  description={description}
+  currentPath="/alternatives/apple-notes"
+  ogType="article"
+  extraSchema={[article, breadcrumbs]}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/alternatives/">Alternatives</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Alternatives</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          Which Apple Notes alternative suits you depends on what Apple Notes is missing for you. For writing in Markdown with backlinks, look at Bear, Obsidian or Haven. For Windows and Android, Obsidian, Notesnook or UpNote. For every note encrypted without changing iCloud settings, Notesnook. Each one is below with its price and what you give up.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against Apple Support and each app's own site and App Store page on <time datetime={CHECKED.iso}>{CHECKED.text}</time>. Haven is the app this site is for; it gets the same treatment as the others.
+        </p>
+      </header>
+
+      <h2 id="limits">Where Apple Notes stops</h2>
+      <p>Apple Notes is free, fast and syncs through iCloud without a thought. For many people that's the whole job. These are the limits that send people elsewhere:</p>
+      <ul>
+        <li>You can't write in Markdown. Since iOS 26 Notes imports Markdown files, but it turns them into rich text (<a href={apple.importMd}>Apple Support</a>).</li>
+        <li>You can link one note to another by typing <code>&gt;&gt;</code>, but there are no backlinks, so a note doesn't show what links to it (<a href={apple.links}>Apple Support</a>).</li>
+        <li>Apple's guides describe exporting one note at a time, and no way to export a folder or all your notes from the iPhone. People with large libraries mention this, along with Notes slowing down (<a href={hn}>Hacker News</a>).</li>
+        <li>There's no Notes app for Windows or Android. On a PC you can only use iCloud.com in a browser (<a href={apple.windows}>Apple Support</a>).</li>
+        <li>iCloud notes are end-to-end encrypted only if you turn on Advanced Data Protection for your whole iCloud account (<a href={apple.adp}>Apple Support</a>). Locked notes are encrypted either way.</li>
+      </ul>
+
+      <h2 id="apps">The alternatives</h2>
+
+      <h3 id="haven">Haven Notes</h3>
+      <AppFacts facts={factsFor('haven', keys)} />
+      <p>Haven is for notes that you link and come back to. You write in Markdown, link notes with <code>[[wiki links]]</code>, see what links back to each note, and view your notes as a graph. It has daily notes and tags, a Face ID lock, no AI and no account.</p>
+      <p>What you give up: iCloud sync (Haven Pro syncs through a server you run yourself), drawings, scans and shared notes, and any app outside Apple devices. Pick Haven if your notes are writing you build on.</p>
+
+      <h3 id="bear">Bear</h3>
+      <AppFacts facts={factsFor('bear', keys)} />
+      <p>Bear is the nearest step up from Apple Notes: it syncs through iCloud with no setup and adds Markdown, <code>[[wiki links]]</code>, backlinks and nested tags. With Pro you also get Bear Web, so your notes open in a browser on Windows.</p>
+      <p>Pick Bear if you want Markdown and links but iCloud sync as easy as Apple's.</p>
+
+      <h3 id="obsidian">Obsidian</h3>
+      <AppFacts facts={factsFor('obsidian', keys)} />
+      <p>Obsidian keeps your notes as Markdown files and runs on every system, Windows and Android included. It has backlinks, a graph and thousands of plugins, and takes more setting up than any other app here.</p>
+      <p>Pick Obsidian if you use a PC or an Android phone as well as an iPhone.</p>
+
+      <h3 id="notesnook">Notesnook</h3>
+      <AppFacts facts={factsFor('notesnook', keys)} />
+      <p>Notesnook encrypts every note before it syncs, on every plan, and runs on every system and in a browser. Like Apple Notes, its editor is rich text rather than Markdown.</p>
+      <p>Pick Notesnook if privacy and Windows or Android matter more than Markdown.</p>
+
+      <h3 id="upnote">UpNote</h3>
+      <AppFacts facts={factsFor('upnote', keys)} />
+      <p>UpNote is a simple notes app on every system, with <code>[[wiki links]]</code> and backlinks, and a $39.99 lifetime licence. The free plan stops at 50 notes, and notes aren't end-to-end encrypted.</p>
+      <p>Pick UpNote for an Apple Notes-style app that also runs on Windows and Android.</p>
+
+      <h3 id="craft">Craft</h3>
+      <AppFacts facts={factsFor('craft', keys)} />
+      <p>Craft makes polished documents with links, backlinks and collections, on Apple devices, Windows, Android and the web. Documents sync through Craft's cloud and aren't end-to-end encrypted, and it has a built-in AI assistant.</p>
+      <p>Pick Craft for notes that look like finished documents.</p>
+
+      <h2 id="moving">Moving your notes out of Apple Notes</h2>
+      <p>Apple Notes exports one note at a time as Markdown on iPhone, iPad and Mac. To move all your notes at once, you need a Mac. The guide on <a href="/guides/apple-notes-to-markdown/">how to export Apple Notes to Markdown</a> covers both ways and what to check afterwards.</p>
+      <p>Haven takes the exported files from Settings, then Import from Notion: the importer reads any Markdown files, not only Notion's. Each file becomes a note titled with its file name. Images and folders don't come across yet.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Is there an Apple Notes alternative that works on Windows?</h3>
+      <p>Obsidian, Notesnook, UpNote and Craft all have Windows apps. Bear works in a browser on Windows through Bear Web, with Pro.</p>
+
+      <h3>Can Apple Notes do Markdown now?</h3>
+      <p>It can import and export Markdown files since iOS 26 and macOS 26, but you can't write in Markdown: imported files become rich text.</p>
+
+      <h3>Which alternative is most private?</h3>
+      <p>Notesnook and Standard Notes encrypt every note before it syncs. Haven keeps notes on your device and encrypts them before they sync with Pro. Apple Notes can match them for iCloud notes if you turn on Advanced Data Protection, where Apple offers it.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

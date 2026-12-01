@@ -9,6 +9,12 @@
 - [Compare](https://havennotes.app/compare/): Haven next to Notion, Bear and Obsidian
 - [About](https://havennotes.app/about/): who makes Haven (David Petersson, in Sweden) and why it exists
 - [Export Notion to Markdown](https://havennotes.app/guides/notion-to-markdown/): exporting a Notion page, database or workspace to Markdown, and bringing it into Obsidian, Haven or any app
+- [Export Apple Notes to Markdown](https://havennotes.app/guides/apple-notes-to-markdown/): exporting one note or every note as Markdown on iPhone, iPad and Mac
+- [Obsidian alternatives for iPhone](https://havennotes.app/alternatives/obsidian/): six iPhone notes apps compared with Obsidian
+- [Notion alternatives that work offline](https://havennotes.app/alternatives/notion/): how Notion's offline mode works, and apps that keep everything on the device
+- [Apple Notes alternatives for iPhone](https://havennotes.app/alternatives/apple-notes/): apps for Markdown, backlinks, Windows and Android, or encryption
+- [Bear notes alternatives](https://havennotes.app/alternatives/bear/): Bear Pro's new price, and alternatives free and paid
+- [Notes apps without AI](https://havennotes.app/no-ai-notes-app/): apps with no AI built in, and how to turn AI off in others
 - [Changelog](https://havennotes.app/changelog/): what changed in each version
 - [Support](https://havennotes.app/support/): help and contact
 - [Privacy](https://havennotes.app/privacy/): what Haven collects (nothing about your notes)

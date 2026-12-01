@@ -4,7 +4,7 @@ import Eyebrow from '../components/Eyebrow.astro';
 import Button from '../components/Button.astro';
 
 const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
-const checked = '29 November 2026';
+const checked = '1 December 2026';
 
 // Facts about other apps come from their own sites, App Store pages and release notes,
 // checked on the date above. Re-check them at each review in ops/refresh.json.
@@ -18,11 +18,11 @@ const rows = [
   { feature: 'End-to-end encryption', cells: ['Optional, before sync (Pro)', 'No', 'Single notes you lock (Pro)', 'With Advanced Data Protection turned on', 'With Obsidian Sync (paid)'] },
   { feature: 'Sync between devices', cells: ['Through a server you run (Pro)', 'Notion’s servers', 'iCloud (Pro)', 'iCloud', 'Obsidian Sync, or your own file sync'] },
   { feature: 'AI built in', cells: ['None', 'Notion AI (full use on the Business plan)', 'None built in; an optional Claude connector', 'Apple Intelligence Writing Tools', 'None built in; community plugins'] },
-  { feature: 'Platforms', cells: ['iPhone, iPad, Mac', 'All, plus the web', 'iPhone, iPad, Mac', 'Apple devices, iCloud.com', 'All desktop and mobile'] },
-  { feature: 'Price', cells: ['Free; Pro $1.99 a month or $19.99 a year', 'Free; Plus from $10 a month', 'Free; Pro $2.99 a month or $29.99 a year', 'Free', 'Free; Sync from $4 a month, billed yearly'] },
+  { feature: 'Platforms', cells: ['iPhone, iPad, Mac', 'All, plus the web', 'iPhone, iPad, Mac; Bear Web with Pro', 'Apple devices, iCloud.com', 'All desktop and mobile'] },
+  { feature: 'Price', cells: ['Free; Pro $1.99 a month or $19.99 a year', 'Free; Plus from $10 a month', 'Free; Pro $3.99 a month or $39.99 a year', 'Free', 'Free; Sync from $4 a month, billed yearly'] },
 ];
 
-const lastmod = '2026-11-29';
+const lastmod = '2026-12-01';
 ---
 <BaseLayout
   title="Haven vs Notion, Bear, Apple Notes, Obsidian — Haven Notes"
@@ -83,14 +83,15 @@ const lastmod = '2026-11-29';
         <p>Notion is a workspace: databases, shared pages, wikis for teams, and Notion AI. It keeps your pages on its servers. Since August 2025 you can work offline, but only on pages you have downloaded to that device.</p>
         <p class="mt-4">Haven does much less on purpose. There are no databases and no team sharing. In return it opens straight into your notes, works the same with or without a connection, and never asks you to sign in. If you mostly use Notion as a private notebook, Haven can import the Markdown pages of a Notion export: unzip the export, then pick the folder in Settings, Import.</p>
         <p class="mt-4"><strong class="text-text-primary">Pick Notion</strong> for team wikis, project databases or shared docs. <strong class="text-text-primary">Pick Haven</strong> for personal notes that stay on your phone.</p>
-        <p class="mt-4">If you're moving from Notion, the guide on how to <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/guides/notion-to-markdown/">export Notion to Markdown</a> covers each step and what comes across to Haven.</p>
+        <p class="mt-4">If you're moving from Notion, the guide on how to <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/guides/notion-to-markdown/">export Notion to Markdown</a> covers each step and what comes across to Haven. For other apps that work offline, see <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/alternatives/notion/">Notion alternatives that work offline</a>.</p>
       </div>
 
       <div>
         <h2 class="font-serif text-3xl text-text-primary mb-4">Haven vs Bear</h2>
-        <p>Bear is the closest app to Haven: a polished Markdown editor for Apple devices with [[wiki links]], tags and backlinks. Bear Pro adds iCloud sync, locked notes and more export formats. It has years of polish and a large community.</p>
-        <p class="mt-4">The differences are small but real. Haven shows your links as a graph, so you can see which notes connect. Haven's encryption covers every note before it syncs, instead of single notes you lock. And Haven Pro costs $1.99 a month against Bear's $2.99. Bear syncs through iCloud with no setup; Haven syncs through a server you run, which takes more work and means no company holds your notes.</p>
+        <p>Bear is the closest app to Haven: a polished Markdown editor for Apple devices with [[wiki links]], tags and backlinks. Bear Pro adds iCloud sync, locked notes, more export formats and, since November 2026, Bear Web in the browser. It has years of polish and a large community.</p>
+        <p class="mt-4">The differences are small but real. Haven shows your links as a graph, so you can see which notes connect. Haven's encryption covers every note before it syncs, instead of single notes you lock. And Haven Pro costs $1.99 a month against Bear's $3.99. Bear syncs through iCloud with no setup; Haven syncs through a server you run, which takes more work and means no company holds your notes.</p>
         <p class="mt-4"><strong class="text-text-primary">Pick Bear</strong> if you want iCloud sync with no setup and many export formats. <strong class="text-text-primary">Pick Haven</strong> if you want a graph of your notes and sync that never passes through a company's cloud.</p>
+        <p class="mt-4">More options, free ones included: <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/alternatives/bear/">Bear notes alternatives</a>.</p>
       </div>
 
       <div>
@@ -98,6 +99,7 @@ const lastmod = '2026-11-29';
         <p>Apple Notes is free, already on your iPhone, and syncs through iCloud. Since iOS 26 it imports and exports Markdown, and iOS 27 turns pasted Markdown into formatting. You can link one note to another. With Advanced Data Protection turned on, iCloud notes are end-to-end encrypted.</p>
         <p class="mt-4">You can't write in Markdown in Apple Notes, though: the syntax turns into rich text. It has no backlinks and no graph, and Apple Intelligence tools sit in the editor. Haven keeps Markdown as Markdown, shows what links to each note, and has no AI at all.</p>
         <p class="mt-4"><strong class="text-text-primary">Pick Apple Notes</strong> for quick lists, scans and drawings that sync without thought. <strong class="text-text-primary">Pick Haven</strong> when your notes are writing you link and come back to.</p>
+        <p class="mt-4">See also <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/alternatives/apple-notes/">Apple Notes alternatives for iPhone</a> and how to <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/guides/apple-notes-to-markdown/">export Apple Notes to Markdown</a>.</p>
       </div>
 
       <div>
@@ -105,6 +107,7 @@ const lastmod = '2026-11-29';
         <p>Obsidian stores notes as plain Markdown files, runs on every desktop and phone, and has thousands of community plugins. The app is free; Obsidian Sync, end-to-end encrypted, costs from $4 a month billed yearly. It is the most flexible app on this page.</p>
         <p class="mt-4">That flexibility takes setup: choosing plugins, themes and a sync method. Haven gives you wiki links, backlinks, a graph and daily notes with nothing to configure, in an app built only for iPhone, iPad and Mac.</p>
         <p class="mt-4"><strong class="text-text-primary">Pick Obsidian</strong> if you use Windows, Linux or Android, or want plugins. <strong class="text-text-primary">Pick Haven</strong> if you want the linked-notes idea without the setup, on Apple devices only.</p>
+        <p class="mt-4">More options for the phone: <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/alternatives/obsidian/">Obsidian alternatives for iPhone</a>.</p>
       </div>
 
       <div>
@@ -113,7 +116,7 @@ const lastmod = '2026-11-29';
           <li>No sync run by us. Pro syncs through a server you host yourself.</li>
           <li>No sharing or collaboration. Haven is for one person's notes.</li>
           <li>No Android, Windows or web app.</li>
-          <li>No AI features, and no plans to add them.</li>
+          <li>No AI features, and no plans to add them. If that matters to you, here are <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/no-ai-notes-app/">other notes apps without AI</a>.</li>
           <li>No databases, boards or page templates beyond the daily note.</li>
         </ul>
         <p class="mt-4">If any of these matter to you, one of the apps above will serve you better. Questions are welcome at <a class="text-accent hover:text-accent-hover underline underline-offset-2" href="/support/">support</a>.</p>

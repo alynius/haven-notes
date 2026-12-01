@@ -173,6 +173,38 @@
     margin-top: 0;
   }
 
+  /* Alternatives pages: the facts under each app, label beside value on wide screens and
+     stacked on phones. */
+  .guide .app-facts {
+    @apply font-sans;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 1.25em;
+    border-top: 1px solid rgb(var(--c-border));
+  }
+
+  .guide .app-facts > div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.1em 1em;
+    padding: 0.55em 0;
+    border-bottom: 1px solid rgb(var(--c-border));
+  }
+
+  @media (min-width: 640px) {
+    .guide .app-facts > div {
+      grid-template-columns: 9.5em 1fr;
+    }
+  }
+
+  .guide .app-facts dt {
+    color: rgb(var(--c-text-secondary));
+  }
+
+  .guide .app-facts dd {
+    margin: 0;
+  }
+
   .reveal {
     opacity: 1;
     transform: none;
