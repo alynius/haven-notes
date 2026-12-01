@@ -24,6 +24,8 @@ const article = {
   description,
   url,
   mainEntityOfPage: url,
+  // Google recommends an image on every Article; this is the page's og:image (BaseLayout's default).
+  image: { '@type': 'ImageObject', url: 'https://havennotes.app/og-image.png', width: 1200, height: 630 },
   inLanguage: 'en',
   datePublished: '2026-12-01',
   dateModified: '2026-12-01',
