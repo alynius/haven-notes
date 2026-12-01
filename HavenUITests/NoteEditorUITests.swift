@@ -86,7 +86,9 @@ final class NoteEditorUITests: XCTestCase {
         let titleField = app.textFields["noteEditor_textField_title"]
         XCTAssertTrue(titleField.waitForExistence(timeout: 5))
 
-        // Scroll down to find tag picker
+        // In a new note the tag field sits behind the formatting bar while the keyboard is up.
+        app.buttons["noteEditor_button_dismissKeyboard"].waitAndTap(timeout: 5)
+
         let tagField = app.textFields["tagPicker_textField_newTag"]
         if tagField.waitForExistence(timeout: 5) {
             tagField.tap()
@@ -96,8 +98,8 @@ final class NoteEditorUITests: XCTestCase {
             if addButton.waitForExistence(timeout: 3) {
                 addButton.tap()
             } else {
-                // Submit via keyboard
-                app.keyboards.buttons["Return"].tap()
+                // Submit with a newline; the iOS 27 keyboard's Return key can't be found by name.
+                tagField.typeText("\n")
             }
         }
     }
@@ -113,8 +115,8 @@ final class NoteEditorUITests: XCTestCase {
         let taskField = app.textFields["taskList_textField_newTask"]
         if taskField.waitForExistence(timeout: 5) {
             taskField.tap()
-            taskField.typeText("My test task")
-            app.keyboards.buttons["Return"].tap()
+            // A newline submits the task; the iOS 27 keyboard's Return key can't be scrolled to by name.
+            taskField.typeText("My test task\n")
         }
     }
 }

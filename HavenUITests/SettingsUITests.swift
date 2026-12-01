@@ -69,6 +69,9 @@ final class SettingsUITests: XCTestCase {
     }
 
     func test_navigateToSyncSettings() throws {
+        // Sync and Encryption are Pro screens.
+        app.terminate()
+        app = XCUIApplication.launchForTesting(pro: true)
         navigateToSettings()
 
         let syncLink = app.buttons["settings_navLink_sync"]
@@ -80,6 +83,9 @@ final class SettingsUITests: XCTestCase {
     }
 
     func test_navigateToEncryption() throws {
+        // Sync and Encryption are Pro screens.
+        app.terminate()
+        app = XCUIApplication.launchForTesting(pro: true)
         navigateToSettings()
 
         let encryptionLink = app.buttons["settings_navLink_encryption"]

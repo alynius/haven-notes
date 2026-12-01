@@ -5,7 +5,7 @@ final class FlowUITests: XCTestCase {
 
     override func setUpWithError() throws {
         continueAfterFailure = false
-        app = XCUIApplication.launchForTesting()
+        app = XCUIApplication.launchForTesting(pro: true)
     }
 
     // MARK: - End-to-End Flows
