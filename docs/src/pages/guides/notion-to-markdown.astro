@@ -6,6 +6,7 @@
 // refresh (ops/refresh.json); Notion moves its menus now and then.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
 
 const url = 'https://havennotes.app/guides/notion-to-markdown/';
 const checked = '1 December 2026';
@@ -127,7 +128,7 @@ const breadcrumbs = {
       <p>Every Markdown page becomes a note, titled without the Notion ID, and links back to notion.so become plain text.</p>
       <p>Some things don't come across yet: database tables (the CSV files), images and attachments, and your folders, so every note lands in All Notes. Links between your pages stay as ordinary Markdown links rather than Haven's <code>[[wiki links]]</code>, so you may want to relink the notes you use most.</p>
       <p class="font-sans text-base">
-        <a href={appStoreUrl}>Haven Notes on the App Store</a> · <a href="/compare/">How Haven compares with Notion and Obsidian</a>
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
       </p>
 
       <h2 id="questions">Questions</h2>
@@ -145,4 +146,5 @@ const breadcrumbs = {
       <p>That's the page's ID in Notion. It keeps two pages with the same title apart, and the links between pages use it.</p>
     </div>
   </article>
+  <AppCta />
 </BaseLayout>

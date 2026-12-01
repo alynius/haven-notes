@@ -3,6 +3,7 @@
 // three guides; with one entry it is too thin to rank and would only compete with the guide.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
 
 const guides = [
   {
@@ -14,7 +15,7 @@ const guides = [
 ];
 ---
 <BaseLayout
-  title="Guides — Haven Notes"
+  title="Haven Notes Guides"
   description="Step-by-step guides for moving your notes and working with Markdown, checked against each app's own help pages."
   currentPath="/guides"
   noindex
@@ -38,4 +39,5 @@ const guides = [
       </ul>
     </div>
   </section>
+  <AppCta />
 </BaseLayout>

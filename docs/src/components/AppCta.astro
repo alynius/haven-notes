@@ -1,0 +1,18 @@
+---
+// The call to action that ends every guide: it always links to the app's App Store listing
+// (owner, 1 Dec 2026), never to another page of the site. Same look as the end of /compare/.
+import Button from './Button.astro';
+
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+---
+<section class="py-24 text-center border-t border-border mt-16">
+  <div class="max-w-[600px] mx-auto px-6">
+    <h2 class="font-serif text-4xl md:text-5xl">
+      Try Haven <span class="accent-italic">for free.</span>
+    </h2>
+    <p class="text-text-secondary mt-4">Private Markdown notes for iPhone, iPad and Mac. Every note feature is free.</p>
+    <div class="mt-8">
+      <Button href={appStoreUrl} variant="primary" external={true}>Download on the App Store</Button>
+    </div>
+  </div>
+</section>
