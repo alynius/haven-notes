@@ -79,6 +79,11 @@ final class SyncHTTPClient: SyncTransport {
 
     // MARK: - Keychain helpers
 
+    /// The sync token stays on this device: a phone restored from a backup asks to connect to the
+    /// server again instead of carrying the credential along (security review, 29 Nov 2026).
+    /// "After first unlock" keeps it readable for sync while the phone is locked.
+    static let tokenAccessibility = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
+
     private func saveTokenToKeychain(_ token: String) {
         guard let data = token.data(using: .utf8) else { return }
         // Delete any existing entry first
@@ -88,7 +93,7 @@ final class SyncHTTPClient: SyncTransport {
             kSecAttrService as String: keychainService,
             kSecAttrAccount as String: keychainAccount,
             kSecValueData as String: data,
-            kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlock
+            kSecAttrAccessible as String: Self.tokenAccessibility
         ]
         SecItemAdd(query as CFDictionary, nil)
     }
@@ -99,14 +104,23 @@ final class SyncHTTPClient: SyncTransport {
             kSecAttrService as String: keychainService,
             kSecAttrAccount as String: keychainAccount,
             kSecReturnData as String: true,
+            kSecReturnAttributes as String: true,
             kSecMatchLimit as String: kSecMatchLimitOne
         ]
         var result: AnyObject?
         guard SecItemCopyMatching(query as CFDictionary, &result) == errSecSuccess,
-              let data = result as? Data,
+              let item = result as? [String: Any],
+              let data = item[kSecValueData as String] as? Data,
               let token = String(data: data, encoding: .utf8) else {
             return nil
         }
+        #if os(iOS)
+        // Tokens saved before 1.2 moved with backups: save them again as this-device-only.
+        // (The Mac's file-based keychain doesn't keep this attribute, so it isn't checked there.)
+        if item[kSecAttrAccessible as String] as? String != Self.tokenAccessibility as String {
+            saveTokenToKeychain(token)
+        }
+        #endif
         return token
     }
 
