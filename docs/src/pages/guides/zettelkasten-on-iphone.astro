@@ -1,0 +1,108 @@
+---
+// Guide: Zettelkasten on iPhone (keyword map: "zettelkasten app ios", informational; also
+// "zettelkasten app", "second brain app", "pkm app"). Checked 2026-12-01 against the Niklas Luhmann
+// Archive (Bielefeld University), zettelkasten.de, Sönke Ahrens' own site, the apps' own docs, and
+// Haven 1.1.1's code. Sources: research/2026-12-01-alternatives/guides-sources.md.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import { articleSchema, breadcrumbSchema } from '../../data/schema';
+
+const url = 'https://havennotes.app/guides/zettelkasten-on-iphone/';
+const title = 'Zettelkasten on iPhone';
+const description =
+  "How Luhmann's Zettelkasten works, how to keep one on an iPhone, and which apps suit it: Obsidian, Bear, Haven and others compared.";
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const src = {
+  luhmann: 'https://niklas-luhmann-archiv.de/person/person-und-theorie',
+  archive: 'https://niklas-luhmann-archiv.de/nachlass/zettelkasten',
+  card: 'https://niklas-luhmann-archiv.de/bestand/zettelkasten/zettel/ZK_2_NB_9-8a2_V',
+  intro: 'https://zettelkasten.de/introduction/',
+  ahrens: 'https://www.soenkeahrens.de/en/takesmartnotes',
+  theArchive: 'https://zettelkasten.de/the-archive/',
+  obsidian: 'https://obsidian.md/help/links',
+  bear: 'https://bear.app/faq/how-to-link-notes-together/',
+};
+const schema = [
+  articleSchema({ url, headline: title, description, published: '2026-12-01' }),
+  breadcrumbSchema([
+    { name: 'Guides', url: 'https://havennotes.app/guides/' },
+    { name: title, url },
+  ]),
+];
+---
+<BaseLayout
+  title="Zettelkasten on iPhone: The Method and the Apps"
+  description={description}
+  currentPath="/guides/zettelkasten-on-iphone"
+  ogType="article"
+  extraSchema={schema}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Guide</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          A Zettelkasten is a collection of short notes, one idea each, written in your own words and linked to each other. On an iPhone, any notes app with <code>[[wiki links]]</code> and backlinks can hold one: Obsidian, Bear and Haven all can. The method matters more than the app, so this guide starts there.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against the <a href={src.archive}>Niklas Luhmann Archive</a>, <a href={src.intro}>zettelkasten.de</a> and each app's own help pages on <time datetime="2026-12-01">1 December 2026</time>.
+        </p>
+      </header>
+
+      <h2 id="luhmann">Where it comes from</h2>
+      <p>Niklas Luhmann (1927–1998) was a German sociologist known for his systems theory (<a href={src.luhmann}>Luhmann Archive</a>). From 1952 until early 1997 he kept about 90,000 index cards in two collections, his Zettelkasten, or slip box (<a href={src.archive}>Luhmann Archive</a>).</p>
+      <p>Each card had a fixed number. A card that followed up on card 1,1 became 1,1a and was filed right after it, and a follow-up to that became 1,1a1, so a line of thought could branch anywhere without renumbering. Cards also pointed to other cards by number, tens of thousands of times across the collection. Bielefeld University has published the slip box online, so you can read the cards, such as <a href={src.card}>card 9/8a2</a>.</p>
+
+      <h2 id="principles">The principles</h2>
+      <p>The team behind zettelkasten.de sums up the method like this (<a href={src.intro}>zettelkasten.de</a>):</p>
+      <ul>
+        <li>One idea per note.</li>
+        <li>Written in your own words, not copied quotes.</li>
+        <li>Every note has a unique ID you can link to.</li>
+        <li>Notes link to each other, and the link says why.</li>
+        <li>It's built for one person's thinking, not as a shared wiki.</li>
+      </ul>
+      <p>Sönke Ahrens' book How to Take Smart Notes (2017, revised 2022) made the method popular. It separates literature notes, written while reading, from permanent notes, the finished ideas that go into the box (<a href={src.ahrens}>Sönke Ahrens</a>).</p>
+
+      <h2 id="iphone">Doing it on an iPhone</h2>
+      <p>The phone is good at the first step: catching a thought or a quote when it happens. The writing that turns it into a permanent note is easier at a desk or on an iPad, so pick an app that syncs between your devices or runs where you write.</p>
+      <ol>
+        <li>Capture: write the thought into today's note or a quick note. Don't file it yet.</li>
+        <li>Process: later, rewrite each idea worth keeping as its own note, in your own words, with a title that states the idea.</li>
+        <li>Link: add <code>[[links]]</code> to the notes it builds on or argues with, and a sentence saying why.</li>
+        <li>Review: open a note's backlinks to see what else points to it. That's where new connections turn up.</li>
+      </ol>
+      <p>Luhmann used numbers as addresses. In a notes app, the note's title does that job, as long as titles are unique. Some people add a date-and-time ID such as <code>202612011430</code> to each title, which keeps links stable if the wording of a title changes.</p>
+
+      <h2 id="apps">Apps that work for it</h2>
+      <ul>
+        <li>Obsidian: Markdown files, <code>[[wiki links]]</code> with headings and blocks, backlinks and a graph, on every platform (<a href={src.obsidian}>Obsidian help</a>). The most flexible, and the most setup.</li>
+        <li>Bear: <code>[[wiki links]]</code>, backlinks and nested tags on iPhone, iPad and Mac, with iCloud sync on Pro (<a href={src.bear}>Bear FAQ</a>).</li>
+        <li>Haven: <code>[[wiki links]]</code>, a Linked from list on every note, daily notes for capture, and a graph, on iPhone, iPad and Mac. No plugins or setup. Links match note titles, and renaming a note doesn't update links to it yet, so the ID-in-title habit above helps.</li>
+        <li>The Archive, made by the zettelkasten.de team, is built for the method but runs only on the Mac; there's no iPhone app (<a href={src.theArchive}>The Archive</a>).</li>
+      </ul>
+      <p>For how links and backlinks differ between these apps, see the guide to <a href="/guides/wiki-links-and-backlinks/">wiki links and backlinks</a>.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Do I need a special Zettelkasten app?</h3>
+      <p>No. You need notes you can link and a way to see what links back to a note. Any app with wiki links and backlinks does that; the rest is habit.</p>
+
+      <h3>How long should a Zettelkasten note be?</h3>
+      <p>Long enough for one idea in full sentences, short enough to read at a glance. Luhmann fitted each note on a single paper slip.</p>
+
+      <h3>Should I use folders?</h3>
+      <p>Few or none. In a Zettelkasten, links do the organising; a note can belong to many topics at once, and a folder can only hold it in one place.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

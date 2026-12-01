@@ -1,0 +1,118 @@
+---
+// Guide: wiki links and backlinks (keyword map: "wikilinks markdown", informational; also
+// "backlinks notes", "note linking app", "bidirectional links notes", "backlinks obsidian").
+// Checked 2026-12-01 against the CommonMark spec, MediaWiki help, Obsidian's, Bear's, Logseq's,
+// NotePlan's and iA Writer's own docs, Apple Support, and Haven 1.1.1's code (WikiLink parsing,
+// NoteRepository.resolveWikiLink, the "Linked from" section). Sources:
+// research/2026-12-01-alternatives/guides-sources.md.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import { articleSchema, breadcrumbSchema } from '../../data/schema';
+
+const url = 'https://havennotes.app/guides/wiki-links-and-backlinks/';
+const title = 'Wiki links and backlinks in Markdown';
+const description =
+  'How [[wiki links]] work in Markdown notes, what backlinks show, and the exact link syntax in Obsidian, Bear, Logseq, NotePlan, iA Writer and Haven.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const src = {
+  commonmark: 'https://spec.commonmark.org/0.31.2/',
+  usemod: 'https://en.wikipedia.org/wiki/UseModWiki',
+  obsidian: 'https://obsidian.md/help/links',
+  obsidianBacklinks: 'https://obsidian.md/help/plugins/backlinks',
+  bear: 'https://bear.app/faq/how-to-link-notes-together/',
+  bearBacklinks: 'https://bear.app/faq/how-to-use-the-info-panel-table-of-contents-and-backlinks-in-bear/',
+  logseq: 'https://github.com/logseq/docs/blob/master/pages/Page%20and%20block%20references.md',
+  noteplan: 'https://help.noteplan.co/article/115-linking-notes',
+  iawriter: 'https://ia.net/writer/support/library/wikilinks',
+  apple: 'https://support.apple.com/guide/iphone/add-links-iph908d1558b/ios',
+};
+const schema = [
+  articleSchema({ url, headline: title, description, published: '2026-12-01' }),
+  breadcrumbSchema([
+    { name: 'Guides', url: 'https://havennotes.app/guides/' },
+    { name: title, url },
+  ]),
+];
+---
+<BaseLayout
+  title="Wiki Links and Backlinks in Markdown, App by App"
+  description={description}
+  currentPath="/guides/wiki-links-and-backlinks"
+  ogType="article"
+  extraSchema={schema}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Guide</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          A wiki link is a note's title in double square brackets, like <code>[[Reading list]]</code>, and it links to the note with that title. A backlink is the same link seen from the other end: the note it points to lists every note that links to it. Plain Markdown has no wiki links, so each app adds its own version, and the details differ.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against each app's own documentation on <time datetime="2026-12-01">1 December 2026</time>.
+        </p>
+      </header>
+
+      <h2 id="what">Wiki links and Markdown links</h2>
+      <p>Standard Markdown, as written down in the CommonMark spec, links with <code>[text](address)</code> and has no syntax for linking to another note by name (<a href={src.commonmark}>CommonMark</a>). The double brackets come from wikis: UseModWiki added them in 2001, and Wikipedia's software kept them (<a href={src.usemod}>UseModWiki</a>). Notes apps took them up because they're quick to type and survive as readable text in any editor.</p>
+      <p>The catch is that a wiki link only works inside an app that understands it. Open the file in a plain text editor and you see the brackets, not a link.</p>
+
+      <h2 id="backlinks">What backlinks show</h2>
+      <p>If your note on a book links to <code>[[Habits]]</code>, the Habits note shows the book note in its backlinks. You never wrote that link by hand; the app works it out from the other side. Over time, a note's backlinks become a list of everywhere the idea came up.</p>
+      <p>Some apps also show unlinked mentions: notes that contain the title as plain text without linking it. Obsidian, Bear and Logseq do (<a href={src.obsidianBacklinks}>Obsidian</a>, <a href={src.bearBacklinks}>Bear</a>).</p>
+
+      <h2 id="syntax">The syntax in each app</h2>
+
+      <h3 id="obsidian">Obsidian</h3>
+      <p>Obsidian supports <code>[[Note]]</code>, <code>[[Note|text to show]]</code>, <code>[[Note#Heading]]</code>, block links with <code>[[Note#^block]]</code>, and <code>![[Note]]</code> to embed one note in another. Wiki links are on by default; turn off Use [[Wikilinks]] under Settings, Files and links, and Obsidian writes standard Markdown links instead. It can update links when you rename a note (<a href={src.obsidian}>Obsidian help</a>).</p>
+
+      <h3 id="bear">Bear</h3>
+      <p>Type <code>[[</code> and Bear lists your notes. It supports <code>[[Note|alias]]</code> and links to headings, written <code>[[Note/Heading]]</code> (<a href={src.bear}>Bear FAQ</a>). Backlinks are in the Backlinks tab of the info panel.</p>
+
+      <h3 id="logseq">Logseq</h3>
+      <p>In Logseq, <code>[[page]]</code> links or creates a page, and <code>((block))</code> refers to a single block. A <code>#tag</code> works the same as a page link (<a href={src.logseq}>Logseq docs</a>). Logseq calls backlinks Linked References.</p>
+
+      <h3 id="noteplan">NotePlan</h3>
+      <p>NotePlan uses <code>[[Note Title]]</code>, links a calendar day with <code>[[2026-12-01]]</code>, and updates links when you rename a note (<a href={src.noteplan}>NotePlan help</a>).</p>
+
+      <h3 id="ia-writer">iA Writer</h3>
+      <p>iA Writer links files with <code>[[file]]</code> and <code>[[file | title]]</code>, on Mac, iPhone and iPad (<a href={src.iawriter}>iA Writer</a>). It doesn't show backlinks.</p>
+
+      <h3 id="apple-notes">Apple Notes</h3>
+      <p>Apple Notes has no wiki links, but since iOS 17 you can link notes: type <code>&gt;&gt;</code> and pick a note. A link named after a note's title follows the title when it changes. There are no backlinks (<a href={src.apple}>Apple's guide</a>).</p>
+
+      <h3 id="haven">Haven</h3>
+      <p>Haven uses plain <code>[[Note title]]</code> links. It matches the title without caring about upper or lower case, and tapping the link opens the note. Every note lists the notes that link to it under Linked from, at the bottom, and the graph draws the same links as lines between notes.</p>
+      <p>What Haven doesn't do yet: aliases (<code>[[Note|text]]</code>), heading links, and creating a note when you tap a link to a title that doesn't exist. Renaming a note doesn't update links to it, so links with the old title stop working until you change them.</p>
+
+      <h2 id="habits">Habits that keep links useful</h2>
+      <ul>
+        <li>Give notes titles you'll type the same way each time. Links match titles, so <code>[[Meeting notes]]</code> and <code>[[Meetings]]</code> are two different notes.</li>
+        <li>Link when you mention something you'd want to find again. You don't have to link every word.</li>
+        <li>Say why you're linking: "this contradicts [[Habits]]" is worth more later than a bare link.</li>
+        <li>Moving between apps? Stick to <code>[[Note title]]</code> without aliases or headings; it's the form Obsidian, Bear, Logseq, NotePlan, iA Writer and Haven all read.</li>
+      </ul>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Are wiki links part of Markdown?</h3>
+      <p>No. Standard Markdown only has <code>[text](address)</code> links. Wiki links are an extension each notes app adds.</p>
+
+      <h3>What's the difference between a link and a backlink?</h3>
+      <p>It's the same link. In the note where you typed it, it's a link. In the note it points to, it shows up as a backlink.</p>
+
+      <h3>Do wiki links work after exporting my notes?</h3>
+      <p>They stay in the text as <code>[[Note title]]</code>. Another app that reads wiki links will connect them again if the note titles or file names match.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

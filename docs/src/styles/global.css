@@ -163,6 +163,25 @@
     overflow-wrap: anywhere;
   }
 
+  .guide pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8em;
+    line-height: 1.55;
+    background: rgb(var(--c-surface));
+    border: 1px solid rgb(var(--c-border));
+    border-radius: 6px;
+    padding: 1em 1.1em;
+    overflow-x: auto;
+    margin-bottom: 1.25em;
+  }
+
+  .guide pre code {
+    font-size: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+
   .guide .guide-list {
     list-style: none;
     padding-left: 0;
