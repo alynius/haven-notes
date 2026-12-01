@@ -17,6 +17,8 @@ struct RichTextEditor: UIViewRepresentable {
     }
 
     var shared: Shared?
+    /// The editor is at least this tall, so a short note still fills its box and takes taps there.
+    var minHeight: CGFloat = 0
 
     func makeUIView(context: Context) -> UITextView {
         let textView = UITextView()
@@ -62,6 +64,15 @@ struct RichTextEditor: UIViewRepresentable {
             context.coordinator.lastColorScheme = colorScheme
             context.coordinator.applyHighlighting(to: textView, text: htmlContent)
         }
+    }
+
+    /// The text view doesn't scroll, so its height has to come from its text at the width SwiftUI
+    /// offers. Without this, SwiftUI used the intrinsic size UIKit measured before the width was
+    /// known, and notes with wrapped headings lost their last lines (found 30 Nov 2026).
+    func sizeThatFits(_ proposal: ProposedViewSize, uiView: UITextView, context: Context) -> CGSize? {
+        guard let width = proposal.width, width > 0, width.isFinite else { return nil }
+        let fitting = uiView.sizeThatFits(CGSize(width: width, height: .greatestFiniteMagnitude))
+        return CGSize(width: width, height: max(minHeight, ceil(fitting.height)))
     }
 
     func makeCoordinator() -> Coordinator {
@@ -119,6 +130,9 @@ struct RichTextEditor: UIViewRepresentable {
             if let workItem = highlightWorkItem {
                 DispatchQueue.main.asyncAfter(deadline: .now() + highlightDebounce, execute: workItem)
             }
+
+            // A new line changes the height: ask SwiftUI to measure again.
+            textView.invalidateIntrinsicContentSize()
 
             // Update active formatting state
             detectActiveFormats(in: text, at: textView.selectedRange)
@@ -260,6 +274,9 @@ struct RichTextEditor: UIViewRepresentable {
             let safeLocation = min(selectedRange.location, maxLocation)
             let safeLength = min(selectedRange.length, maxLocation - safeLocation)
             textView.selectedRange = NSRange(location: safeLocation, length: safeLength)
+
+            // Headings are set larger than body text, so highlighting changes the height.
+            textView.invalidateIntrinsicContentSize()
         }
 
         // MARK: - Toolbar Actions

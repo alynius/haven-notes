@@ -103,7 +103,8 @@ struct NoteEditorView: View {
                                     }
                                 }
                             },
-                            shared: editorShared
+                            shared: editorShared,
+                            minHeight: 300
                         )
                         #elseif os(macOS)
                         MacEditorView(

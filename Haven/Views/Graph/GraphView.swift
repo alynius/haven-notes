@@ -4,11 +4,24 @@ struct GraphView: View {
     @StateObject var viewModel: GraphViewModel
     @Environment(AppState.self) var appState
 
-    @State private var scale: CGFloat = 0.5
-    @State private var lastScale: CGFloat = 0.5
+    @State private var scale: CGFloat = 1
+    @State private var lastScale: CGFloat = 1
     @State private var offset: CGSize = .zero
     @State private var lastOffset: CGSize = .zero
+    /// Until the person pans, zooms or drags a note, the camera fits the whole graph to the
+    /// screen and follows the layout as it settles (GraphViewport). Reset zoom goes back to it.
+    @State private var followsLayout = true
     @State private var draggedNodeID: String?
+
+    /// The canvas the layout runs in (GraphViewModel's canvasSize).
+    private let canvasSize = CGSize(width: 1000, height: 1000)
+    /// Room kept around the fitted graph: labels at the sides, the stats badge at the bottom.
+    private let fitInsets = GraphViewport.Insets(top: 16, leading: 40, bottom: 76, trailing: 40)
+
+    private struct Viewport {
+        let scale: CGFloat
+        let offset: CGSize
+    }
     @Environment(\.accessibilityReduceMotion) var reduceMotion
 
     var body: some View {
@@ -61,52 +74,81 @@ struct GraphView: View {
     // MARK: - Graph Content
 
     private var graphContent: some View {
-        ZStack {
-            graphCanvas
-                .scaleEffect(scale)
-                .offset(offset)
-                .gesture(panGesture)
-                .gesture(zoomGesture)
+        GeometryReader { geo in
+            let viewport = currentViewport(in: geo.size)
+            ZStack {
+                // The 1000 pt canvas is centred in the screen-sized frame, so the gestures cover
+                // the whole screen and the badge below stays on it.
+                graphCanvas(viewport: viewport)
+                    .scaleEffect(viewport.scale)
+                    .offset(viewport.offset)
+                    .frame(width: geo.size.width, height: geo.size.height)
+                    .clipped()
+                    .contentShape(Rectangle())
+                    .gesture(panGesture(from: viewport))
+                    .gesture(zoomGesture(from: viewport))
 
-            // Stats badge + Reset zoom
-            VStack {
-                Spacer()
-                HStack {
-                    Text("\(viewModel.nodes.count) notes \u{00B7} \(viewModel.edges.count) links")
-                        .font(.havenCaption)
-                        .foregroundColor(Color.havenTextSecondary)
-                        .padding(.horizontal, Spacing.md)
-                        .padding(.vertical, Spacing.xs)
-                        .background(.regularMaterial)
-                        .clipShape(Capsule())
-                        .accessibilityIdentifier("graph_badge_stats")
+                // Stats badge + Reset zoom
+                VStack {
                     Spacer()
-                    Button {
-                        withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
-                            scale = 0.5
-                            lastScale = 0.5
-                            offset = .zero
-                            lastOffset = .zero
-                        }
-                    } label: {
-                        Image(systemName: "arrow.up.left.and.arrow.down.right")
+                    HStack {
+                        Text("\(viewModel.nodes.count) notes \u{00B7} \(viewModel.edges.count) links")
                             .font(.havenCaption)
                             .foregroundColor(Color.havenTextSecondary)
-                            .padding(Spacing.sm)
+                            .padding(.horizontal, Spacing.md)
+                            .padding(.vertical, Spacing.xs)
                             .background(.regularMaterial)
-                            .clipShape(Circle())
+                            .clipShape(Capsule())
+                            .accessibilityIdentifier("graph_badge_stats")
+                        Spacer()
+                        Button {
+                            withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
+                                followsLayout = true
+                            }
+                        } label: {
+                            Image(systemName: "arrow.up.left.and.arrow.down.right")
+                                .font(.havenCaption)
+                                .foregroundColor(Color.havenTextSecondary)
+                                .padding(Spacing.sm)
+                                .background(.regularMaterial)
+                                .clipShape(Circle())
+                        }
+                        .accessibilityLabel("Reset zoom")
+                        .accessibilityIdentifier("graph_button_resetZoom")
                     }
-                    .accessibilityLabel("Reset zoom")
-                    .accessibilityIdentifier("graph_button_resetZoom")
+                    .padding(Spacing.lg)
                 }
-                .padding(Spacing.lg)
             }
         }
     }
 
+    // MARK: - Camera
+
+    private func currentViewport(in viewSize: CGSize) -> Viewport {
+        guard followsLayout, !viewModel.nodes.isEmpty else { return Viewport(scale: scale, offset: offset) }
+        let bounds = viewModel.nodes.reduce(CGRect.null) { rect, node in
+            let radius = nodeSize(for: node) / 2
+            return rect.union(CGRect(x: node.position.x - radius, y: node.position.y - radius,
+                                     width: radius * 2, height: radius * 2))
+        }
+        let fitted = GraphViewport.fit(contentBounds: bounds, canvasSize: canvasSize,
+                                       viewSize: viewSize, insets: fitInsets)
+        return Viewport(scale: fitted.scale, offset: fitted.offset)
+    }
+
+    /// The person took over the camera: keep it where the fit left it.
+    private func stopFollowingLayout(at viewport: Viewport) {
+        guard followsLayout else { return }
+        scale = viewport.scale
+        lastScale = viewport.scale
+        offset = viewport.offset
+        lastOffset = viewport.offset
+        followsLayout = false
+    }
+
     // MARK: - Canvas
 
-    private var graphCanvas: some View {
+    private func graphCanvas(viewport: Viewport) -> some View {
         // Canvas + node overlays are in the same coordinate space,
         // both transformed together by scaleEffect and offset.
         ZStack {
@@ -123,7 +165,10 @@ struct GraphView: View {
                     context.stroke(path, with: .color(Color.havenBorder), lineWidth: 1)
                 }
 
-                // Draw nodes
+                // Draw nodes, and measure each one's label
+                let fontSize = GraphLabelPolicy.fontSize(scale: viewport.scale)
+                var candidates: [GraphLabelPolicy.Candidate] = []
+                var labels: [String: (text: GraphicsContext.ResolvedText, center: CGPoint)] = [:]
                 for node in viewModel.nodes {
                     let nodeSize = nodeSize(for: node)
                     let rect = CGRect(
@@ -141,14 +186,32 @@ struct GraphView: View {
                         with: .color(fillColor.opacity(0.85))
                     )
 
-                    // Node label
-                    let labelPoint = CGPoint(x: node.position.x, y: node.position.y + nodeSize / 2 + 10)
-                    context.draw(
-                        Text(node.title)
-                            .font(.system(size: 10))
-                            .foregroundColor(Color.havenTextPrimary),
-                        at: labelPoint
+                    let text = context.resolve(
+                        Text(GraphLabelPolicy.displayTitle(node.title))
+                            .font(.system(size: fontSize, weight: isSelected ? .semibold : .regular))
+                            .foregroundColor(Color.havenTextPrimary)
                     )
+                    let size = text.measure(in: CGSize(width: CGFloat.greatestFiniteMagnitude,
+                                                       height: CGFloat.greatestFiniteMagnitude))
+                    let center = CGPoint(
+                        x: node.position.x,
+                        y: node.position.y + nodeSize / 2 + GraphLabelPolicy.labelGap(scale: viewport.scale) + size.height / 2
+                    )
+                    labels[node.id] = (text, center)
+                    candidates.append(GraphLabelPolicy.Candidate(
+                        id: node.id,
+                        frame: CGRect(x: center.x - size.width / 2, y: center.y - size.height / 2,
+                                      width: size.width, height: size.height),
+                        linkCount: node.linkCount,
+                        isSelected: isSelected
+                    ))
+                }
+
+                // Labels go on top, a constant size on screen, and never on top of each other
+                for id in GraphLabelPolicy.visibleLabels(candidates, spacing: GraphLabelPolicy.labelSpacing(scale: viewport.scale)) {
+                    if let label = labels[id] {
+                        context.draw(label.text, at: label.center)
+                    }
                 }
             }
 
@@ -171,13 +234,12 @@ struct GraphView: View {
                     .gesture(
                         DragGesture()
                             .onChanged { value in
+                                stopFollowingLayout(at: viewport)
                                 draggedNodeID = node.id
-                                // Convert drag location from transformed to canvas coordinates
-                                let canvasPos = CGPoint(
-                                    x: (value.location.x - offset.width) / scale,
-                                    y: (value.location.y - offset.height) / scale
-                                )
-                                viewModel.updateNodePosition(id: node.id, position: canvasPos)
+                                // The gesture sits inside the scaled canvas, so its location is
+                                // already in canvas units. Converting it again with the scale and
+                                // offset threw the note off the screen (found 1 Dec 2026).
+                                viewModel.updateNodePosition(id: node.id, position: value.location)
                             }
                             .onEnded { _ in
                                 draggedNodeID = nil
@@ -185,15 +247,16 @@ struct GraphView: View {
                     )
             }
         }
-        .frame(width: 1000, height: 1000)
+        .frame(width: canvasSize.width, height: canvasSize.height)
     }
 
     // MARK: - Gestures
 
-    private var panGesture: some Gesture {
+    private func panGesture(from viewport: Viewport) -> some Gesture {
         DragGesture()
             .onChanged { value in
                 guard draggedNodeID == nil else { return }
+                stopFollowingLayout(at: viewport)
                 offset = CGSize(
                     width: lastOffset.width + value.translation.width,
                     height: lastOffset.height + value.translation.height
@@ -204,13 +267,14 @@ struct GraphView: View {
             }
     }
 
-    private var zoomGesture: some Gesture {
+    private func zoomGesture(from viewport: Viewport) -> some Gesture {
         MagnificationGesture()
             .onChanged { value in
-                scale = max(0.2, min(3.0, lastScale * value))
+                stopFollowingLayout(at: viewport)
+                scale = max(GraphViewport.minScale, min(GraphViewport.maxScale, lastScale * value))
             }
             .onEnded { value in
-                scale = max(0.2, min(3.0, lastScale * value))
+                scale = max(GraphViewport.minScale, min(GraphViewport.maxScale, lastScale * value))
                 lastScale = scale
             }
     }
