@@ -701,6 +701,8 @@ Keep the parts that already beat the field: no account, no permission prompt, no
 7. **Style:** A (cream, serif) for the next version, with B tested first on 5 to 10 people? Or keep today's verb template?
 8. **Listing cleanup:** fix the description's $2.99 and "bulk move" in the next version, and delete or update the stale `APP-STORE-LISTING.md` and the old `Screenshots/` set?
 
+**The owner's answers, 30 Nov 2026:** the recommended options throughout. Frame 1 is "No AI. No bloat. Just notes."; Pro stays out of the screenshots and the first run until the sync server is public; one welcome screen; the paywall only at Sync and Encryption; style A. Export and the rating prompt were already built (1.2). The new first run is in the `claude/first-run` change (for 1.2); the screenshot set is in /Volumes/SSD/haven-notes/app-store-screenshots-1.2/.
+
 ## 8. Sources
 
 **App Store data, fetched 29 November 2026 (US storefront)**

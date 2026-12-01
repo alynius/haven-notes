@@ -1,53 +1,30 @@
 import XCTest
 
+/// The first run is one welcome screen, then the welcome note (no slides, no paywall).
 final class OnboardingUITests: XCTestCase {
     var app: XCUIApplication!
 
     override func setUpWithError() throws {
         continueAfterFailure = false
         app = XCUIApplication()
-        // Do NOT pass --uitesting so onboarding shows
+        // Do NOT pass --uitesting so the welcome screen shows on a fresh install
         app.launch()
     }
 
-    // MARK: - Element Visibility
-
-    func test_onboardingShowsOnFirstLaunch() throws {
-        // Check for onboarding elements OR note list (if already completed)
-        let skipButton = app.buttons["onboarding_button_skip"]
-        let continueButton = app.buttons["onboarding_button_continue"]
+    func test_welcomeScreenOrNoteListAppears() throws {
+        let start = app.buttons["onboarding_button_startWriting"]
         let noteList = app.buttons["noteList_button_newNote"]
-
-        let onboardingVisible = skipButton.waitForExistence(timeout: 5) || continueButton.waitForExistence(timeout: 5)
-        let noteListVisible = noteList.waitForExistence(timeout: 2)
-
-        XCTAssertTrue(onboardingVisible || noteListVisible, "Neither onboarding nor note list appeared")
+        XCTAssertTrue(start.waitForExistence(timeout: 5) || noteList.waitForExistence(timeout: 2),
+                      "Neither the welcome screen nor the note list appeared")
     }
 
-    // MARK: - Interactions
+    func test_startWritingOpensTheWelcomeNoteWithoutAPaywall() throws {
+        let start = app.buttons["onboarding_button_startWriting"]
+        guard start.waitForExistence(timeout: 5) else { return } // already completed on this simulator
+        XCTAssertTrue(app.staticTexts["No AI. No bloat. Just notes."].exists)
+        start.tap()
 
-    func test_skipOnboarding() throws {
-        let skipButton = app.buttons["onboarding_button_skip"]
-        guard skipButton.waitForExistence(timeout: 5) else {
-            // Onboarding already completed
-            return
-        }
-        skipButton.tap()
-    }
-
-    func test_swipeThroughOnboarding() throws {
-        let continueButton = app.buttons["onboarding_button_continue"]
-        guard continueButton.waitForExistence(timeout: 5) else { return }
-
-        // Swipe through pages
-        for _ in 0..<5 {
-            if continueButton.exists {
-                continueButton.tap()
-            }
-        }
-
-        // Last page should show "Start Writing"
-        let startButton = app.buttons["onboarding_button_startWriting"]
-        _ = startButton.waitForExistence(timeout: 3)
+        XCTAssertFalse(app.staticTexts["Haven Pro"].waitForExistence(timeout: 2), "No paywall in the first run")
+        XCTAssertTrue(app.textViews["Note text"].waitForExistence(timeout: 5), "The welcome note opens in the editor")
     }
 }

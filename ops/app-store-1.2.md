@@ -7,6 +7,7 @@ Ready to paste into App Store Connect when 1.2 is submitted (owner). Name, subti
 ```
 Take your notes anywhere, and get help faster.
 
+• A simpler start: one welcome screen, then a short welcome note to try bold, headings, a task and a link.
 • Export: Settings › Library › Export All Notes saves every note as a Markdown file in a ZIP, with its folder, tags and tasks.
 • Help, feedback and rating links in Settings.
 • Sync (Pro) is more reliable: tasks sync, notes no longer upload twice, a note in a folder another device doesn't have no longer stops sync, and sync picks up again after a restart.
@@ -32,6 +33,9 @@ Take your notes anywhere, and get help faster.
 - Keywords: `knowledge,graph,backlinks,zettelkasten,encrypted,tags,local,secure,daily,folders,linked,lock`
 
 ## Screenshots
+
+The new 9-frame set (owner's choices of 30 Nov 2026: "No AI. No bloat. Just notes." first, no Pro, style A) is in /Volumes/SSD/haven-notes/app-store-screenshots-1.2/ with its README. Upload it with 1.2.
+
 
 Two live frames show things the app doesn't have: frame 1 an encryption screen that never existed, frame 4 the microphone button removed in 1.1.1 (`research/2026-11-30-onboarding-screenshots.md`). Replace them with the new set before or with 1.2; App Review expects screenshots to show the app as it is.
 
