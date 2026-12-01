@@ -53,7 +53,7 @@ struct OnboardingView: View {
                 } label: {
                     Text("Start writing")
                         .font(.havenBody.weight(.semibold))
-                        .foregroundColor(.white)
+                        .foregroundColor(Color.havenOnPrimary)
                         .frame(maxWidth: .infinity, minHeight: 52)
                         .background(Color.havenPrimary)
                         .clipShape(.rect(cornerRadius: 14))

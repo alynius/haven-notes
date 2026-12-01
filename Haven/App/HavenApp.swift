@@ -313,7 +313,7 @@ struct LockScreenView: View {
                         Text("Unlock")
                     }
                     .font(.body.weight(.semibold))
-                    .foregroundColor(.white)
+                    .foregroundColor(Color.havenOnPrimary)
                     .padding(.horizontal, Spacing.xxxl)
                     .padding(.vertical, Spacing.md)
                     .background(Color.havenPrimary)

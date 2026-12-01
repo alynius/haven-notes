@@ -36,8 +36,8 @@ struct QuickCaptureProvider: TimelineProvider {
 // MARK: - Haven Brand Colors
 
 private enum HavenColors {
-    static let gradientStart = Color(red: 0x9B / 255, green: 0x7F / 255, blue: 0x57 / 255)
-    static let gradientEnd = Color(red: 0x7A / 255, green: 0x5F / 255, blue: 0x38 / 255)
+    static let gradientStart = Color(red: 0x9A / 255, green: 0x7E / 255, blue: 0x55 / 255)
+    static let gradientEnd = Color(red: 0x6E / 255, green: 0x55 / 255, blue: 0x30 / 255)
 
     static var brandGradient: LinearGradient {
         LinearGradient(

@@ -23,6 +23,10 @@ Open:
 - "Help" header and the Export footer: "Dynamic Type partially unsupported". Both use system text styles; look at the largest accessibility size on a device.
 - Pre-existing, not accessibility: opening a new note and leaving it empty saves an "Untitled" note (the audit runs left three).
 
+## After the brand change (1 December 2026)
+
+The audit ran again with the paper-and-espresso colors (iOS 27.0, light): search and graph pass; the same "Tags"/"Tasks" contrast flags and Dynamic Type warnings as before, so the new colors added no contrast issue. New this run: three buttons without a description in the editor, most likely the iOS 27 keyboard's own buttons (the keyboard was up during this run); check with Accessibility Inspector before treating them as Haven's.
+
 ## Still needs a person
 
 - A VoiceOver run of the main journeys on a real iPhone (owner): open a note, write, link with `[[`, search, export.

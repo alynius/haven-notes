@@ -38,14 +38,14 @@ final class MarkdownHighlighter {
             return Theme(
                 bodyFont: .preferredFont(forTextStyle: .body),
                 bodyColor: isDark
-                    ? PlatformColor(red: 0.98, green: 0.97, blue: 0.95, alpha: 1)
-                    : PlatformColor(red: 0.10, green: 0.09, blue: 0.08, alpha: 1),
+                    ? PlatformColor(red: 0.957, green: 0.925, blue: 0.878, alpha: 1) // #F4ECE0
+                    : PlatformColor(red: 0.169, green: 0.129, blue: 0.094, alpha: 1), // #2B2118
                 h1Font: .systemFont(ofSize: bodySize * 1.6, weight: .bold),
                 h2Font: .systemFont(ofSize: bodySize * 1.35, weight: .semibold),
                 h3Font: .systemFont(ofSize: bodySize * 1.15, weight: .semibold),
                 headerColor: isDark
-                    ? PlatformColor(red: 0.98, green: 0.97, blue: 0.95, alpha: 1)
-                    : PlatformColor(red: 0.10, green: 0.09, blue: 0.08, alpha: 1),
+                    ? PlatformColor(red: 0.957, green: 0.925, blue: 0.878, alpha: 1) // #F4ECE0
+                    : PlatformColor(red: 0.169, green: 0.129, blue: 0.094, alpha: 1), // #2B2118
                 boldFont: .boldSystemFont(ofSize: bodySize),
                 italicFont: .italicSystemFont(ofSize: bodySize),
                 boldItalicFont: {
@@ -59,13 +59,13 @@ final class MarkdownHighlighter {
                 syntaxColor: isDark
                     ? PlatformColor(white: 1.0, alpha: 0.25)
                     : PlatformColor(white: 0.0, alpha: 0.2),
-                linkColor: PlatformColor(red: 0.42, green: 0.61, blue: 0.56, alpha: 1),
+                linkColor: (isDark ? PlatformColor(red: 0.561, green: 0.749, blue: 0.698, alpha: 1) : PlatformColor(red: 0.247, green: 0.420, blue: 0.369, alpha: 1)),
                 codeFont: .monospacedSystemFont(ofSize: bodySize * 0.9, weight: .regular),
                 codeBackground: isDark
                     ? PlatformColor(white: 1.0, alpha: 0.08)
                     : PlatformColor(white: 0.0, alpha: 0.04),
-                listBulletColor: PlatformColor(red: 0.42, green: 0.61, blue: 0.56, alpha: 1),
-                checkboxColor: PlatformColor(red: 0.42, green: 0.61, blue: 0.56, alpha: 1),
+                listBulletColor: (isDark ? PlatformColor(red: 0.561, green: 0.749, blue: 0.698, alpha: 1) : PlatformColor(red: 0.247, green: 0.420, blue: 0.369, alpha: 1)),
+                checkboxColor: (isDark ? PlatformColor(red: 0.561, green: 0.749, blue: 0.698, alpha: 1) : PlatformColor(red: 0.247, green: 0.420, blue: 0.369, alpha: 1)),
                 strikethroughColor: isDark
                     ? PlatformColor(white: 1.0, alpha: 0.4)
                     : PlatformColor(white: 0.0, alpha: 0.35)
@@ -79,14 +79,14 @@ final class MarkdownHighlighter {
             return Theme(
                 bodyFont: NSFont.systemFont(ofSize: bodySize),
                 bodyColor: isDark
-                    ? PlatformColor(red: 0.98, green: 0.97, blue: 0.95, alpha: 1)
-                    : PlatformColor(red: 0.10, green: 0.09, blue: 0.08, alpha: 1),
+                    ? PlatformColor(red: 0.957, green: 0.925, blue: 0.878, alpha: 1) // #F4ECE0
+                    : PlatformColor(red: 0.169, green: 0.129, blue: 0.094, alpha: 1), // #2B2118
                 h1Font: .systemFont(ofSize: bodySize * 1.6, weight: .bold),
                 h2Font: .systemFont(ofSize: bodySize * 1.35, weight: .semibold),
                 h3Font: .systemFont(ofSize: bodySize * 1.15, weight: .semibold),
                 headerColor: isDark
-                    ? PlatformColor(red: 0.98, green: 0.97, blue: 0.95, alpha: 1)
-                    : PlatformColor(red: 0.10, green: 0.09, blue: 0.08, alpha: 1),
+                    ? PlatformColor(red: 0.957, green: 0.925, blue: 0.878, alpha: 1) // #F4ECE0
+                    : PlatformColor(red: 0.169, green: 0.129, blue: 0.094, alpha: 1), // #2B2118
                 boldFont: .boldSystemFont(ofSize: bodySize),
                 italicFont: {
                     let descriptor = NSFont.systemFont(ofSize: bodySize).fontDescriptor
@@ -103,13 +103,13 @@ final class MarkdownHighlighter {
                 syntaxColor: isDark
                     ? PlatformColor(white: 1.0, alpha: 0.25)
                     : PlatformColor(white: 0.0, alpha: 0.2),
-                linkColor: PlatformColor(red: 0.42, green: 0.61, blue: 0.56, alpha: 1),
+                linkColor: (isDark ? PlatformColor(red: 0.561, green: 0.749, blue: 0.698, alpha: 1) : PlatformColor(red: 0.247, green: 0.420, blue: 0.369, alpha: 1)),
                 codeFont: .monospacedSystemFont(ofSize: bodySize * 0.9, weight: .regular),
                 codeBackground: isDark
                     ? PlatformColor(white: 1.0, alpha: 0.08)
                     : PlatformColor(white: 0.0, alpha: 0.04),
-                listBulletColor: PlatformColor(red: 0.42, green: 0.61, blue: 0.56, alpha: 1),
-                checkboxColor: PlatformColor(red: 0.42, green: 0.61, blue: 0.56, alpha: 1),
+                listBulletColor: (isDark ? PlatformColor(red: 0.561, green: 0.749, blue: 0.698, alpha: 1) : PlatformColor(red: 0.247, green: 0.420, blue: 0.369, alpha: 1)),
+                checkboxColor: (isDark ? PlatformColor(red: 0.561, green: 0.749, blue: 0.698, alpha: 1) : PlatformColor(red: 0.247, green: 0.420, blue: 0.369, alpha: 1)),
                 strikethroughColor: isDark
                     ? PlatformColor(white: 1.0, alpha: 0.4)
                     : PlatformColor(white: 0.0, alpha: 0.35)
