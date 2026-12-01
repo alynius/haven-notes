@@ -45,6 +45,10 @@ extension Color {
     static var havenAccent: Color { .haven(light: 0x3F6B5E, dark: 0x8FBFB2) }
     /// Text and icons on a havenPrimary fill (white by day, espresso on amber at night).
     static var havenOnPrimary: Color { .haven(light: 0xFFFFFF, dark: 0x221A13) }
+    /// The fill behind the selected row of a focused sidebar, where the system sets the row's text
+    /// white. At night havenPrimary is light amber (white on it is 2.2:1), so the fill stays a
+    /// darker brown: white on it is 6.2:1 by day (#7A5C33) and 5.0:1 at night (#8A6A3C).
+    static var havenSelection: Color { .haven(light: 0x7A5C33, dark: 0x8A6A3C) }
     /// Text and icons on a havenAccent fill.
     static var havenOnAccent: Color { .haven(light: 0xFFFFFF, dark: 0x221A13) }
 

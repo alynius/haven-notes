@@ -52,19 +52,9 @@ struct SidebarView: View {
 
             // All Notes
             Section {
-                Label {
-                    HStack {
-                        Text("All Notes")
-                            .font(.havenBody)
-                        Spacer()
-                        Text("\(viewModel.totalNoteCount)")
-                            .font(.havenCaption)
-                            .foregroundColor(Color.havenTextSecondary)
-                    }
-                } icon: {
-                    Image(systemName: "note.text")
-                        .foregroundColor(Color.havenPrimary)
-                }
+                SidebarRowLabel(title: "All Notes", systemImage: "note.text",
+                                iconTint: Color.havenPrimary, count: viewModel.totalNoteCount,
+                                isSelected: appState.activeFilter == .allNotes)
                 .tag(NoteFilter.allNotes)
                 .accessibilityIdentifier("sidebar_row_allNotes")
             }
@@ -99,19 +89,10 @@ struct SidebarView: View {
                             }
                         }
                     } else {
-                        Label {
-                            HStack {
-                                Text(folder.name)
-                                    .font(.havenBody)
-                                Spacer()
-                                Text("\(viewModel.folderNoteCounts[folder.id] ?? 0)")
-                                    .font(.havenCaption)
-                                    .foregroundColor(Color.havenTextSecondary)
-                            }
-                        } icon: {
-                            Image(systemName: "folder.fill")
-                                .foregroundColor(folderTint(for: folder))
-                        }
+                        SidebarRowLabel(title: folder.name, systemImage: "folder.fill",
+                                        iconTint: folderTint(for: folder),
+                                        count: viewModel.folderNoteCounts[folder.id] ?? 0,
+                                        isSelected: appState.activeFilter == .folder(id: folder.id, name: folder.name))
                         .tag(NoteFilter.folder(id: folder.id, name: folder.name))
                         .contextMenu {
                             Button {
@@ -194,19 +175,10 @@ struct SidebarView: View {
                         .foregroundColor(Color.havenTextSecondary)
                 } else {
                     ForEach(viewModel.tags) { tag in
-                        Label {
-                            HStack {
-                                Text(tag.name)
-                                    .font(.havenBody)
-                                Spacer()
-                                Text("\(viewModel.tagNoteCounts[tag.id] ?? 0)")
-                                    .font(.havenCaption)
-                                    .foregroundColor(Color.havenTextSecondary)
-                            }
-                        } icon: {
-                            Image(systemName: "tag")
-                                .foregroundColor(Color.havenAccent)
-                        }
+                        SidebarRowLabel(title: tag.name, systemImage: "tag",
+                                        iconTint: Color.havenAccent,
+                                        count: viewModel.tagNoteCounts[tag.id] ?? 0,
+                                        isSelected: appState.activeFilter == .tag(id: tag.id, name: tag.name))
                         .tag(NoteFilter.tag(id: tag.id, name: tag.name))
                         .contextMenu {
                             Button(role: .destructive) {
@@ -222,6 +194,8 @@ struct SidebarView: View {
             }
         }
         .listStyle(.sidebar)
+        // The selected row's fill while the sidebar has focus (see havenSelection).
+        .tint(Color.havenSelection)
         .navigationTitle("Haven")
         .task {
             await viewModel.loadAll()
