@@ -1,0 +1,145 @@
+---
+// Guide: export Apple Notes to Markdown (keyword map: "apple notes export markdown",
+// informational). Every step was checked on 2026-12-01 against Apple Support (iPhone, iPad and
+// Mac Notes guides for 26 and 27), Obsidian's help page (import/apple-notes), the Exporter App
+// Store page, Bear's FAQ, and Haven's own importer (Haven/Services/Import/NotionImporter.swift).
+// Re-check them in the content refresh (ops/refresh.json); Apple renames menus between versions.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+
+const url = 'https://havennotes.app/guides/apple-notes-to-markdown/';
+const checked = '1 December 2026';
+const title = 'Export Apple Notes to Markdown';
+const description =
+  'How to export Apple Notes as Markdown on iPhone, iPad and Mac, how to export every note at once, and what to check in the files afterwards.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const src = {
+  iphone: 'https://support.apple.com/guide/iphone/export-or-print-notes-iphdf551cfa2/ios',
+  ipad: 'https://support.apple.com/guide/ipad/export-or-print-notes-ipad50c393a8/ipados',
+  mac: 'https://support.apple.com/guide/notes/not201900c07/mac',
+  importMd: 'https://support.apple.com/en-us/102223',
+  obsidian: 'https://obsidian.md/help/import/apple-notes',
+  exporter: 'https://apps.apple.com/us/app/exporter/id1099120373',
+  bear: 'https://bear.app/faq/migrate-from-apple-notes/',
+};
+
+const article = {
+  '@type': 'Article',
+  '@id': `${url}#article`,
+  headline: title,
+  description,
+  url,
+  mainEntityOfPage: url,
+  image: { '@type': 'ImageObject', url: 'https://havennotes.app/og-image.png', width: 1200, height: 630 },
+  inLanguage: 'en',
+  datePublished: '2026-12-01',
+  dateModified: '2026-12-01',
+  author: { '@id': 'https://havennotes.app/about/#david-petersson' },
+  publisher: { '@id': 'https://havennotes.app/#organization' },
+  isPartOf: { '@id': 'https://havennotes.app/#website' },
+};
+const breadcrumbs = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://havennotes.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://havennotes.app/guides/' },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+};
+---
+<BaseLayout
+  title="Export Apple Notes to Markdown on iPhone and Mac"
+  description={description}
+  currentPath="/guides/apple-notes-to-markdown"
+  ogType="article"
+  extraSchema={[article, breadcrumbs]}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/guides/">Guides</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Guide</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          Since iOS 26 and macOS 26, Apple Notes can export a note as a Markdown file: tap Share, then Export as Markdown on iPhone or iPad, or choose File, then Export on a Mac. It works one note at a time. To export every note at once, you need a Mac and a free tool such as Obsidian's Importer or Exporter.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against <a href={src.iphone}>Apple's Notes guides</a>, <a href={src.obsidian}>Obsidian's help page</a> and each tool's App Store page on <time datetime="2026-12-01">{checked}</time>.
+        </p>
+      </header>
+
+      <h2 id="which">Which way to use</h2>
+      <ul>
+        <li>For a few notes, use Notes' own export, below. It works on iPhone, iPad and Mac.</li>
+        <li>For all your notes, or whole folders, use a Mac with <a href="#all">Obsidian's Importer or Exporter</a>. Notes has no bulk export of its own.</li>
+        <li>On an older system than iOS 26 or macOS 26, Notes has no Markdown export; the Mac tools still work.</li>
+      </ul>
+
+      <h2 id="iphone">Export a note on iPhone or iPad</h2>
+      <ol>
+        <li>Open the note in Notes.</li>
+        <li>Tap the Share button.</li>
+        <li>Tap Export as Markdown. If you don't see it, tap View More first.</li>
+      </ol>
+      <p>Save each file somewhere you'll find it again, such as one folder in Files. The steps are the same on iPad (<a href={src.ipad}>Apple's iPad guide</a>). Repeat them for each note you want.</p>
+
+      <h2 id="mac">Export a note on a Mac</h2>
+      <p>On macOS 26, select the note, then choose File, then Export as, then Markdown. Rename the file if you like and click Save.</p>
+      <p>On macOS 27, choose File, then Export To, then Markdown (<a href={src.mac}>Apple's Mac guide</a>). macOS 27 also adds Edit, then Copy as Markdown, which puts the note on the clipboard as Markdown text, handy for pasting one note into another app.</p>
+
+      <h2 id="all">Export all your notes at once</h2>
+      <p>Both tools run on a Mac and read the Notes library there, so they see your iCloud notes once they've synced to the Mac. Notes kept only in On My iPhone don't sync and won't be included. Let Notes on the Mac finish downloading your notes and attachments first.</p>
+      <h3 id="obsidian-importer">Obsidian's Importer</h3>
+      <p>Obsidian's free Importer plugin reads your Notes library on the Mac and writes every note into an Obsidian vault as a Markdown file (<a href={src.obsidian}>Obsidian help</a>). It keeps folders, dates, checklists, tables, images, drawings, scans and links between notes. It skips locked notes, Smart Folders, and attachments that haven't downloaded from iCloud yet.</p>
+      <ol>
+        <li>Install <a href="https://obsidian.md/">Obsidian</a> on the Mac and create a vault.</li>
+        <li>In Settings, then Community plugins, install and turn on Importer.</li>
+        <li>Open Importer, choose Apple Notes as the format, and follow its steps to pick the Notes folder.</li>
+      </ol>
+      <p>The vault is an ordinary folder of Markdown files, so you can use it with any other app afterwards.</p>
+
+      <h3 id="exporter">Exporter</h3>
+      <p>Exporter is a free Mac app by Chintan Ghate that saves all your notes as Markdown or HTML files, keeping folders, dates and attachments (<a href={src.exporter}>App Store</a>). Its optional paid extras filter notebooks and schedule backups. Its page doesn't say what it does with locked notes, so unlock the ones you need first.</p>
+
+      <h2 id="check">What to check in the files</h2>
+      <p>Apple's guides don't say how Markdown export handles images, checklists, tables or links between notes, so open a few files before you rely on them:</p>
+      <ul>
+        <li>Images and attachments: check that each picture is there next to the Markdown file, and that the file links to it.</li>
+        <li>Checklists and tables: check they're still Markdown checklists and tables. Bear's guide says checklists from Notes arrive in Bear as plain bullets (<a href={src.bear}>Bear FAQ</a>).</li>
+        <li>Locked notes: unlock them before exporting. Obsidian's Importer skips them.</li>
+        <li>Drawings and scans: check they came across as images.</li>
+      </ul>
+
+      <h2 id="haven">Bringing the notes into Haven</h2>
+      <p>Haven on iPhone and iPad reads Markdown files from its Import from Notion screen. The name says Notion, but it takes any Markdown files.</p>
+      <ol>
+        <li>Save the exported files in a folder in Files.</li>
+        <li>In Haven, open Settings, then Import from Notion, and tap Select Notion Export.</li>
+        <li>Choose the folder, or pick single Markdown files.</li>
+      </ol>
+      <p>Each file becomes a note titled with its file name. Images, attachments and folders don't come across yet, so every note lands in All Notes. Links made in Apple Notes won't lead to the imported notes, so relink the ones you use most with Haven's <code>[[wiki links]]</code>, which work by note title.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Can I export all my Apple Notes at once on iPhone?</h3>
+      <p>Not with Notes itself: Apple's guide covers one note at a time. For everything at once, use a Mac with Obsidian's Importer or Exporter.</p>
+
+      <h3>Can I write Markdown in Apple Notes?</h3>
+      <p>No. Since iOS 26 and macOS 26 Notes can import Markdown files, but it turns them into formatted text; on a Mac they go into an Imported Notes folder (<a href={src.importMd}>Apple Support</a>).</p>
+
+      <h3>Does Markdown export work on iOS 18?</h3>
+      <p>No. Markdown export arrived with iOS 26, iPadOS 26 and macOS 26. On older versions, the Mac tools above still work.</p>
+
+      <h3>Will my iCloud notes stay in Apple Notes after I export?</h3>
+      <p>Yes. Exporting makes copies and changes nothing in Notes. Keep your notes there until you've checked the new app.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

@@ -1,0 +1,138 @@
+---
+// Bear alternatives (keyword map: "bear notes alternative", commercial; secondary "bear app free
+// alternative"). Bear's facts come from its own site, FAQ and blog (price change 24 Nov 2026);
+// other apps' facts live in src/data/apps.ts. Checked 1 Dec 2026.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import AppCta from '../../components/AppCta.astro';
+import AppFacts from '../../components/AppFacts.astro';
+import { CHECKED, factsFor, type FactKey } from '../../data/apps';
+
+const url = 'https://havennotes.app/alternatives/bear/';
+const title = 'Bear notes alternatives';
+const description =
+  'Bear Pro now costs $3.99 a month. Seven alternatives, free ones included, with prices, Markdown, links, sync and encryption compared.';
+const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
+const keys: FactKey[] = ['price', 'storage', 'links', 'encryption', 'ai', 'platforms'];
+
+const bear = {
+  price: 'https://blog.bear.app/2026/11/bear-web-is-almost-here-and-bear-pro-is-getting-a-new-price/',
+  web: 'https://blog.bear.app/2026/11/hello-bear-web/',
+  platforms: 'https://bear.app/faq/what-about-bear-for-web-android-windows',
+  privacy: 'https://bear.app/faq/syncing-privacy/',
+  forum: 'https://community.bear.app/t/bear-web-is-almost-here-and-bear-pro-is-getting-a-new-price/20115',
+  hn: 'https://news.ycombinator.com/item?id=50353383',
+  export: 'https://bear.app/faq/features-and-price-of-bear-pro/',
+};
+
+const article = {
+  '@type': 'Article',
+  '@id': `${url}#article`,
+  headline: title,
+  description,
+  url,
+  mainEntityOfPage: url,
+  image: { '@type': 'ImageObject', url: 'https://havennotes.app/og-image.png', width: 1200, height: 630 },
+  inLanguage: 'en',
+  datePublished: CHECKED.iso,
+  dateModified: CHECKED.iso,
+  author: { '@id': 'https://havennotes.app/about/#david-petersson' },
+  publisher: { '@id': 'https://havennotes.app/#organization' },
+  isPartOf: { '@id': 'https://havennotes.app/#website' },
+};
+const breadcrumbs = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://havennotes.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Alternatives', item: 'https://havennotes.app/alternatives/' },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+};
+---
+<BaseLayout
+  title="Bear Notes Alternatives, Free and Paid, Compared"
+  description={description}
+  currentPath="/alternatives/bear"
+  ogType="article"
+  extraSchema={[article, breadcrumbs]}
+>
+  <article class="py-20 md:py-24">
+    <div class="max-w-prose mx-auto px-6 prose-serif guide">
+      <nav aria-label="Breadcrumb" class="font-sans text-sm text-text-secondary mb-10">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/alternatives/">Alternatives</a>
+      </nav>
+
+      <header class="mb-12">
+        <Eyebrow>Alternatives</Eyebrow>
+        <h1 class="font-serif text-display mt-4">{title}</h1>
+        <p class="text-lg text-text-secondary mt-6 font-sans">
+          The closest free alternative to Bear is Obsidian, which also runs on Windows and Android. For an app as simple as Bear on Apple devices, there's Haven, with a graph of your notes and Pro at $1.99 a month. iA Writer is a one-time purchase, and Notesnook and Standard Notes encrypt everything. Here is what each costs and what you give up.
+        </p>
+        <p class="font-sans text-sm text-text-secondary mt-4">
+          By <a href="/about/">David Petersson</a>. Checked against Bear's own site and blog and each app's site and App Store page on <time datetime={CHECKED.iso}>{CHECKED.text}</time>. Haven is the app this site is for; it gets the same treatment as the others.
+        </p>
+      </header>
+
+      <h2 id="why">What changed at Bear</h2>
+      <p>On 24 November 2026 Bear Pro went from $2.99 to $3.99 a month, and from $29.99 to $39.99 a year, the same day Bear Web launched (<a href={bear.price}>Bear's announcement</a>). People who already subscribe keep the old price if they don't use Bear Web. There's no lifetime option.</p>
+      <p>The price isn't the only reason people look around. In Bear's own forum and on Hacker News, the other points are that Bear runs only on Apple devices, with no plans for Android or Windows (<a href={bear.platforms}>Bear FAQ</a>), that notes sit in Bear's database rather than as files, and that sync is iCloud only (<a href={bear.forum}>forum thread</a>, <a href={bear.hn}>Hacker News</a>).</p>
+      <p>Bear Web does help with the Windows question: with Pro you can open your notes in any browser (<a href={bear.web}>Bear Web</a>). It doesn't work if you've turned on Advanced Data Protection, though, and with that on, Bear's note text is end-to-end encrypted while titles and tags are not (<a href={bear.privacy}>Bear FAQ</a>).</p>
+
+      <h2 id="apps">The alternatives</h2>
+
+      <h3 id="haven">Haven Notes</h3>
+      <AppFacts facts={factsFor('haven', keys)} />
+      <p>Haven is the closest to Bear in spirit: a Markdown editor for iPhone, iPad and Mac with <code>[[wiki links]]</code>, backlinks and tags. It adds a graph of how your notes connect, and its encryption covers every note before it syncs instead of single notes you lock.</p>
+      <p>What you give up: Bear's export formats, iCloud sync (Haven Pro syncs through a server you run yourself, which takes setup) and a web app. Pick Haven if you want Bear's simplicity, a graph, and a lower price.</p>
+
+      <h3 id="obsidian">Obsidian</h3>
+      <AppFacts facts={factsFor('obsidian', keys)} />
+      <p>Obsidian is free, keeps notes as Markdown files you can open in any app, and runs everywhere, including Windows, Linux and Android. You pay only for its own sync service, from $4 a month billed yearly; iCloud Drive works too on Apple devices.</p>
+      <p>What you give up: Bear's polish. Obsidian takes more setup, and on a phone it can feel slower. Pick Obsidian for a free app that runs on every system.</p>
+
+      <h3 id="ia-writer">iA Writer</h3>
+      <AppFacts facts={factsFor('iawriter', keys)} />
+      <p>iA Writer is a Markdown writing app you buy once per platform, with no subscription. It works on plain files in iCloud Drive, Dropbox or a folder you choose, and has <code>[[wiki links]]</code> but no backlinks.</p>
+      <p>Pick iA Writer if you use Bear mostly to write, and want to stop paying monthly.</p>
+
+      <h3 id="ulysses">Ulysses</h3>
+      <AppFacts facts={factsFor('ulysses', keys)} />
+      <p>Ulysses is a writing app for Apple devices that syncs through iCloud like Bear, organised around sheets and groups for longer projects. It costs more than Bear Pro.</p>
+      <p>Pick Ulysses for books, articles and other long writing.</p>
+
+      <h3 id="notesnook">Notesnook</h3>
+      <AppFacts facts={factsFor('notesnook', keys)} />
+      <p>Notesnook encrypts every note before it leaves the device, is open source, and has a free plan with sync. Its editor is rich text, not Markdown, but it imports and exports Markdown files.</p>
+      <p>Pick Notesnook if you want every note encrypted, on every platform.</p>
+
+      <h3 id="standard-notes">Standard Notes</h3>
+      <AppFacts facts={factsFor('standardnotes', keys)} />
+      <p>Standard Notes encrypts every note on every plan and runs on every platform. Its free plan is plain text only; Markdown and other editors are on paid plans.</p>
+      <p>Pick Standard Notes for encrypted notes that last, if plain text is enough to start.</p>
+
+      <h3 id="upnote">UpNote</h3>
+      <AppFacts facts={factsFor('upnote', keys)} />
+      <p>UpNote runs on Windows and Android as well as Apple devices, and sells a lifetime licence for $39.99, the same as one year of Bear Pro. Notes sync through its cloud and aren't end-to-end encrypted.</p>
+      <p>Pick UpNote if you want to pay once and use Windows or Android.</p>
+
+      <h2 id="moving">Moving your notes out of Bear</h2>
+      <p>Bear exports notes as Markdown on the free plan. Pro adds PDF, HTML, DOCX and JPG (<a href={bear.export}>Bear FAQ</a>). Select the notes, export them as Markdown, and you have files any of the apps above can import.</p>
+      <p>To bring them into Haven, open Settings on iPhone or iPad, then Import from Notion, and choose the files or their folder; the importer reads any Markdown files. Each file becomes a note titled with its file name, and Bear's <code>[[wiki links]]</code> keep working, because Haven uses the same syntax and matches a link to the note with that title. Images and attachments don't come across yet.</p>
+      <p class="font-sans text-base">
+        <a href={appStoreUrl}>Get Haven Notes on the App Store</a>
+      </p>
+
+      <h2 id="questions">Questions</h2>
+
+      <h3>Is there a free alternative to Bear?</h3>
+      <p>Obsidian is free with no limits on notes. Notesnook's free plan includes encrypted sync. Apple Notes is free and syncs through iCloud. Haven is free on one device. Bear itself is free too, without sync.</p>
+
+      <h3>Did Bear Pro's price go up?</h3>
+      <p>Yes. Since 24 November 2026 it's $3.99 a month or $39.99 a year, up from $2.99 and $29.99. Existing subscribers keep the old price unless they want Bear Web.</p>
+
+      <h3>Which alternative works on Windows?</h3>
+      <p>Obsidian, iA Writer, Notesnook, Standard Notes and UpNote all have Windows apps. Bear itself now works in a browser on Windows through Bear Web, with Pro.</p>
+    </div>
+  </article>
+  <AppCta />
+</BaseLayout>

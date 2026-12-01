@@ -1,0 +1,21 @@
+---
+// The short fact list under each app on the alternatives pages: price, where notes are kept,
+// links, encryption and AI. Every value is checked against the app's own site or App Store page
+// on the date the page states; re-check them in the content refresh (ops/refresh.json).
+interface Fact {
+  label: string;
+  value: string;
+}
+interface Props {
+  facts: Fact[];
+}
+const { facts } = Astro.props;
+---
+<dl class="app-facts">
+  {facts.map((f) => (
+    <div>
+      <dt>{f.label}</dt>
+      <dd>{f.value}</dd>
+    </div>
+  ))}
+</dl>
