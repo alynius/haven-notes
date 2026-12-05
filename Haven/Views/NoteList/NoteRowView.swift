@@ -26,11 +26,8 @@ struct NoteRowView: View {
                 }
             }
 
-            if !note.bodyPlaintext.isEmpty {
-                Text(note.bodyPlaintext)
-                    .font(.havenCaption)
-                    .foregroundColor(Color.havenTextSecondary)
-                    .lineLimit(2)
+            if !note.bodyPlaintext.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                preview
             }
 
             Text(note.updatedAt, style: .relative)
@@ -39,6 +36,26 @@ struct NoteRowView: View {
         }
         .padding(.vertical, Spacing.sm)
         .accessibilityElement(children: .combine)
+    }
+
+    /// The longest cut of the note that fits in two lines, ending on a whole word and "…". It used to
+    /// be the whole note with a two-line limit: every preview was cut off mid-text, which the
+    /// accessibility audit reported as "text may be clipped" (with no element, as the row is one
+    /// combined element), and VoiceOver read each row's whole note (5 Dec 2026).
+    private var preview: some View {
+        let excerpts = PreviewExcerpt.candidates(for: note.bodyPlaintext)
+        return TwoLineCap {
+            Text(verbatim: "A\nA").hidden() // two lines of the same font, at any text size
+            ViewThatFits(in: .vertical) {
+                ForEach(excerpts.indices, id: \.self) { index in
+                    Text(excerpts[index])
+                        // Only the last, a single word, could still be too long for two lines.
+                        .lineLimit(index == excerpts.count - 1 ? 2 : nil)
+                }
+            }
+        }
+        .font(.havenCaption)
+        .foregroundColor(Color.havenTextSecondary)
     }
 
     private var titleLine: some View {
@@ -76,5 +93,54 @@ struct NoteRowView: View {
             .clipShape(.rect(cornerRadius: CornerRadius.xs))
             .fixedSize()
         }
+    }
+}
+
+/// Offers its second view at most the height of its first (a hidden two-line text in the same
+/// font), and takes the size the second view needs: one line for a short note, two at most.
+private struct TwoLineCap: Layout {
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        guard subviews.count == 2 else { return .zero }
+        return subviews[1].sizeThatFits(capped(proposal.width, subviews))
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        guard subviews.count == 2 else { return }
+        // Hidden, but at its own size: squeezed to nothing, it read as clipped text to the audit.
+        subviews[0].place(at: bounds.origin, proposal: ProposedViewSize(width: bounds.width, height: nil))
+        subviews[1].place(at: bounds.origin, proposal: capped(bounds.width, subviews))
+    }
+
+    private func capped(_ width: CGFloat?, _ subviews: Subviews) -> ProposedViewSize {
+        let twoLines = subviews[0].sizeThatFits(ProposedViewSize(width: width, height: nil)).height
+        return ProposedViewSize(width: width, height: twoLines + 1) // + 1: rounding, far below a third line
+    }
+}
+
+/// Cuts of a note's text for its preview in the list.
+enum PreviewExcerpt {
+    /// The text itself, then shorter and shorter cuts of it, each ending on a whole word with "…",
+    /// longest first. Only the first `limit` characters count: more never fits in two lines.
+    static func candidates(for text: String, limit: Int = 280) -> [String] {
+        let text = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty else { return [] }
+        var cuts: [String] = []
+        if text.count <= limit { cuts.append(text) }
+
+        let head = text.prefix(limit + 1)
+        var wordEnds: [Substring.Index] = []
+        var previousIsSpace = true
+        for index in head.indices {
+            let isSpace = head[index].isWhitespace
+            if isSpace && !previousIsSpace { wordEnds.append(index) }
+            previousIsSpace = isSpace
+        }
+        for end in wordEnds.reversed() {
+            var cut = String(head[..<end])
+            while let last = cut.last, ",;:.-–—".contains(last) { cut.removeLast() }
+            if !cut.isEmpty { cuts.append(cut + "…") }
+        }
+        if cuts.isEmpty { cuts.append(String(text.prefix(limit)) + "…") }
+        return cuts
     }
 }
