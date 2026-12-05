@@ -33,7 +33,7 @@ The audit ran on the five screens in light and in dark mode, with the demo libra
 
 | Screen | Light | Dark |
 |---|---|---|
-| Note list | 1 "text may be clipped" (open, below) | the same |
+| Note list | 1 "text may be clipped" (fixed 5 Dec, below) | the same |
 | Settings | passes (2 accepted, below) | passes (2 accepted) |
 | New note (editor) | passes | passes |
 | Search | passes | passes |
@@ -49,9 +49,21 @@ Fixed:
 
 Accepted (in the test, with the reason): Settings' "Help" header and Export footer, "Dynamic Type partially unsupported". Both grow with the text size; checked at the largest accessibility size. They're List header and footer views the audit can't resize in place.
 
-Open: one "Text of this element may be clipped at larger Dynamic Type sizes" on the note list, with no element. It isn't the row title or the preview: lifting each one's line limit left the flag in place. The likeliest source is the last row, which the screen edge cuts off in a long list.
+Open at the time (fixed 5 December 2026, below): one "Text of this element may be clipped at larger Dynamic Type sizes" on the note list, with no element.
 
 Not covered: graph labels stay 12 pt at every text size (they're drawn to a fixed screen size); VoiceOver reads each note's title and link count instead.
+
+## The note list's clipped text (5 December 2026, iOS 27.0, iPhone 17 Pro, light)
+
+With the demo library on the simulator, the note list showed four "Text clipped" flags, none with an element (the row is one combined accessibility element, so the audit can't name the text inside it). Bisecting by hiding one part of the row at a time found the source. With the rows blanked out, the flags went away. With the date or the folder chip hidden, all four stayed. With the preview hidden, the audit passed.
+
+It was the **note preview**. The preview was the note's whole text with a two-line limit, so every preview was cut off mid-text. The audit reports cut-off text as clipped. Blank lines weren't the trigger: collapsing them left all four flags. A preview short enough to fit passed. Lifting the line limit (the check on 1 December) only moved the cut to the screen edge, where the full notes ran off the page, so the flag stayed. VoiceOver also read each row's whole note.
+
+Fixed: the preview now shows the longest cut of the note that fits in two lines, ending on a whole word and "…" (`NoteRowView.swift`, `ViewThatFits` with a two-line height measured from the same font, so it follows the text size). At the default size the list looks the same, except that previews end on a whole word and lose the empty second line some had. At the largest accessibility size the preview fills two lines ("Now / Four Thousand…") instead of being cut mid-word. VoiceOver reads the shown excerpt.
+
+The audit now passes on all five screens, at the default text size and at the largest accessibility size. The test never accepted this flag: its handler only accepts Settings' two Dynamic Type issues, so a clipped text fails it.
+
+Search results use the same pattern (the note text, cut at three lines). The search audit runs with no query, so it doesn't see them. They're worth the same treatment.
 
 ## Still needs a person
 
