@@ -1,18 +1,21 @@
 ---
 // Notes apps without AI (keyword map: "notes app without ai", commercial). Facts about each app
 // live in src/data/apps.ts; the switch-off steps come from each maker's help pages linked below.
-// Checked 1 Dec 2026. "None" for an app means its site, help and release notes mention no
+// Checked 1 Dec 2026; the Notion and Goodnotes steps re-checked 16 Dec 2026 against Notion's AI FAQ,
+// Goodnotes' pricing page and its Enterprise license-key help page. "None" for an app means its site, help and release notes mention no
 // built-in generative AI on that date; re-check at each content refresh (ops/refresh.json).
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Eyebrow from '../components/Eyebrow.astro';
 import AppCta from '../components/AppCta.astro';
 import AppFacts from '../components/AppFacts.astro';
-import { CHECKED, factsFor, type FactKey } from '../data/apps';
+import { APPS, CHECKED, factsFor, type AppId, type FactKey } from '../data/apps';
 
 const url = 'https://havennotes.app/no-ai-notes-app/';
-const title = 'Notes apps without AI';
+const title = 'Note-taking apps without AI';
 const description =
-  'Seven notes apps with no AI built in, and how to switch AI off in Notion, Apple Notes, Evernote, Craft, OneNote and NotePlan.';
+  'Seven note-taking apps with no AI built in, which of them run on Android, and how to switch AI off in Notion, Apple Notes, Evernote, Craft, OneNote, NotePlan and Goodnotes.';
+const MODIFIED = { iso: '2026-12-16', text: '16 December 2026' };
+const noAiApps: AppId[] = ['haven', 'bear', 'obsidian', 'iawriter', 'notesnook', 'standardnotes', 'upnote'];
 const appStoreUrl = 'https://apps.apple.com/app/id6761369750';
 const keys: FactKey[] = ['price', 'ai', 'encryption', 'platforms'];
 
@@ -31,6 +34,8 @@ const src = {
     'https://support.microsoft.com/en-us/office/how-to-turn-off-copilot-in-microsoft-365-family-and-personal-subscriptions-bc7e530b-152d-4123-8e78-edc06f8b85f1',
   noteplan: 'https://help.noteplan.co/article/219-hidden-settings',
   goodnotes: 'https://www.goodnotes.com/pricing',
+  goodnotesEnterprise:
+    'https://go.goodnotes.com/support/what-features-can-i-enable-or-disable-with-my-license-key',
 };
 
 const article = {
@@ -43,14 +48,14 @@ const article = {
   image: { '@type': 'ImageObject', url: 'https://havennotes.app/og-image.png', width: 1200, height: 630 },
   inLanguage: 'en',
   datePublished: CHECKED.iso,
-  dateModified: CHECKED.iso,
+  dateModified: MODIFIED.iso,
   author: { '@id': 'https://havennotes.app/about/#david-petersson' },
   publisher: { '@id': 'https://havennotes.app/#organization' },
   isPartOf: { '@id': 'https://havennotes.app/#website' },
 };
 ---
 <BaseLayout
-  title="Notes Apps Without AI, and How to Turn AI Off"
+  title="Note-Taking Apps Without AI, and How to Turn AI Off"
   description={description}
   currentPath="/no-ai-notes-app"
   ogType="article"
@@ -62,10 +67,10 @@ const article = {
         <Eyebrow>No AI</Eyebrow>
         <h1 class="font-serif text-display mt-4">{title}</h1>
         <p class="text-lg text-text-secondary mt-6 font-sans">
-          These notes apps have no AI built in: Haven, Bear, Obsidian, iA Writer, Notesnook, Standard Notes and UpNote. If you'd rather keep the app you use now, the second half of this page shows how to switch AI off in Notion, Apple Notes, Evernote, Craft, OneNote and NotePlan, and where that isn't fully possible.
+          These note-taking apps have no AI built in: Haven, Bear, Obsidian, iA Writer, Notesnook, Standard Notes and UpNote. If you'd rather keep the app you use now, the second half of this page shows how to switch AI off in Notion, Apple Notes, Evernote, Craft, OneNote, NotePlan and Goodnotes, and where that isn't fully possible.
         </p>
         <p class="font-sans text-sm text-text-secondary mt-4">
-          By <a href="/about/">David Petersson</a>. Checked against each app's own site, help pages and release notes on <time datetime={CHECKED.iso}>{CHECKED.text}</time>. Haven is the app this site is for; it gets the same treatment as the others.
+          By <a href="/about/">David Petersson</a>. Checked against each app's own site, help pages and release notes on <time datetime={CHECKED.iso}>{CHECKED.text}</time>; the Notion and Goodnotes steps on <time datetime={MODIFIED.iso}>{MODIFIED.text}</time>. Haven is the app this site is for; it gets the same treatment as the others.
         </p>
       </header>
 
@@ -73,7 +78,31 @@ const article = {
       <p>An app makes this list if it has no feature that writes, rewrites or summarises your notes with an AI model, and sends nothing to one. Two apps on the list let you connect an outside AI tool yourself if you want to: Bear on the Mac has an optional Claude connector (<a href={src.bearConnector}>Bear's blog</a>), and Obsidian has published skills for outside AI agents (<a href={src.obsidianRoadmap}>Obsidian's roadmap</a>). Neither does anything until you set it up.</p>
       <p>For Obsidian, Notesnook, Standard Notes and UpNote, “None” means their sites and release notes mention no built-in AI. iA Writer and Notesnook have said so outright: iA's FAQ says the app has no chatbot and doesn't write for you (<a href={src.iaFaq}>iA FAQ</a>), and Notesnook says it won't add anything that reads your notes (<a href={src.notesnook}>Notesnook</a>).</p>
 
-      <h2 id="apps">Notes apps with no AI built in</h2>
+      <h2 id="apps">Note-taking apps with no AI built in</h2>
+
+      <div tabindex="0" role="region" aria-label="The seven apps side by side, scrolls sideways" class="overflow-x-auto my-8">
+        <table class="w-full border-collapse text-sm min-w-[600px] md:min-w-0 font-sans">
+          <caption class="sr-only">Note-taking apps with no built-in AI: where they run, what they cost and how they encrypt notes</caption>
+          <thead>
+            <tr>
+              {['App', 'Runs on', 'Price', 'Encryption'].map((h) => (
+                <th scope="col" class="text-micro font-semibold tracking-[0.08em] uppercase text-text-secondary text-left py-3 px-3 border-b border-border bg-surface">{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {noAiApps.map((id) => (
+              <tr>
+                <th scope="row" class="py-3 px-3 border-b border-border text-left font-semibold align-top"><a href={`#${id === 'iawriter' ? 'ia-writer' : id === 'standardnotes' ? 'standard-notes' : id}`}>{APPS[id].name}</a></th>
+                <td class="py-3 px-3 border-b border-border align-top">{APPS[id].facts.platforms}</td>
+                <td class="py-3 px-3 border-b border-border align-top">{APPS[id].facts.price}</td>
+                <td class="py-3 px-3 border-b border-border align-top">{APPS[id].facts.encryption}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>On Android, that leaves Obsidian, iA Writer, Notesnook, Standard Notes and UpNote. Haven and Bear run only on Apple devices.</p>
 
       <h3 id="haven">Haven Notes</h3>
       <AppFacts facts={factsFor('haven', keys)} />
@@ -106,7 +135,7 @@ const article = {
       <h2 id="turn-off">Turning AI off in the app you have</h2>
 
       <h3 id="notion">Notion</h3>
-      <p>Notion AI comes in full with the Business and Enterprise plans, and Free and Plus get a limited trial. Only owners of an Enterprise workspace can turn Notion AI off completely. On other plans you can turn off parts of it, such as web search, in Settings, then Notion AI (<a href={src.notionAi}>Notion help</a>).</p>
+      <p>Notion AI comes in full with the Business and Enterprise plans, and Free and Plus get a limited number of free AI responses. A workspace owner, on any plan, can open Settings, then Notion AI, and turn off AI web search, turn off skills for the whole workspace, choose which models members can pick and set usage limits. Notion's AI help names no single switch that removes Notion AI, and no setting for members who aren't owners (<a href={src.notionAi}>Notion help</a>).</p>
 
       <h3 id="apple-notes">Apple Notes</h3>
       <p>The AI in Notes is Apple Intelligence: Writing Tools and, on iPhone 15 Pro and later, summaries of audio recordings. On a Mac with macOS 26, open System Settings, then Apple Intelligence &amp; Siri, and turn it off (<a href={src.appleMac}>Apple Support</a>). On iPhone with iOS 26, go to Settings, then Screen Time, then Content &amp; Privacy Restrictions, then Intelligence &amp; Siri, and turn off Writing Tools (<a href={src.appleIos26}>Apple Support</a>). Apple's iOS 27 guide lists switches for single features and none for Writing Tools (<a href={src.appleIos27}>Apple Support</a>).</p>
@@ -124,7 +153,7 @@ const article = {
       <p>NotePlan's AI uses OpenAI and sends a note only when you ask it to. You can switch it off with the Enable/Disable OpenAI setting, found by searching the Command Bar (<a href={src.noteplan}>NotePlan help</a>).</p>
 
       <h3 id="goodnotes">Goodnotes</h3>
-      <p>Goodnotes AI comes with every plan, and its pricing page marks the free plan's AI as something you can disable (<a href={src.goodnotes}>Goodnotes</a>).</p>
+      <p>Goodnotes AI comes with every plan. Its pricing page marks the free plan's AI as something that can be disabled, but doesn't say how, and we found no setting for it on a personal account (<a href={src.goodnotes}>Goodnotes</a>). Businesses on Goodnotes Enterprise can: their IT team turns AI off through managed app configuration, with one switch for the AI that uses outside servers (Ask Goodnotes, paraphrasing, grammar checking) and another for on-device tools such as spellcheck and Math Assist (<a href={src.goodnotesEnterprise}>Goodnotes help</a>).</p>
 
       <h2 id="haven-why">Why Haven has none</h2>
       <p>Haven was made for notes you want to keep to yourself. It has no account, no analytics and nothing that sends your notes anywhere, unless you set up sync to your own server, which can encrypt them first. AI features would mean sending notes to a model, so Haven leaves them out.</p>
@@ -139,6 +168,12 @@ const article = {
 
       <h3>Is Obsidian free of AI?</h3>
       <p>Obsidian has no AI built in. Community plugins can add it, and its Web Clipper has an optional feature that uses an AI model with your own key.</p>
+
+      <h3>How do I turn off Goodnotes AI?</h3>
+      <p>On a personal account, we found no switch in Goodnotes' published pages. On Goodnotes Enterprise, your IT team can turn off the cloud AI and the on-device tools separately (see <a href="#goodnotes">Goodnotes</a> above).</p>
+
+      <h3>How do I turn off Notion AI?</h3>
+      <p>Only partly, and only as a workspace owner: Settings, then Notion AI, where you can turn off web search and skills and limit models and usage (see <a href="#notion">Notion</a> above).</p>
 
       <h3>Can I still use AI with my notes if I want it?</h3>
       <p>In Bear on the Mac and in Obsidian you can connect an outside AI tool yourself. Haven has no such connection.</p>
