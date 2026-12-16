@@ -119,12 +119,12 @@ const structuredData = {
   <body>
     <a
       href="#main"
-      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:px-4 focus:py-2 focus:bg-accent focus:text-bg focus:font-semibold focus:rounded-md"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-200 focus:px-4 focus:py-2 focus:bg-accent focus:text-bg focus:font-semibold focus:rounded-md"
     >
       Skip to content
     </a>
     <Nav currentPath={currentPath} />
-    <main id="main" tabindex="-1" class="focus:outline-none">
+    <main id="main" tabindex="-1" class="focus:outline-hidden">
       <slot />
     </main>
     <Footer />

@@ -1,6 +1,312 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* Scan only src/ for class names, as Tailwind 3's content setting did (not the plans in superpowers/). */
+@import 'tailwindcss' source('..');
+
+@theme {
+  --color-bg: rgb(var(--c-bg));
+  --color-surface: rgb(var(--c-surface));
+  --color-elevated: rgb(var(--c-elevated));
+
+  --color-text-primary: rgb(var(--c-text-primary));
+  --color-text-secondary: rgb(var(--c-text-secondary));
+
+  --color-accent: rgb(var(--c-accent));
+  --color-accent-hover: rgb(var(--c-accent-hover));
+
+  --color-border: rgb(var(--c-border));
+  --color-border-strong: rgb(var(--c-border-strong));
+
+  --font-serif: Georgia, 'Times New Roman', Times, serif;
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+
+  --text-micro: 12px;
+  --text-micro--line-height: 1.4;
+  --text-hero: clamp(36px, 5vw, 64px);
+  --text-hero--line-height: 1.1;
+  --text-hero--letter-spacing: -0.025em;
+  --text-display: clamp(32px, 4vw, 56px);
+  --text-display--line-height: 1.12;
+  --text-display--letter-spacing: -0.02em;
+
+  --background-image-glow-top: radial-gradient(
+    ellipse 80% 60% at 50% 0%,
+    rgba(160, 133, 94, 0.18),
+    transparent 70%
+  );
+  --background-image-glow-center: radial-gradient(
+    ellipse 60% 50% at center,
+    rgba(160, 133, 94, 0.12),
+    transparent 70%
+  );
+  --background-image-glow-right: radial-gradient(
+    ellipse 60% 60% at 70% 40%,
+    rgba(160, 133, 94, 0.15),
+    transparent 70%
+  );
+  --background-image-glow-bottom: radial-gradient(
+    ellipse 60% 50% at 50% 100%,
+    rgba(160, 133, 94, 0.15),
+    transparent 70%
+  );
+
+  --shadow-warm-sm: 0 4px 12px hsl(30, 30%, 4%, 0.4);
+  --shadow-warm-md:
+    0 12px 32px hsl(30, 30%, 4%, 0.45), 0 4px 16px hsl(30, 30%, 4%, 0.3);
+  --shadow-warm-lg:
+    0 24px 64px hsl(30, 30%, 4%, 0.5), 0 8px 24px hsl(30, 30%, 4%, 0.35);
+  --shadow-accent-glow: 0 0 40px rgba(160, 133, 94, 0.25);
+
+  /* The 640px reading column. Tailwind 4's built-in prose width is a fixed 65ch, so this one has its own name. */
+  --container-reading: 640px;
+
+  --ease-ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
+
+@utility accent-italic {
+  @apply text-accent;
+  font-style: italic;
+  font-weight: 400;
+}
+
+@utility prose-serif {
+  @apply font-serif;
+  font-size: 18px;
+  line-height: 1.75;
+
+  & p {
+    margin-bottom: 1.25em;
+  }
+
+  & ul {
+    margin-bottom: 1.25em;
+  }
+
+  & ol {
+    margin-bottom: 1.25em;
+  }
+
+  & li {
+    margin-bottom: 0.4em;
+  }
+
+  & h2 {
+    font-size: 32px;
+    margin-top: 2em;
+    margin-bottom: 0.6em;
+  }
+
+  & h3 {
+    font-size: 22px;
+    margin-top: 1.8em;
+    margin-bottom: 0.6em;
+  }
+
+  & a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+}
+
+@utility guide {
+  /* Guides: numbered steps, bullets and file names. The base reset removes list markers, and
+     the other prose pages are left as they are. */
+  & ol {
+    list-style: decimal;
+    padding-left: 1.5em;
+  }
+
+  & ul {
+    list-style: disc;
+    padding-left: 1.5em;
+  }
+
+  & li::marker {
+    color: rgb(var(--c-text-secondary));
+  }
+
+  & code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85em;
+    background: rgb(var(--c-surface));
+    border: 1px solid rgb(var(--c-border));
+    border-radius: 4px;
+    padding: 0.1em 0.35em;
+    overflow-wrap: anywhere;
+  }
+
+  & pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8em;
+    line-height: 1.55;
+    background: rgb(var(--c-surface));
+    border: 1px solid rgb(var(--c-border));
+    border-radius: 6px;
+    padding: 1em 1.1em;
+    overflow-x: auto;
+    margin-bottom: 1.25em;
+  }
+
+  & pre code {
+    font-size: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+
+  & .guide-list {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  & .guide-list h2 {
+    font-size: 26px;
+    margin-top: 0;
+  }
+
+  /* Alternatives pages: the facts under each app, label beside value on wide screens and
+     stacked on phones. */
+  & .app-facts {
+    @apply font-sans;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 1.25em;
+    border-top: 1px solid rgb(var(--c-border));
+  }
+
+  & .app-facts > div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.1em 1em;
+    padding: 0.55em 0;
+    border-bottom: 1px solid rgb(var(--c-border));
+  }
+
+  @media (min-width: 640px) {
+    & .app-facts > div {
+      grid-template-columns: 9.5em 1fr;
+    }
+  }
+
+  & .app-facts dt {
+    color: rgb(var(--c-text-secondary));
+  }
+
+  & .app-facts dd {
+    margin: 0;
+  }
+}
+
+@utility guide-list {
+  .guide & {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .guide & h2 {
+    font-size: 26px;
+    margin-top: 0;
+  }
+}
+
+@utility app-facts {
+  /* Alternatives pages: the facts under each app, label beside value on wide screens and
+     stacked on phones. */
+  .guide & {
+    @apply font-sans;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 1.25em;
+    border-top: 1px solid rgb(var(--c-border));
+  }
+
+  .guide & > div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.1em 1em;
+    padding: 0.55em 0;
+    border-bottom: 1px solid rgb(var(--c-border));
+  }
+
+  @media (min-width: 640px) {
+    .guide & > div {
+      grid-template-columns: 9.5em 1fr;
+    }
+  }
+
+  .guide & dt {
+    color: rgb(var(--c-text-secondary));
+  }
+
+  .guide & dd {
+    margin: 0;
+  }
+}
+
+@utility reveal {
+  opacity: 1;
+  transform: none;
+
+  /* Smooth in-page scrolling only for people who haven't asked for less motion. */
+
+  @media (prefers-reduced-motion: no-preference) {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+
+    &.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@utility visible {
+  @media (prefers-reduced-motion: no-preference) {
+    &.reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@utility reveal-delay-1 {
+  @media (prefers-reduced-motion: no-preference) {
+    transition-delay: 0.1s;
+  }
+}
+
+@utility reveal-delay-2 {
+  @media (prefers-reduced-motion: no-preference) {
+    transition-delay: 0.2s;
+  }
+}
+
+@utility reveal-delay-3 {
+  @media (prefers-reduced-motion: no-preference) {
+    transition-delay: 0.3s;
+  }
+}
 
 @layer base {
   /* Paper and espresso: cream by day, espresso at night (design/brand/brand.md).
@@ -92,163 +398,12 @@
   }
 
   code, kbd, samp {
-    @apply font-mono text-sm bg-surface border border-border rounded px-1.5 py-0.5;
+    @apply font-mono text-sm bg-surface border border-border rounded-sm px-1.5 py-0.5;
   }
 }
 
 @layer components {
-  .accent-italic {
-    @apply text-accent;
-    font-style: italic;
-    font-weight: 400;
-  }
-
-  .prose-serif {
-    @apply font-serif;
-    font-size: 18px;
-    line-height: 1.75;
-  }
-
-  .prose-serif p,
-  .prose-serif ul,
-  .prose-serif ol {
-    margin-bottom: 1.25em;
-  }
-
-  .prose-serif li {
-    margin-bottom: 0.4em;
-  }
-
-  .prose-serif h2 {
-    font-size: 32px;
-    margin-top: 2em;
-    margin-bottom: 0.6em;
-  }
-
-  .prose-serif h3 {
-    font-size: 22px;
-    margin-top: 1.8em;
-    margin-bottom: 0.6em;
-  }
-
-  .prose-serif a {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    text-decoration-thickness: 1px;
-  }
-
-  /* Guides: numbered steps, bullets and file names. The base reset removes list markers, and
-     the other prose pages are left as they are. */
-  .guide ol {
-    list-style: decimal;
-    padding-left: 1.5em;
-  }
-
-  .guide ul {
-    list-style: disc;
-    padding-left: 1.5em;
-  }
-
-  .guide li::marker {
-    color: rgb(var(--c-text-secondary));
-  }
-
-  .guide code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.85em;
-    background: rgb(var(--c-surface));
-    border: 1px solid rgb(var(--c-border));
-    border-radius: 4px;
-    padding: 0.1em 0.35em;
-    overflow-wrap: anywhere;
-  }
-
-  .guide pre {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.8em;
-    line-height: 1.55;
-    background: rgb(var(--c-surface));
-    border: 1px solid rgb(var(--c-border));
-    border-radius: 6px;
-    padding: 1em 1.1em;
-    overflow-x: auto;
-    margin-bottom: 1.25em;
-  }
-
-  .guide pre code {
-    font-size: inherit;
-    background: none;
-    border: 0;
-    padding: 0;
-  }
-
-  .guide .guide-list {
-    list-style: none;
-    padding-left: 0;
-  }
-
-  .guide .guide-list h2 {
-    font-size: 26px;
-    margin-top: 0;
-  }
-
-  /* Alternatives pages: the facts under each app, label beside value on wide screens and
-     stacked on phones. */
-  .guide .app-facts {
-    @apply font-sans;
-    font-size: 15px;
-    line-height: 1.5;
-    margin: 0 0 1.25em;
-    border-top: 1px solid rgb(var(--c-border));
-  }
-
-  .guide .app-facts > div {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 0.1em 1em;
-    padding: 0.55em 0;
-    border-bottom: 1px solid rgb(var(--c-border));
-  }
-
-  @media (min-width: 640px) {
-    .guide .app-facts > div {
-      grid-template-columns: 9.5em 1fr;
-    }
-  }
-
-  .guide .app-facts dt {
-    color: rgb(var(--c-text-secondary));
-  }
-
-  .guide .app-facts dd {
-    margin: 0;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
-
-  /* Smooth in-page scrolling only for people who haven't asked for less motion. */
   @media (prefers-reduced-motion: no-preference) {
     html { scroll-behavior: smooth; }
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
-                  transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
   }
 }
