@@ -1,0 +1,26 @@
+{
+  "name": "haven-sync-server",
+  "version": "1.0.0",
+  "description": "Self-hosted sync server for Haven, the private, offline-first notes app",
+  "license": "MIT",
+  "private": true,
+  "main": "server.js",
+  "bin": {
+    "haven-sync": "cli.js"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "cli": "node --env-file-if-exists=.env cli.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^13.1.1",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.4"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  }
+}

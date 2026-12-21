@@ -1,0 +1,51 @@
+# Haven sync server with Docker Compose.
+#
+#   docker compose up -d
+#   docker compose exec haven-sync node cli.js user:add you@example.com
+#
+# The server speaks plain HTTP, so it is published on 127.0.0.1 only. Put a
+# TLS reverse proxy in front of it (see "HTTPS with Caddy" in README.md); the
+# Haven app only connects over HTTPS.
+
+services:
+  haven-sync:
+    build: .
+    image: haven-sync-server:local
+    restart: unless-stopped
+    init: true
+    environment:
+      # One reverse proxy (Caddy on the host or in this file) sits in front.
+      TRUST_PROXY: "1"
+      # Optional settings; see .env.example for all of them.
+      # ALLOW_REGISTRATION: "false"
+      # MAX_PUSH_SIZE: "50mb"
+    volumes:
+      - haven-data:/data
+    ports:
+      - "127.0.0.1:3000:3000"
+
+  # Uncomment to run Caddy here instead of on the host. Point your domain's
+  # DNS at this machine, open ports 80 and 443, and create a Caddyfile next to
+  # this file containing:
+  #
+  #   sync.example.com {
+  #     reverse_proxy haven-sync:3000
+  #   }
+  #
+  # caddy:
+  #   image: caddy:2
+  #   restart: unless-stopped
+  #   ports:
+  #     - "80:80"
+  #     - "443:443"
+  #   volumes:
+  #     - ./Caddyfile:/etc/caddy/Caddyfile:ro
+  #     - caddy-data:/data
+  #     - caddy-config:/config
+  #   depends_on:
+  #     - haven-sync
+
+volumes:
+  haven-data:
+  # caddy-data:
+  # caddy-config:
