@@ -37,8 +37,8 @@ If you don't want the server on the public internet, a private network such as [
 ## Quick start with Docker
 
 ```sh
-git clone https://github.com/alynius/haven-sync-server.git
-cd haven-sync-server
+git clone --depth 1 https://github.com/alynius/haven-notes.git
+cd haven-notes/sync-server
 docker compose up -d
 ```
 
@@ -60,8 +60,8 @@ Next, [set up HTTPS](#https-with-caddy) and [connect the app](#connect-the-haven
 ## Install without Docker
 
 ```sh
-git clone https://github.com/alynius/haven-sync-server.git
-cd haven-sync-server
+git clone --depth 1 https://github.com/alynius/haven-notes.git
+cd haven-notes/sync-server
 npm ci --omit=dev
 cp .env.example .env        # optional: edit settings
 npm start
